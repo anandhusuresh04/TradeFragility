@@ -1,0 +1,27 @@
+table Partner
+	lineageTag: b0ed3b1c-b01a-56aa-b53a-90d31ec69d2c
+
+	column Code
+		dataType: string
+		lineageTag: 2d996d5c-d9b1-5ebc-8f73-b9ee17695d52
+		summarizeBy: none
+		sourceColumn: Code
+		isHidden
+
+	column Label
+		dataType: string
+		lineageTag: 60aef738-63d0-53b3-bbcf-7fc256b8ea4f
+		summarizeBy: none
+		sourceColumn: Label
+
+	partition Partner = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Partner.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Code", type text}, {"Label", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

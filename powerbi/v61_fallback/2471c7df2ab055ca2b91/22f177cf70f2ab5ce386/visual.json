@@ -1,0 +1,348 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "22f177cf70f2ab5ce386",
+  "position": {
+    "x": 212,
+    "y": 320,
+    "width": 880,
+    "height": 340,
+    "z": 36000,
+    "tabOrder": 36000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Label"
+                }
+              },
+              "queryRef": "Concentration.Label",
+              "nativeQueryRef": "Label",
+              "displayName": "Label"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Aggregate partner HHI"
+                }
+              },
+              "queryRef": "Concentration.Aggregate partner HHI",
+              "nativeQueryRef": "Aggregate partner HHI",
+              "displayName": "Aggregate partner HHI"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Weighted product-market HHI"
+                }
+              },
+              "queryRef": "Concentration.Weighted product-market HHI",
+              "nativeQueryRef": "Weighted product-market HHI",
+              "displayName": "Weighted product-market HHI"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Scatter portfolio USD B"
+                }
+              },
+              "queryRef": "Concentration.Scatter portfolio USD B",
+              "nativeQueryRef": "Scatter portfolio USD B",
+              "displayName": "Scatter portfolio USD B"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Scatter gap"
+                }
+              },
+              "queryRef": "Concentration.Scatter gap",
+              "nativeQueryRef": "Scatter gap",
+              "displayName": "Scatter gap"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Scatter observed partners"
+                }
+              },
+              "queryRef": "Concentration.Scatter observed partners",
+              "nativeQueryRef": "Scatter observed partners",
+              "displayName": "Scatter observed partners"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Scatter effective partners"
+                }
+              },
+              "queryRef": "Concentration.Scatter effective partners",
+              "nativeQueryRef": "Scatter effective partners",
+              "displayName": "Scatter effective partners"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "V6 Focal highlight"
+                }
+              },
+              "queryRef": "Concentration.V6 Focal highlight",
+              "nativeQueryRef": "V6 Focal highlight",
+              "displayName": "V6 Focal highlight"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"background\":\"#14283D\",\"width\":\"container\",\"height\":\"container\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"left\":8,\"right\":14,\"top\":7,\"bottom\":6},\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#30485D\",\"gridOpacity\":0.48,\"domainColor\":\"#30485D\",\"tickColor\":\"#30485D\",\"labelFontSize\":11,\"titleFontSize\":12,\"labelLimit\":210,\"titlePadding\":8,\"labelPadding\":4},\"legend\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"labelFontSize\":11,\"titleFontSize\":11,\"orient\":\"bottom\",\"labelLimit\":220},\"text\":{\"font\":\"Segoe UI\",\"color\":\"#F2F5F8\"}},\"layer\":[{\"data\":{\"values\":[{\"x\":0,\"y\":0},{\"x\":1,\"y\":1}]},\"mark\":{\"type\":\"line\",\"strokeDash\":[5,5],\"color\":\"#E7BB73\",\"strokeWidth\":1.6},\"encoding\":{\"x\":{\"field\":\"x\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1],\"nice\":false},\"title\":\"Aggregate partner HHI\",\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"}},\"y\":{\"field\":\"y\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1],\"nice\":false},\"title\":\"Weighted product-market HHI\",\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"}}}},{\"data\":{\"values\":[{\"x\":0.77,\"y\":0.82,\"text\":\"Equality: y = x\"}]},\"mark\":{\"type\":\"text\",\"align\":\"right\",\"color\":\"#E7BB73\",\"fontSize\":11},\"encoding\":{\"x\":{\"field\":\"x\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1]},\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"},\"title\":\"Aggregate partner HHI\"},\"y\":{\"field\":\"y\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1]},\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"},\"title\":\"Weighted product-market HHI\"},\"text\":{\"field\":\"text\",\"type\":\"nominal\"}}},{\"transform\":[{\"filter\":\"isValid(datum[\\\"Aggregate partner HHI\\\"]) && isValid(datum[\\\"Weighted product-market HHI\\\"])\"}],\"mark\":{\"type\":\"circle\",\"color\":\"#39C6B2\",\"opacity\":0.63},\"encoding\":{\"x\":{\"field\":\"Aggregate partner HHI\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1],\"nice\":false},\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"},\"title\":\"Aggregate partner HHI\"},\"y\":{\"field\":\"Weighted product-market HHI\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1],\"nice\":false},\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"},\"title\":\"Weighted product-market HHI\"},\"size\":{\"field\":\"Scatter portfolio USD B\",\"type\":\"quantitative\",\"scale\":{\"range\":[18,370],\"zero\":true},\"legend\":null},\"tooltip\":[{\"field\":\"Label\",\"type\":\"nominal\",\"title\":\"Reporting entity\"},{\"field\":\"Aggregate partner HHI\",\"type\":\"quantitative\",\"format\":\".4f\"},{\"field\":\"Weighted product-market HHI\",\"type\":\"quantitative\",\"format\":\".4f\"},{\"field\":\"Scatter gap\",\"type\":\"quantitative\",\"format\":\".4f\",\"title\":\"Aggregation gap\"},{\"field\":\"Scatter observed partners\",\"type\":\"quantitative\",\"format\":\"d\",\"title\":\"Observed partners\"},{\"field\":\"Scatter effective partners\",\"type\":\"quantitative\",\"format\":\".1f\",\"title\":\"Effective partners\"},{\"field\":\"Scatter portfolio USD B\",\"type\":\"quantitative\",\"format\":\",.2f\",\"title\":\"Recorded portfolio (USD B)\"}]}},{\"transform\":[{\"filter\":\"isValid(datum[\\\"Aggregate partner HHI\\\"]) && isValid(datum[\\\"Weighted product-market HHI\\\"])\"},{\"filter\":\"datum[\\\"V6 Focal highlight\\\"] == 1\"}],\"mark\":{\"type\":\"circle\",\"filled\":true,\"color\":\"#E7BB73\",\"stroke\":\"#F2F5F8\",\"strokeWidth\":1.8,\"opacity\":1,\"size\":160},\"encoding\":{\"x\":{\"field\":\"Aggregate partner HHI\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1],\"nice\":false},\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"},\"title\":\"Aggregate partner HHI\"},\"y\":{\"field\":\"Weighted product-market HHI\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1],\"nice\":false},\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"},\"title\":\"Weighted product-market HHI\"},\"tooltip\":[{\"field\":\"Label\",\"type\":\"nominal\",\"title\":\"Reporting entity\"},{\"field\":\"Aggregate partner HHI\",\"type\":\"quantitative\",\"format\":\".4f\"},{\"field\":\"Weighted product-market HHI\",\"type\":\"quantitative\",\"format\":\".4f\"},{\"field\":\"Scatter gap\",\"type\":\"quantitative\",\"format\":\".4f\",\"title\":\"Aggregation gap\"},{\"field\":\"Scatter observed partners\",\"type\":\"quantitative\",\"format\":\"d\",\"title\":\"Observed partners\"},{\"field\":\"Scatter effective partners\",\"type\":\"quantitative\",\"format\":\".1f\",\"title\":\"Effective partners\"},{\"field\":\"Scatter portfolio USD B\",\"type\":\"quantitative\",\"format\":\",.2f\",\"title\":\"Recorded portfolio (USD B)\"}]}},{\"transform\":[{\"filter\":\"isValid(datum[\\\"Aggregate partner HHI\\\"]) && isValid(datum[\\\"Weighted product-market HHI\\\"])\"},{\"filter\":\"datum[\\\"V6 Focal highlight\\\"] == 1\"}],\"mark\":{\"type\":\"text\",\"align\":\"left\",\"dx\":10,\"dy\":-10,\"color\":\"#E7BB73\",\"fontSize\":11,\"fontWeight\":\"bold\",\"limit\":155},\"encoding\":{\"x\":{\"field\":\"Aggregate partner HHI\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1],\"nice\":false},\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"},\"title\":\"Aggregate partner HHI\"},\"y\":{\"field\":\"Weighted product-market HHI\",\"type\":\"quantitative\",\"scale\":{\"domain\":[0,1],\"nice\":false},\"axis\":{\"values\":[0,0.2,0.4,0.6,0.8,1],\"format\":\".1f\"},\"title\":\"Weighted product-market HHI\"},\"tooltip\":[{\"field\":\"Label\",\"type\":\"nominal\",\"title\":\"Reporting entity\"},{\"field\":\"Aggregate partner HHI\",\"type\":\"quantitative\",\"format\":\".4f\"},{\"field\":\"Weighted product-market HHI\",\"type\":\"quantitative\",\"format\":\".4f\"},{\"field\":\"Scatter gap\",\"type\":\"quantitative\",\"format\":\".4f\",\"title\":\"Aggregation gap\"},{\"field\":\"Scatter observed partners\",\"type\":\"quantitative\",\"format\":\"d\",\"title\":\"Observed partners\"},{\"field\":\"Scatter effective partners\",\"type\":\"quantitative\",\"format\":\".1f\",\"title\":\"Effective partners\"},{\"field\":\"Scatter portfolio USD B\",\"type\":\"quantitative\",\"format\":\",.2f\",\"title\":\"Recorded portfolio (USD B)\"}],\"text\":{\"field\":\"Label\",\"type\":\"nominal\"}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Portfolio concentration landscape'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Gold = selected focal · bubble area = recorded value · right-click for dossier'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

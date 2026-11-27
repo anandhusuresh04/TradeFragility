@@ -1,0 +1,50 @@
+table DecompositionComponents
+	lineageTag: 636bc95d-8824-5a9d-8b86-ef56df0e5793
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Selected accounting component' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&HASONEVALUE(DecompositionComponents[Component]),CALCULATE(SELECTEDVALUE(DecompositionComponents[Change]),DecompositionComponents[YearTo]=yr,DecompositionComponents[Role]=dr))
+		displayFolder: DecompositionComponents research
+		formatString: 0.00000
+		lineageTag: 3c1f8473-9e82-5512-83bc-b3e69803f222
+
+	column YearFrom
+		dataType: int64
+		lineageTag: 443d5f0a-12dd-5144-86ed-7b00a93a64fe
+		summarizeBy: none
+		sourceColumn: YearFrom
+
+	column YearTo
+		dataType: int64
+		lineageTag: 760fed1d-d791-5071-b8c4-41b6529160a5
+		summarizeBy: none
+		sourceColumn: YearTo
+
+	column Role
+		dataType: string
+		lineageTag: a3d59ee7-1e16-5548-bd91-f94e4d5bfe5e
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Component
+		dataType: string
+		lineageTag: 85800597-0f1b-57ab-95a7-3db053da2c90
+		summarizeBy: none
+		sourceColumn: Component
+
+	column Change
+		dataType: double
+		lineageTag: 5d15e89a-dd0c-5413-b60b-d8205bf074a2
+		summarizeBy: none
+		sourceColumn: Change
+
+	partition DecompositionComponents = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\DecompositionComponents.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"YearFrom", Int64.Type}, {"YearTo", Int64.Type}, {"Role", type text}, {"Component", type text}, {"Change", type number}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,20 @@
+table ProfileChoice
+	lineageTag: fa4e06b0-d430-53a8-b83c-578c064b2920
+
+	column Population
+		dataType: string
+		lineageTag: 14b56a96-f259-5f16-bf01-e6d14b78c15a
+		summarizeBy: none
+		sourceColumn: Population
+
+	partition ProfileChoice = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ProfileChoice.csv"), [Delimiter=",", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Population", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,1728 @@
+{
+  "baseline_sha256": "b09b4c426454439745049965b07e37d6b85326f9b9c6444e41272ebb28f525a5",
+  "new_measures": [
+    {
+      "table": "Structural",
+      "name": "V5 featured entity share",
+      "expression": "CALCULATE([Profile entity share],Structural[ProfileLabel]=\"Product HHI | Low HHI / high exposure\")",
+      "format": "0.0%",
+      "description": "Archived EQ01 low product HHI/high counterpart-only exposure profile; selected year, role and population."
+    },
+    {
+      "table": "Structural",
+      "name": "V5 featured value share",
+      "expression": "CALCULATE([Profile value share],Structural[ProfileLabel]=\"Product HHI | Low HHI / high exposure\")",
+      "format": "0.0%",
+      "description": "Archived monetary share of the same profile; not an economic risk classification."
+    },
+    {
+      "table": "ForecastAggregate",
+      "name": "V5 best observed model",
+      "expression": "VAR candidates=FILTER(ADDCOLUMNS(ALL(ForecastAggregate[Model]),\"Err\",CALCULATE([Archived MAE])),NOT ISBLANK([Err])) VAR mn=MINX(candidates,[Err]) RETURN IF(COUNTROWS(candidates)=0,\"Select one evaluation context\",CONCATENATEX(FILTER(candidates,[Err]=mn),ForecastAggregate[Model],\", \",ForecastAggregate[Model],ASC) & \" | lowest observed MAE \" & FORMAT(mn,\"0.00000\"))",
+      "format": null,
+      "description": "Ranking within the selected archived target, role, protocol and weighting. Ties preserved; not a scientific acceptance decision."
+    },
+    {
+      "table": "ForecastAggregate",
+      "name": "V5 B0 precision",
+      "expression": "[Persistence MAE]",
+      "format": "0.00000",
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "ForecastAggregate",
+      "name": "V5 M3 precision",
+      "expression": "[Integrated M3 MAE]",
+      "format": "0.00000",
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "ForecastAggregate",
+      "name": "V5 skill precision",
+      "expression": "[M3 relative to persistence]",
+      "format": "+0.00%;-0.00%;0.00%",
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "Qualifications",
+      "name": "V5 accepted notebooks",
+      "expression": "6",
+      "format": "0",
+      "description": "Fixed inventory of six accepted research notebooks; not affected by qualification filters."
+    },
+    {
+      "table": "Qualifications",
+      "name": "V5 archived comparison inventory",
+      "expression": "CALCULATE(COUNTROWS(ForecastDecisions),REMOVEFILTERS())",
+      "format": "0",
+      "description": "Original archived comparisons across all protocols, targets and evaluation perspectives."
+    },
+    {
+      "table": "Concentration",
+      "name": "V5 lab interpretation",
+      "expression": "VAR ap=[Lab A partners] VAR bp=[Lab B partners] VAR ae=[Lab A effective partners] VAR be=[Lab B effective partners] RETURN IF(ISBLANK(ap)||ISBLANK(bp)||ISBLANK(ae)||ISBLANK(be),\"Choose two supported portfolios.\",\"Observed partners: \" & FORMAT(ap,\"0\") & \" vs \" & FORMAT(bp,\"0\") & \" | Effective partners: \" & FORMAT(ae,\"0.0\") & \" vs \" & FORMAT(be,\"0.0\") & \". Counts and monetary diversification differ.\")",
+      "format": null,
+      "description": "Dynamic comparison of two accepted full-scope portfolios; no risk inference."
+    },
+    {
+      "table": "ProductExposure",
+      "name": "V5 drill product value",
+      "expression": "IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier trade value])",
+      "format": "$#,##0.00\"B\"",
+      "description": "Drillthrough or tooltip requires exactly one source product; no silent default."
+    },
+    {
+      "table": "ProductExposure",
+      "name": "V5 drill majority value",
+      "expression": "IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier majority value])",
+      "format": "$#,##0.00\"B\"",
+      "description": "Drillthrough or tooltip requires exactly one source product; no silent default."
+    },
+    {
+      "table": "ProductExposure",
+      "name": "V5 drill majority share",
+      "expression": "IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier majority share])",
+      "format": "0.00%",
+      "description": "Drillthrough or tooltip requires exactly one source product; no silent default."
+    },
+    {
+      "table": "ProductExposure",
+      "name": "V5 drill product relationships",
+      "expression": "IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier relationships])",
+      "format": "#,##0",
+      "description": "Drillthrough or tooltip requires exactly one source product; no silent default."
+    },
+    {
+      "table": "ProductNames",
+      "name": "V5 drill product title",
+      "expression": "IF(HASONEVALUE(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[ShortLabel]),\"Select one product at source\")",
+      "format": null,
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "ProductNames",
+      "name": "V5 drill product context",
+      "expression": "IF(HASONEVALUE(ProductNames[ShortLabel])&&NOT ISBLANK([Selected Year]),\"Global HS92 product | \" & FORMAT([Selected Year],\"0\"),\"No unique product/year context\")",
+      "format": null,
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "ProductNames",
+      "name": "V5 drill product description",
+      "expression": "IF(HASONEVALUE(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Description]),\"Right-click a product bar and drill through from the source page.\")",
+      "format": null,
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "Concentration",
+      "name": "V5 drill aggregate history",
+      "expression": "VAR r=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") RETURN IF(HASONEVALUE(Concentration[Label])&&HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(sc),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Role]=r,Concentration[Scope]=sc))",
+      "format": "0.000",
+      "description": "History of the single drillthrough reporting code, selected role and archived scope."
+    },
+    {
+      "table": "Concentration",
+      "name": "V5 drill product history",
+      "expression": "VAR r=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") RETURN IF(HASONEVALUE(Concentration[Label])&&HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(sc),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Role]=r,Concentration[Scope]=sc))",
+      "format": "0.000",
+      "description": "History of the single drillthrough reporting code, selected role and archived scope."
+    },
+    {
+      "table": "Pair",
+      "name": "V5 drill relationship title",
+      "expression": "IF(HASONEVALUE(Partner[Label]),COALESCE(IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Label]),\"China [156]\"),\"Select one focal\") & \" | \" & SELECTEDVALUE(Partner[Label]),\"Select one counterpart at source\")",
+      "format": null,
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "Pair",
+      "name": "V5 drill relationship value",
+      "expression": "IF(HASONEVALUE(Partner[Label]),[Explorer value])",
+      "format": "$#,##0.00\"B\"",
+      "description": "Source counterpart required; full focal denominator retained."
+    },
+    {
+      "table": "Pair",
+      "name": "V5 drill relationship share",
+      "expression": "IF(HASONEVALUE(Partner[Label]),[Explorer share])",
+      "format": "0.00%",
+      "description": "Source counterpart required; full focal denominator retained."
+    },
+    {
+      "table": "Pair",
+      "name": "V5 drill relationship pairs",
+      "expression": "IF(HASONEVALUE(Partner[Label]),[Explorer pairs])",
+      "format": "0",
+      "description": "Source counterpart required; full focal denominator retained."
+    },
+    {
+      "table": "Pair",
+      "name": "V5 drill relationship history",
+      "expression": "VAR yr=SELECTEDVALUE(Concentration[Year]) RETURN IF(HASONEVALUE(Partner[Label])&&NOT ISBLANK(yr),CALCULATE([Explorer history],REMOVEFILTERS(DimYear),DimYear[Year]=yr))",
+      "format": "$#,##0.00\"B\"",
+      "description": "Disconnected year axis keeps the historical series complete despite a transferred reference-year filter."
+    },
+    {
+      "table": "ForecastAggregate",
+      "name": "V5 model description",
+      "expression": "SWITCH(SELECTEDVALUE(ForecastAggregate[Model]),\"B0\",\"Persistence: next HHI equals current HHI\",\"B1\",\"Recent trend extrapolation\",\"B2\",\"Historical mean\",\"B3\",\"Fitted intercept and current HHI\",\"B4\",\"Fitted current HHI and recent change\",\"B5\",\"Partial mean reversion\",\"M1\",\"B4 plus portfolio structure\",\"M2\",\"M1 plus companion concentration\",\"M3\",\"M2 plus endpoint exposure\",\"Select one archived model\")",
+      "format": null,
+      "description": "Reader-facing labels for the nine frozen specifications; no change to training or decisions."
+    },
+    {
+      "table": "ForecastDecisions",
+      "name": "V5 disposition label",
+      "expression": "VAR s=[Archived disposition] RETURN IF(NOT ISBLANK(s),SWITCH(s,\"NOT_SUPPORTED\",\"Not supported\",\"TEMPORALLY_SENSITIVE\",\"Temporally sensitive\",\"LIMITED_IMPROVEMENT\",\"Limited improvement\",\"INCONCLUSIVE\",\"Inconclusive\",s))",
+      "format": null,
+      "description": "Display alias only; original archived disposition unchanged."
+    },
+    {
+      "table": "ProductExposure",
+      "name": "V5 drill product value history",
+      "expression": "IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier value history])",
+      "format": "$#,##0.00\"B\"",
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "ProductExposure",
+      "name": "V5 drill majority history",
+      "expression": "IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier majority history])",
+      "format": "0.00%",
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "Pair",
+      "name": "V5 drill both directions",
+      "expression": "IF(HASONEVALUE(Partner[Label]),[Two way relationship insight],\"Select a single counterpart at source.\")",
+      "format": null,
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "Pair",
+      "name": "V5 drill history summary",
+      "expression": "IF(HASONEVALUE(Partner[Label]),[Relationship history summary],\"Select a single counterpart at source.\")",
+      "format": null,
+      "description": "Presentation-only calculation on accepted saved evidence."
+    },
+    {
+      "table": "Decomposition",
+      "name": "V5 full net precision",
+      "expression": "[Selected net HHI change]",
+      "format": "+0.00000;-0.00000;0.00000",
+      "description": "Presentation-only calculation on accepted saved evidence."
+    }
+  ],
+  "new_visuals": [
+    [
+      1,
+      "b49ce70fb14a135dbd39",
+      "relationship-context-label"
+    ],
+    [
+      5,
+      "beaed4d59a2c64ae8b36",
+      "featured-label-V5 featured entity share"
+    ],
+    [
+      5,
+      "69d1d518f5b7015edf6a",
+      "featured-V5 featured entity share"
+    ],
+    [
+      5,
+      "ad8f9c32a6a30959c2bb",
+      "featured-label-V5 featured value share"
+    ],
+    [
+      5,
+      "557843a8f8dfc306e4f6",
+      "featured-V5 featured value share"
+    ],
+    [
+      5,
+      "653985eb24a1845aec11",
+      "featured-label-Selected net HHI change"
+    ],
+    [
+      5,
+      "06b2e219f9f80ecc71b6",
+      "featured-Selected net HHI change"
+    ],
+    [
+      6,
+      "8fa5cdc885187690ade7",
+      "best-model"
+    ],
+    [
+      7,
+      "c70f2d516fbac71bc41b",
+      "notebook-label"
+    ],
+    [
+      7,
+      "1cce839b10839820a3a3",
+      "notebooks"
+    ],
+    [
+      7,
+      "d40433813a4268562ffa",
+      "comparison-label"
+    ],
+    [
+      7,
+      "4f3e05c7bb07aec6efe6",
+      "comparisons"
+    ],
+    [
+      8,
+      "0525d232efaa00df650e",
+      "subtitle"
+    ],
+    [
+      9,
+      "9a51628de485d4513f98",
+      "subtitle"
+    ],
+    [
+      10,
+      "a4243b33db86b214883c",
+      "subtitle"
+    ],
+    [
+      11,
+      "575bb34e4b71354d57e9",
+      "subtitle"
+    ],
+    [
+      8,
+      "9cdf2fe390353e9dbe18",
+      "lab-insight"
+    ],
+    [
+      9,
+      "a912c368c9e69b496de6",
+      "product-description-label"
+    ],
+    [
+      10,
+      "5f487758b926ef02a004",
+      "lens-label-Lens import Equal entity"
+    ],
+    [
+      10,
+      "949d4450f7122ea2723b",
+      "lens-Lens import Equal entity"
+    ],
+    [
+      10,
+      "c03aa733ddcddba52653",
+      "lens-label-Lens export Equal entity"
+    ],
+    [
+      10,
+      "a074b6d084f1bc4473fb",
+      "lens-Lens export Equal entity"
+    ],
+    [
+      10,
+      "808758f6dc3707fb2028",
+      "lens-label-Lens import Origin value"
+    ],
+    [
+      10,
+      "9a866a3ad5b546c7c80e",
+      "lens-Lens import Origin value"
+    ],
+    [
+      10,
+      "eb43daa8904285dc7919",
+      "lens-label-Lens export Origin value"
+    ],
+    [
+      10,
+      "9beaf7abd8f05c35ac20",
+      "lens-Lens export Origin value"
+    ],
+    [
+      11,
+      "357742071386b52d02dc",
+      "evidence-label-Qualification count"
+    ],
+    [
+      11,
+      "01dd9695f45024b4a805",
+      "evidence-Qualification count"
+    ],
+    [
+      11,
+      "1d4dfd8a69bf3efbae78",
+      "evidence-label-V5 accepted notebooks"
+    ],
+    [
+      11,
+      "9970c31747054e96d0b3",
+      "evidence-V5 accepted notebooks"
+    ],
+    [
+      11,
+      "a9ec46198834dd7fdd4a",
+      "evidence-label-V5 archived comparison inventory"
+    ],
+    [
+      11,
+      "9dfbd65643c69657e134",
+      "evidence-V5 archived comparison inventory"
+    ],
+    [
+      13,
+      "23faa7b56939468f84cd",
+      "nav-4f665804038bb8e2e61c"
+    ],
+    [
+      13,
+      "b6be7191857380d3649f",
+      "nav-e9cffe44fd6133d5611d"
+    ],
+    [
+      13,
+      "d61ebb619115bbe63ccc",
+      "nav-7c077d83a6ecb5b65cc6"
+    ],
+    [
+      13,
+      "c790439f3a2d4ae07ca7",
+      "nav-8d7930bfa0cdd184f140"
+    ],
+    [
+      13,
+      "ffd47a4074149a7d718e",
+      "nav-25b52899868c0dc9b2db"
+    ],
+    [
+      13,
+      "2cb64ef9a64a3f834090",
+      "nav-90718dca2d178ce1940b"
+    ],
+    [
+      13,
+      "74136237abd8bc447e14",
+      "nav-b1aabdb40e23f34b4715"
+    ],
+    [
+      13,
+      "24991d4858908d28091e",
+      "nav-61da134ba3a61b7569b3"
+    ],
+    [
+      13,
+      "a036ba22c354fb7ffeb4",
+      "title"
+    ],
+    [
+      13,
+      "74cf89abe983a64e4c1f",
+      "subtitle"
+    ],
+    [
+      13,
+      "081210897a6f9f8c141a",
+      "back"
+    ],
+    [
+      13,
+      "46000fc3b16d917fde0f",
+      "context"
+    ],
+    [
+      13,
+      "aa33c70c8d5af8648145",
+      "context2"
+    ],
+    [
+      13,
+      "1222ff57db90f7dba1d2",
+      "tile-label-Hover trade value"
+    ],
+    [
+      13,
+      "a77a5ea0369edfa52230",
+      "tile-value-Hover trade value"
+    ],
+    [
+      13,
+      "dd699dc771105756734e",
+      "tile-label-Hover aggregate HHI"
+    ],
+    [
+      13,
+      "698724ad9837e80c8712",
+      "tile-value-Hover aggregate HHI"
+    ],
+    [
+      13,
+      "81cd3af2710b68d817d9",
+      "tile-label-Hover product HHI"
+    ],
+    [
+      13,
+      "5b467cd672ad38477b00",
+      "tile-value-Hover product HHI"
+    ],
+    [
+      13,
+      "a9bec7db136d1d70fe79",
+      "tile-label-Hover observed partners"
+    ],
+    [
+      13,
+      "2de24a15eb76cd0ee200",
+      "tile-value-Hover observed partners"
+    ],
+    [
+      13,
+      "30006c3cb23a764936f4",
+      "tile-label-Hover effective partners"
+    ],
+    [
+      13,
+      "158f1bc394fd08f57434",
+      "tile-value-Hover effective partners"
+    ],
+    [
+      13,
+      "fd8d258a59f379a25b5a",
+      "entity-history"
+    ],
+    [
+      13,
+      "7711b42eaba39d7782f2",
+      "method"
+    ],
+    [
+      13,
+      "31b121cd6a678ef5d16d",
+      "foot"
+    ],
+    [
+      14,
+      "e7bc5e50736e1cb38f7d",
+      "nav-c14eb1875bc6cdf13527"
+    ],
+    [
+      14,
+      "93e0d91d80038511bc6a",
+      "nav-8558c9978baf0c56d2ab"
+    ],
+    [
+      14,
+      "9321cd16064e6abc6b5d",
+      "nav-1c081a5fcc62f2ef3dae"
+    ],
+    [
+      14,
+      "0c78502740fbd33b5062",
+      "nav-5ac408630e2cd6b770b0"
+    ],
+    [
+      14,
+      "62ac843eeb28ebd28edc",
+      "nav-fb6a4aacd0261965c317"
+    ],
+    [
+      14,
+      "5186d816541e5d99cb6a",
+      "nav-2863d20b54269368d973"
+    ],
+    [
+      14,
+      "4f6d03b3714ca285c7f1",
+      "nav-2e43a5107fc7da21e7e2"
+    ],
+    [
+      14,
+      "2576722ab3457445fec7",
+      "nav-2ccc0777d37000b52ac9"
+    ],
+    [
+      14,
+      "3db5a6213ba0802ed761",
+      "title"
+    ],
+    [
+      14,
+      "2b65287270727d984366",
+      "subtitle"
+    ],
+    [
+      14,
+      "45838b6620297b1ad9fe",
+      "back"
+    ],
+    [
+      14,
+      "963dca1fad2842ec25e2",
+      "title-context"
+    ],
+    [
+      14,
+      "53a082b91813e12a2b31",
+      "year-context"
+    ],
+    [
+      14,
+      "8ad792d1a2923c3c145f",
+      "tile-label-V5 drill product value"
+    ],
+    [
+      14,
+      "c195f0e482e11cb3dae4",
+      "tile-value-V5 drill product value"
+    ],
+    [
+      14,
+      "b2560cd69a4d41d5537a",
+      "tile-label-V5 drill majority value"
+    ],
+    [
+      14,
+      "898dbf6faeaaff0e8eae",
+      "tile-value-V5 drill majority value"
+    ],
+    [
+      14,
+      "e81e49af7776ab29dcf6",
+      "tile-label-V5 drill majority share"
+    ],
+    [
+      14,
+      "01adb0fd7697d99a35b7",
+      "tile-value-V5 drill majority share"
+    ],
+    [
+      14,
+      "e4b0e50d02a304ce11fa",
+      "tile-label-V5 drill product relationships"
+    ],
+    [
+      14,
+      "89363452515ef020a7f5",
+      "tile-value-V5 drill product relationships"
+    ],
+    [
+      14,
+      "f6a3a1912bee6851c06d",
+      "reader-V5 drill product description"
+    ],
+    [
+      14,
+      "19d19583c285f125a19a",
+      "prod-history"
+    ],
+    [
+      14,
+      "26521e5e57ab5b4e276f",
+      "exposure-history"
+    ],
+    [
+      14,
+      "6f9ef92fa1a755031ad6",
+      "foot"
+    ],
+    [
+      15,
+      "faafd79eee02a15a87cb",
+      "nav-d25efcc784cd6eaf2374"
+    ],
+    [
+      15,
+      "edc0cb1a8b1a584469f5",
+      "nav-ca7df0b3302e8b1c0585"
+    ],
+    [
+      15,
+      "c9bffe2c7891fb3a3adf",
+      "nav-e2704a398a32249fb959"
+    ],
+    [
+      15,
+      "0a04761ad2b4fb225135",
+      "nav-420c0d7a20873073cb39"
+    ],
+    [
+      15,
+      "e1cb34cd00ab506a7fb0",
+      "nav-d34c8541c898e2f0ea49"
+    ],
+    [
+      15,
+      "9692d4621d2bc58bb30e",
+      "nav-e287ddad012b0b5e9316"
+    ],
+    [
+      15,
+      "1b3d254553cb8e3b06bc",
+      "nav-c8c2fb044800085f1af2"
+    ],
+    [
+      15,
+      "fcadd395d8aa88057901",
+      "nav-edddb0e7080977580be7"
+    ],
+    [
+      15,
+      "26924979f5da3d827cf7",
+      "title"
+    ],
+    [
+      15,
+      "276b78d52ff22bd625c1",
+      "subtitle"
+    ],
+    [
+      15,
+      "5a5cbcb3de707a4e178b",
+      "back"
+    ],
+    [
+      15,
+      "2a9aae11fe75bc9c3938",
+      "relationship-title"
+    ],
+    [
+      15,
+      "0d3319dcb4e7b33edfe6",
+      "relationship-context"
+    ],
+    [
+      15,
+      "7744a3b3067f19373685",
+      "tile-label-V5 drill relationship value"
+    ],
+    [
+      15,
+      "0e373083d75c1c756341",
+      "tile-value-V5 drill relationship value"
+    ],
+    [
+      15,
+      "1a46199199caf51f760a",
+      "tile-label-V5 drill relationship share"
+    ],
+    [
+      15,
+      "7552d7c5752b11fe8c80",
+      "tile-value-V5 drill relationship share"
+    ],
+    [
+      15,
+      "066c40df6705a2daef0b",
+      "tile-label-V5 drill relationship pairs"
+    ],
+    [
+      15,
+      "8429029b133a3cb728a0",
+      "tile-value-V5 drill relationship pairs"
+    ],
+    [
+      15,
+      "a3708ff78350b046642d",
+      "bilateral-history"
+    ],
+    [
+      15,
+      "39fdf8961614be2b2886",
+      "reverse-flow"
+    ],
+    [
+      15,
+      "86caa070be943de507c6",
+      "peak"
+    ],
+    [
+      15,
+      "682df0c81cbb2cbc439b",
+      "foot"
+    ],
+    [
+      16,
+      "164b1996794b9519762b",
+      "tooltip-title"
+    ],
+    [
+      16,
+      "62c064d27fd57957eb93",
+      "tooltip-context"
+    ],
+    [
+      16,
+      "72e85cab7f89d752537c",
+      "tip-label-V5 drill product value"
+    ],
+    [
+      16,
+      "a2a66fc334f7c8a375c6",
+      "tip-V5 drill product value"
+    ],
+    [
+      16,
+      "47857914ae56ce9641f0",
+      "tip-label-V5 drill majority value"
+    ],
+    [
+      16,
+      "e2ef61bd62cd55c62e76",
+      "tip-V5 drill majority value"
+    ],
+    [
+      16,
+      "f4469d172a41d4937a35",
+      "tip-label-V5 drill majority share"
+    ],
+    [
+      16,
+      "e81521e728729bc2a800",
+      "tip-V5 drill majority share"
+    ],
+    [
+      16,
+      "e9e1486f41ae7ca09ce7",
+      "tip-label-V5 drill product relationships"
+    ],
+    [
+      16,
+      "b09606a321ef77e04982",
+      "tip-V5 drill product relationships"
+    ],
+    [
+      16,
+      "23431835f59506dce531",
+      "tip-foot"
+    ],
+    [
+      17,
+      "be51147cee11e9b1b7fb",
+      "tooltip-title"
+    ],
+    [
+      17,
+      "7ae54f8f31cf2ae208fd",
+      "tooltip-context"
+    ],
+    [
+      17,
+      "38ca9736ea549c22854c",
+      "tip-label-V5 drill relationship value"
+    ],
+    [
+      17,
+      "a19b26124349e46ffe03",
+      "tip-V5 drill relationship value"
+    ],
+    [
+      17,
+      "dda1b81795bb8bbe203e",
+      "tip-label-V5 drill relationship share"
+    ],
+    [
+      17,
+      "7e85a35d1723e975f082",
+      "tip-V5 drill relationship share"
+    ],
+    [
+      17,
+      "622f2bcde9f6ad3f159b",
+      "tip-label-V5 drill relationship pairs"
+    ],
+    [
+      17,
+      "b619b91ffead798100a9",
+      "tip-V5 drill relationship pairs"
+    ],
+    [
+      17,
+      "6035b7e8b67b51ec4490",
+      "tip-foot"
+    ]
+  ],
+  "separate_card_artwork": [
+    {
+      "page": 1,
+      "rect": [
+        202,
+        158,
+        336,
+        142
+      ],
+      "icon": "globe",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 1,
+      "rect": [
+        550,
+        158,
+        245,
+        142
+      ],
+      "icon": "network",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 1,
+      "rect": [
+        807,
+        158,
+        245,
+        142
+      ],
+      "icon": "layers",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 1,
+      "rect": [
+        1064,
+        158,
+        245,
+        142
+      ],
+      "icon": "flow",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 1,
+      "rect": [
+        1321,
+        158,
+        249,
+        142
+      ],
+      "icon": "database",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 2,
+      "rect": [
+        202,
+        158,
+        345,
+        151
+      ],
+      "icon": "flow",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 2,
+      "rect": [
+        559,
+        158,
+        318,
+        151
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 2,
+      "rect": [
+        889,
+        158,
+        270,
+        151
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 2,
+      "rect": [
+        1171,
+        158,
+        411,
+        151
+      ],
+      "icon": "globe",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 3,
+      "rect": [
+        202,
+        158,
+        264,
+        145
+      ],
+      "icon": "globe",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 3,
+      "rect": [
+        478,
+        158,
+        264,
+        145
+      ],
+      "icon": "layers",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 3,
+      "rect": [
+        754,
+        158,
+        276,
+        145
+      ],
+      "icon": "compare",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 3,
+      "rect": [
+        1042,
+        158,
+        264,
+        145
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 3,
+      "rect": [
+        1318,
+        158,
+        264,
+        145
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 4,
+      "rect": [
+        202,
+        158,
+        441,
+        144
+      ],
+      "icon": "layers",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 4,
+      "rect": [
+        655,
+        158,
+        441,
+        144
+      ],
+      "icon": "flow",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 4,
+      "rect": [
+        1108,
+        158,
+        474,
+        144
+      ],
+      "icon": "shield",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 5,
+      "rect": [
+        202,
+        158,
+        270,
+        148
+      ],
+      "icon": "bars",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 5,
+      "rect": [
+        484,
+        158,
+        270,
+        148
+      ],
+      "icon": "trend",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 5,
+      "rect": [
+        766,
+        158,
+        270,
+        148
+      ],
+      "icon": "target",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 5,
+      "rect": [
+        1048,
+        158,
+        260,
+        148
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 5,
+      "rect": [
+        1320,
+        158,
+        262,
+        148
+      ],
+      "icon": "shield",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 6,
+      "rect": [
+        202,
+        158,
+        440,
+        146
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 6,
+      "rect": [
+        654,
+        158,
+        440,
+        146
+      ],
+      "icon": "layers",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 6,
+      "rect": [
+        1106,
+        158,
+        476,
+        146
+      ],
+      "icon": "compare",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 7,
+      "rect": [
+        202,
+        158,
+        452,
+        152
+      ],
+      "icon": "clock",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 7,
+      "rect": [
+        666,
+        158,
+        452,
+        152
+      ],
+      "icon": "network",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 7,
+      "rect": [
+        1130,
+        158,
+        452,
+        152
+      ],
+      "icon": "compare",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 8,
+      "rect": [
+        202,
+        158,
+        270,
+        160
+      ],
+      "icon": "shield",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 8,
+      "rect": [
+        484,
+        158,
+        210,
+        160
+      ],
+      "icon": "book",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 8,
+      "rect": [
+        706,
+        158,
+        235,
+        160
+      ],
+      "icon": "database",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 8,
+      "rect": [
+        953,
+        158,
+        629,
+        160
+      ],
+      "icon": "shield",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 9,
+      "rect": [
+        211,
+        259,
+        208,
+        133
+      ],
+      "icon": "globe",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 9,
+      "rect": [
+        430,
+        259,
+        208,
+        133
+      ],
+      "icon": "bars",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 9,
+      "rect": [
+        649,
+        259,
+        208,
+        133
+      ],
+      "icon": "layers",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 9,
+      "rect": [
+        211,
+        404,
+        208,
+        133
+      ],
+      "icon": "compare",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 9,
+      "rect": [
+        430,
+        404,
+        208,
+        133
+      ],
+      "icon": "network",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 9,
+      "rect": [
+        649,
+        404,
+        208,
+        133
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 9,
+      "rect": [
+        905,
+        259,
+        208,
+        133
+      ],
+      "icon": "globe",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 9,
+      "rect": [
+        1124,
+        259,
+        208,
+        133
+      ],
+      "icon": "bars",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 9,
+      "rect": [
+        1343,
+        259,
+        208,
+        133
+      ],
+      "icon": "layers",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 9,
+      "rect": [
+        905,
+        404,
+        208,
+        133
+      ],
+      "icon": "compare",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 9,
+      "rect": [
+        1124,
+        404,
+        208,
+        133
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 9,
+      "rect": [
+        1343,
+        404,
+        208,
+        133
+      ],
+      "icon": "target",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 10,
+      "rect": [
+        202,
+        172,
+        336,
+        162
+      ],
+      "icon": "globe",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 10,
+      "rect": [
+        550,
+        172,
+        336,
+        162
+      ],
+      "icon": "layers",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 10,
+      "rect": [
+        898,
+        172,
+        336,
+        162
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 10,
+      "rect": [
+        1246,
+        172,
+        336,
+        162
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 11,
+      "rect": [
+        202,
+        259,
+        336,
+        139
+      ],
+      "icon": "compare",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 11,
+      "rect": [
+        550,
+        259,
+        336,
+        139
+      ],
+      "icon": "compare",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 11,
+      "rect": [
+        898,
+        259,
+        336,
+        139
+      ],
+      "icon": "compare",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 11,
+      "rect": [
+        1246,
+        259,
+        336,
+        139
+      ],
+      "icon": "compare",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 12,
+      "rect": [
+        202,
+        172,
+        446,
+        147
+      ],
+      "icon": "shield",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 12,
+      "rect": [
+        660,
+        172,
+        446,
+        147
+      ],
+      "icon": "book",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 12,
+      "rect": [
+        1118,
+        172,
+        464,
+        147
+      ],
+      "icon": "database",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 13,
+      "rect": [
+        12,
+        123,
+        242,
+        88
+      ],
+      "icon": "globe",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 13,
+      "rect": [
+        262,
+        123,
+        242,
+        88
+      ],
+      "icon": "bars",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 13,
+      "rect": [
+        12,
+        217,
+        242,
+        88
+      ],
+      "icon": "layers",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 13,
+      "rect": [
+        262,
+        217,
+        242,
+        88
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 13,
+      "rect": [
+        12,
+        311,
+        242,
+        88
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 14,
+      "rect": [
+        202,
+        164,
+        266,
+        146
+      ],
+      "icon": "globe",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 14,
+      "rect": [
+        480,
+        164,
+        266,
+        146
+      ],
+      "icon": "bars",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 14,
+      "rect": [
+        758,
+        164,
+        266,
+        146
+      ],
+      "icon": "layers",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 14,
+      "rect": [
+        1036,
+        164,
+        266,
+        146
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 14,
+      "rect": [
+        1314,
+        164,
+        266,
+        146
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 15,
+      "rect": [
+        202,
+        164,
+        336,
+        140
+      ],
+      "icon": "globe",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 15,
+      "rect": [
+        550,
+        164,
+        336,
+        140
+      ],
+      "icon": "layers",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 15,
+      "rect": [
+        898,
+        164,
+        336,
+        140
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 15,
+      "rect": [
+        1246,
+        164,
+        336,
+        140
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 16,
+      "rect": [
+        202,
+        164,
+        452,
+        146
+      ],
+      "icon": "flow",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 16,
+      "rect": [
+        666,
+        164,
+        452,
+        146
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 16,
+      "rect": [
+        1130,
+        164,
+        452,
+        146
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 17,
+      "rect": [
+        12,
+        126,
+        242,
+        95
+      ],
+      "icon": "globe",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 17,
+      "rect": [
+        262,
+        126,
+        242,
+        95
+      ],
+      "icon": "layers",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 17,
+      "rect": [
+        12,
+        227,
+        242,
+        95
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 17,
+      "rect": [
+        262,
+        227,
+        242,
+        95
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    },
+    {
+      "page": 18,
+      "rect": [
+        12,
+        126,
+        242,
+        95
+      ],
+      "icon": "flow",
+      "accent": "#E7BB73"
+    },
+    {
+      "page": 18,
+      "rect": [
+        262,
+        126,
+        242,
+        95
+      ],
+      "icon": "target",
+      "accent": "#39C6B2"
+    },
+    {
+      "page": 18,
+      "rect": [
+        12,
+        227,
+        242,
+        95
+      ],
+      "icon": "network",
+      "accent": "#91B5D1"
+    }
+  ],
+  "data_preservation": "all V4 CSVs unchanged",
+  "native_only_main": true,
+  "drillthrough_pages": [
+    "13 Reporting Portfolio Dossier",
+    "14 Product Context Dossier",
+    "15 Bilateral Context Dossier"
+  ],
+  "report_tooltips": 3,
+  "deneb_pilot_candidates": 6,
+  "desktop_pending": true
+}

@@ -1,0 +1,140 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 5,
+    "right": 4,
+    "top": 4,
+    "bottom": 3
+  },
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Decision text\"])"
+    },
+    {
+      "calculate": "replace(datum[\"Decision text\"], /_/g, \" \")",
+      "as": "Decision display"
+    }
+  ],
+  "encoding": {
+    "y": {
+      "field": "Question",
+      "type": "nominal",
+      "title": null,
+      "sort": "ascending",
+      "axis": null
+    },
+    "tooltip": [
+      {
+        "field": "Question",
+        "type": "nominal"
+      },
+      {
+        "field": "Decision text",
+        "type": "nominal"
+      },
+      {
+        "field": "Decision qualification",
+        "type": "nominal"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "fontSize": 12,
+        "color": "#91B5D1"
+      },
+      "encoding": {
+        "x": {
+          "value": 3
+        },
+        "text": {
+          "field": "Question",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#39C6B2"
+      },
+      "encoding": {
+        "x": {
+          "value": 104
+        },
+        "text": {
+          "field": "Decision display",
+          "type": "nominal"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "baseline": "middle",
+        "fontSize": 11,
+        "color": "#F2F5F8",
+        "limit": 365
+      },
+      "encoding": {
+        "x": {
+          "value": 330
+        },
+        "text": {
+          "field": "Decision qualification",
+          "type": "nominal"
+        }
+      }
+    }
+  ]
+}

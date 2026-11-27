@@ -1,0 +1,4350 @@
+{
+  "status": "INDEPENDENT_SAVED_OUTPUT_RECONCILIATION_PASS_DESKTOP_PENDING",
+  "checks_passed": 1085,
+  "checks_failed": 0,
+  "source_keyed_rows_compared": 195415,
+  "checks": [
+    {
+      "name": "source archive r3",
+      "pass": true
+    },
+    {
+      "name": "source archive src",
+      "pass": true
+    },
+    {
+      "name": "source archive n04",
+      "pass": true
+    },
+    {
+      "name": "source archive n05",
+      "pass": true
+    },
+    {
+      "name": "source archive n06",
+      "pass": true
+    },
+    {
+      "name": "source archive coffee",
+      "pass": true
+    },
+    {
+      "name": "source archive receipt",
+      "pass": true
+    },
+    {
+      "name": "source archive n05pub",
+      "pass": true
+    },
+    {
+      "name": "source archive n05audit",
+      "pass": true
+    },
+    {
+      "name": "source archive n05registry",
+      "pass": true
+    },
+    {
+      "name": "exact used member src/sources/artifacts/exploration/02e-n02-historical-8f32daede33f/entity_concentration.csv",
+      "pass": true
+    },
+    {
+      "name": "exact used member src/sources/artifacts/exploration/02e-n03-exposure-20261126_132613_669844/product_exposure_profiles.csv",
+      "pass": true
+    },
+    {
+      "name": "exact used member src/sources/artifacts/exploration/02e-n03-exposure-20261126_132613_669844/annual_product_exposure.csv",
+      "pass": true
+    },
+    {
+      "name": "exact used member src/sources/artifacts/exploration/02e-n03-exposure-20261126_132613_669844/annual_bilateral_exposure.csv",
+      "pass": true
+    },
+    {
+      "name": "exact used member n04/annual_cross_sectional_results.csv",
+      "pass": true
+    },
+    {
+      "name": "exact used member n05/evidence\\eq01_profile_summary.csv",
+      "pass": true
+    },
+    {
+      "name": "exact used member n05/evidence\\eq03_decomposition.csv",
+      "pass": true
+    },
+    {
+      "name": "exact used member n06/n06_evidence/devval/results/aggregate_evaluation.jsonl",
+      "pass": true
+    },
+    {
+      "name": "exact used member n06/n06_evidence/test/results/aggregate_evaluation.jsonl",
+      "pass": true
+    },
+    {
+      "name": "exact used member n06/n06_evidence/devval/results/annual_evaluation.jsonl",
+      "pass": true
+    },
+    {
+      "name": "exact used member n06/n06_evidence/test/results/annual_evaluation.jsonl",
+      "pass": true
+    },
+    {
+      "name": "exact used member n06/n06_evidence/devval/results/sensitivity_aggregates.jsonl",
+      "pass": true
+    },
+    {
+      "name": "exact used member n06/n06_evidence/test/results/sensitivity_aggregates.jsonl",
+      "pass": true
+    },
+    {
+      "name": "exact used member n06/n06_evidence/devval/results/comparison_decision.jsonl",
+      "pass": true
+    },
+    {
+      "name": "exact used member n06/n06_evidence/test/results/comparison_decision.jsonl",
+      "pass": true
+    },
+    {
+      "name": "exact used member n06/n06_evidence/C1/scientific_qualifications.json",
+      "pass": true
+    },
+    {
+      "name": "exact used member src/sources/artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T24_research_question_decisions.csv",
+      "pass": true
+    },
+    {
+      "name": "exact used member n04/scientific_decision_registry.csv",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/page.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/01f271bcc9df6da34b03/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/028317fe1a77a2893515/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/093f7560f7d88a731a25/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/0ea581edecb56f484d7d/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/0f3b4c373a080ef382a2/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/243a0612842c3a798501/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/36b5598ef785220bfb71/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/3e1adf8fa8592da52c8b/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/3f19b4aa5c80a51f56f1/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/41dfe7daef280a277815/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/48313e19a27be657ac43/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/4d6fcb99e76141e60afb/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/519af092c2d2325f3add/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/563d79ba44e3801dbfef/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/578fb782ce3e26ab1d79/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/5b5703cd3a3a663fe821/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/5d9c75966897ebba5a6a/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/6355ef4b09a6a294b9c9/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/808576fbf26e10c4a999/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/80d3f808aaadf2ad4fb1/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/81d846968dd2fdfdcf10/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/93aad2c63935d8f6fe16/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/97b6d01518f06827efe3/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/9a6074f4c41f8de47e45/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/9c229d0e59a4bc07eb1a/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/9fac8ed91ee3609c4ce4/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/a9093ff70e4154bb05b6/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/ab661a8e16712ff2ffd9/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/ab99841040c51782b30d/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/b0ee94afedcc25ab21d8/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/b1deb9bbcb4788cc3752/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/c0b6b36875d3523c214a/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/c9d0c9dab088ffc951c9/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/d061235f9738e30ebf16/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/d06576e64dae9a2defb6/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 overview definition TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/f026f76f0ff65028a698/visual.json",
+      "pass": true
+    },
+    {
+      "name": "R3 table bytes dashboard_data/Annual.csv",
+      "pass": true
+    },
+    {
+      "name": "R3 table bytes dashboard_data/Chapter.csv",
+      "pass": true
+    },
+    {
+      "name": "R3 table bytes dashboard_data/DimChapter.csv",
+      "pass": true
+    },
+    {
+      "name": "R3 table bytes dashboard_data/DimYear.csv",
+      "pass": true
+    },
+    {
+      "name": "R3 table bytes dashboard_data/Direction.csv",
+      "pass": true
+    },
+    {
+      "name": "R3 table bytes dashboard_data/Focal.csv",
+      "pass": true
+    },
+    {
+      "name": "R3 table bytes dashboard_data/Geo.csv",
+      "pass": true
+    },
+    {
+      "name": "R3 table bytes dashboard_data/Pair.csv",
+      "pass": true
+    },
+    {
+      "name": "R3 table bytes dashboard_data/Partner.csv",
+      "pass": true
+    },
+    {
+      "name": "Concentration exact key inventory",
+      "pass": true
+    },
+    {
+      "name": "Concentration Native",
+      "pass": true
+    },
+    {
+      "name": "Concentration Aggregate",
+      "pass": true
+    },
+    {
+      "name": "Concentration Product",
+      "pass": true
+    },
+    {
+      "name": "Concentration Gap",
+      "pass": true
+    },
+    {
+      "name": "Concentration Partners",
+      "pass": true
+    },
+    {
+      "name": "Concentration Markets",
+      "pass": true
+    },
+    {
+      "name": "effective partner formula",
+      "pass": true
+    },
+    {
+      "name": "Product exposure exact key inventory",
+      "pass": true
+    },
+    {
+      "name": "Product exposure Native",
+      "pass": true
+    },
+    {
+      "name": "Product exposure Relationships",
+      "pass": true
+    },
+    {
+      "name": "Product exposure ImporterOnly",
+      "pass": true
+    },
+    {
+      "name": "Product exposure ExporterOnly",
+      "pass": true
+    },
+    {
+      "name": "Product exposure Mutual",
+      "pass": true
+    },
+    {
+      "name": "Product exposure Majority",
+      "pass": true
+    },
+    {
+      "name": "Product exposure Share",
+      "pass": true
+    },
+    {
+      "name": "lexical product codes",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product1995",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1995importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1995exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1995mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1995neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 1995",
+      "pass": true
+    },
+    {
+      "name": "majority share product1995",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product1996",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1996importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1996exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1996mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1996neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 1996",
+      "pass": true
+    },
+    {
+      "name": "majority share product1996",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product1997",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1997importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1997exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1997mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1997neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 1997",
+      "pass": true
+    },
+    {
+      "name": "majority share product1997",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product1998",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1998importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1998exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1998mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1998neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 1998",
+      "pass": true
+    },
+    {
+      "name": "majority share product1998",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product1999",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1999importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1999exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1999mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product1999neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 1999",
+      "pass": true
+    },
+    {
+      "name": "majority share product1999",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2000",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2000importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2000exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2000mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2000neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2000",
+      "pass": true
+    },
+    {
+      "name": "majority share product2000",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2001",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2001importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2001exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2001mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2001neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2001",
+      "pass": true
+    },
+    {
+      "name": "majority share product2001",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2002",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2002importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2002exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2002mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2002neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2002",
+      "pass": true
+    },
+    {
+      "name": "majority share product2002",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2003",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2003importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2003exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2003mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2003neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2003",
+      "pass": true
+    },
+    {
+      "name": "majority share product2003",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2004",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2004importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2004exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2004mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2004neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2004",
+      "pass": true
+    },
+    {
+      "name": "majority share product2004",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2005",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2005importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2005exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2005mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2005neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2005",
+      "pass": true
+    },
+    {
+      "name": "majority share product2005",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2006",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2006importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2006exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2006mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2006neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2006",
+      "pass": true
+    },
+    {
+      "name": "majority share product2006",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2007",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2007importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2007exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2007mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2007neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2007",
+      "pass": true
+    },
+    {
+      "name": "majority share product2007",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2008",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2008importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2008exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2008mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2008neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2008",
+      "pass": true
+    },
+    {
+      "name": "majority share product2008",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2009",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2009importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2009exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2009mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2009neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2009",
+      "pass": true
+    },
+    {
+      "name": "majority share product2009",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2010",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2010importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2010exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2010mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2010neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2010",
+      "pass": true
+    },
+    {
+      "name": "majority share product2010",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2011",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2011importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2011exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2011mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2011neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2011",
+      "pass": true
+    },
+    {
+      "name": "majority share product2011",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2012",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2012importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2012exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2012mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2012neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2012",
+      "pass": true
+    },
+    {
+      "name": "majority share product2012",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2013",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2013importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2013exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2013mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2013neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2013",
+      "pass": true
+    },
+    {
+      "name": "majority share product2013",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2014",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2014importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2014exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2014mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2014neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2014",
+      "pass": true
+    },
+    {
+      "name": "majority share product2014",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2015",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2015importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2015exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2015mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2015neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2015",
+      "pass": true
+    },
+    {
+      "name": "majority share product2015",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2016",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2016importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2016exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2016mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2016neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2016",
+      "pass": true
+    },
+    {
+      "name": "majority share product2016",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2017",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2017importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2017exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2017mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2017neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2017",
+      "pass": true
+    },
+    {
+      "name": "majority share product2017",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2018",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2018importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2018exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2018mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2018neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2018",
+      "pass": true
+    },
+    {
+      "name": "majority share product2018",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2019",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2019importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2019exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2019mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2019neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2019",
+      "pass": true
+    },
+    {
+      "name": "majority share product2019",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2020",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2020importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2020exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2020mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2020neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2020",
+      "pass": true
+    },
+    {
+      "name": "majority share product2020",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2021",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2021importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2021exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2021mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2021neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2021",
+      "pass": true
+    },
+    {
+      "name": "majority share product2021",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2022",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2022importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2022exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2022mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2022neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2022",
+      "pass": true
+    },
+    {
+      "name": "majority share product2022",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2023",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2023importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2023exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2023mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2023neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2023",
+      "pass": true
+    },
+    {
+      "name": "majority share product2023",
+      "pass": true
+    },
+    {
+      "name": "exposure scope product2024",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2024importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2024exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2024mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share product2024neither",
+      "pass": true
+    },
+    {
+      "name": "explicit product unobserved 2024",
+      "pass": true
+    },
+    {
+      "name": "majority share product2024",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate1995",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1995importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1995exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1995mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1995neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate1995",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate1996",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1996importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1996exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1996mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1996neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate1996",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate1997",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1997importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1997exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1997mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1997neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate1997",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate1998",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1998importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1998exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1998mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1998neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate1998",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate1999",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1999importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1999exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1999mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate1999neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate1999",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2000",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2000importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2000exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2000mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2000neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2000",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2001",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2001importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2001exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2001mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2001neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2001",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2002",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2002importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2002exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2002mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2002neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2002",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2003",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2003importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2003exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2003mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2003neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2003",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2004",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2004importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2004exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2004mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2004neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2004",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2005",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2005importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2005exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2005mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2005neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2005",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2006",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2006importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2006exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2006mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2006neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2006",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2007",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2007importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2007exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2007mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2007neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2007",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2008",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2008importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2008exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2008mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2008neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2008",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2009",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2009importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2009exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2009mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2009neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2009",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2010",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2010importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2010exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2010mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2010neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2010",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2011",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2011importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2011exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2011mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2011neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2011",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2012",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2012importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2012exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2012mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2012neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2012",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2013",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2013importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2013exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2013mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2013neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2013",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2014",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2014importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2014exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2014mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2014neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2014",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2015",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2015importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2015exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2015mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2015neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2015",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2016",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2016importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2016exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2016mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2016neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2016",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2017",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2017importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2017exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2017mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2017neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2017",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2018",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2018importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2018exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2018mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2018neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2018",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2019",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2019importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2019exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2019mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2019neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2019",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2020",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2020importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2020exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2020mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2020neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2020",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2021",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2021importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2021exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2021mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2021neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2021",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2022",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2022importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2022exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2022mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2022neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2022",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2023",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2023importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2023exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2023mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2023neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2023",
+      "pass": true
+    },
+    {
+      "name": "exposure scope aggregate2024",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2024importer_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2024exporter_only",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2024mutual",
+      "pass": true
+    },
+    {
+      "name": "exposure saved share aggregate2024neither",
+      "pass": true
+    },
+    {
+      "name": "majority share aggregate2024",
+      "pass": true
+    },
+    {
+      "name": "Economic exact key inventory",
+      "pass": true
+    },
+    {
+      "name": "Economic Entities",
+      "pass": true
+    },
+    {
+      "name": "Economic Coverage",
+      "pass": true
+    },
+    {
+      "name": "Economic Rho",
+      "pass": true
+    },
+    {
+      "name": "Economic MonetaryRho",
+      "pass": true
+    },
+    {
+      "name": "Economic EntityCoverage",
+      "pass": true
+    },
+    {
+      "name": "Structural exact key inventory",
+      "pass": true
+    },
+    {
+      "name": "Structural Entities",
+      "pass": true
+    },
+    {
+      "name": "Structural EntityShare",
+      "pass": true
+    },
+    {
+      "name": "Structural ValueShare",
+      "pass": true
+    },
+    {
+      "name": "Structural Coverage",
+      "pass": true
+    },
+    {
+      "name": "Decomposition exact key inventory",
+      "pass": true
+    },
+    {
+      "name": "Decomposition FullChange",
+      "pass": true
+    },
+    {
+      "name": "Decomposition SharedChange",
+      "pass": true
+    },
+    {
+      "name": "Decomposition Within",
+      "pass": true
+    },
+    {
+      "name": "Decomposition Reweight",
+      "pass": true
+    },
+    {
+      "name": "Decomposition EarlierBridge",
+      "pass": true
+    },
+    {
+      "name": "Decomposition LaterBridge",
+      "pass": true
+    },
+    {
+      "name": "Decomposition EarlierCoverage",
+      "pass": true
+    },
+    {
+      "name": "Decomposition LaterCoverage",
+      "pass": true
+    },
+    {
+      "name": "ForecastAggregate exact key inventory",
+      "pass": true
+    },
+    {
+      "name": "ForecastAggregate MAE",
+      "pass": true
+    },
+    {
+      "name": "ForecastAggregate Scored",
+      "pass": true
+    },
+    {
+      "name": "ForecastAnnual exact key inventory",
+      "pass": true
+    },
+    {
+      "name": "ForecastAnnual MAE",
+      "pass": true
+    },
+    {
+      "name": "ForecastAnnual Scored",
+      "pass": true
+    },
+    {
+      "name": "ForecastSensitivity exact key inventory",
+      "pass": true
+    },
+    {
+      "name": "ForecastSensitivity MAE",
+      "pass": true
+    },
+    {
+      "name": "ForecastSensitivity Retained",
+      "pass": true
+    },
+    {
+      "name": "ForecastSensitivity RetainedValue",
+      "pass": true
+    },
+    {
+      "name": "ForecastSensitivity OriginalValue",
+      "pass": true
+    },
+    {
+      "name": "Forecast decisions exact key inventory",
+      "pass": true
+    },
+    {
+      "name": "Forecast decisions Skill",
+      "pass": true
+    },
+    {
+      "name": "Forecast decisions Wins",
+      "pass": true
+    },
+    {
+      "name": "all archived dispositions exact",
+      "pass": true
+    },
+    {
+      "name": "paired sensitivity support",
+      "pass": true
+    },
+    {
+      "name": "56 qualifications exact",
+      "pass": true
+    },
+    {
+      "name": "8 unique page IDs",
+      "pass": true
+    },
+    {
+      "name": "implemented page 85191ff5767e030e5697",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "implemented page 5b7c46c44be36a54317b",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "implemented page 2471c7df2ab055ca2b91",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "implemented page 94fbe63b504be001c2ab",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "implemented page eadc296a10176b0569d0",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "implemented page 1db11d8fa60ecb6cca73",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "implemented page e717b957e1bba1249fd4",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "implemented page 32ba71c591744a1f2467",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    },
+    {
+      "name": "interaction enum",
+      "pass": true
+    }
+  ],
+  "desktop_DAX_engine": "NOT RUN",
+  "desktop_rendering": "NOT RUN"
+}

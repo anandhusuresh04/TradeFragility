@@ -1,0 +1,179 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 48,
+    "top": 7,
+    "bottom": 6
+  },
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Disposition count\"])"
+    },
+    {
+      "calculate": "replace(datum.Disposition, /_/g, \" \")",
+      "as": "Readable disposition"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#91B5D1",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "x": {
+          "field": "Disposition count",
+          "type": "quantitative",
+          "title": "Archived comparisons",
+          "scale": {
+            "zero": true
+          },
+          "axis": {
+            "tickMinStep": 1
+          }
+        },
+        "x2": {
+          "datum": 0
+        },
+        "y": {
+          "field": "Readable disposition",
+          "type": "nominal",
+          "title": null,
+          "sort": {
+            "field": "Disposition count",
+            "order": "descending"
+          },
+          "axis": {
+            "labelLimit": 210
+          }
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 105,
+        "color": "#39C6B2"
+      },
+      "encoding": {
+        "x": {
+          "field": "Disposition count",
+          "type": "quantitative",
+          "title": "Archived comparisons",
+          "scale": {
+            "zero": true
+          },
+          "axis": {
+            "tickMinStep": 1
+          }
+        },
+        "y": {
+          "field": "Readable disposition",
+          "type": "nominal",
+          "title": null,
+          "sort": {
+            "field": "Disposition count",
+            "order": "descending"
+          },
+          "axis": {
+            "labelLimit": 210
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Disposition",
+            "type": "nominal"
+          },
+          {
+            "field": "Disposition count",
+            "type": "quantitative",
+            "format": "d"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 9,
+        "fontSize": 12,
+        "color": "#F2F5F8"
+      },
+      "encoding": {
+        "x": {
+          "field": "Disposition count",
+          "type": "quantitative",
+          "title": "Archived comparisons",
+          "scale": {
+            "zero": true
+          },
+          "axis": {
+            "tickMinStep": 1
+          }
+        },
+        "y": {
+          "field": "Readable disposition",
+          "type": "nominal",
+          "title": null,
+          "sort": {
+            "field": "Disposition count",
+            "order": "descending"
+          },
+          "axis": {
+            "labelLimit": 210
+          }
+        },
+        "text": {
+          "field": "Disposition count",
+          "type": "quantitative",
+          "format": "d"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "status": "V6_STATIC_CANDIDATE_DESKTOP_REQUIRED",
+  "v5_manifest_verified": 711,
+  "charts": [
+    {
+      "page": 1,
+      "id": "519af092c2d2325f3add",
+      "source": "519af092c2d2325f3add",
+      "title": "Thirty years of recorded trade",
+      "kind": "replacement",
+      "fields": [
+        "Annual.Year",
+        "Annual.Global Trend Tn",
+        "Annual.Trend YoY"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 1,
+      "id": "082b4fd113a2f8030b13",
+      "source": "519af092c2d2325f3add",
+      "title": "Exporter rank trajectories",
+      "kind": "new companion",
+      "fields": [
+        "Geo.Year",
+        "Geo.Label",
+        "Geo.V6 Export rank history"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 2,
+      "id": "8f1de7ca6650c76e8107",
+      "source": "f3a6f6b5ff0d570a589e",
+      "title": "Counterpart relationship network",
+      "kind": "new companion",
+      "fields": [
+        "Partner.Label",
+        "Pair.Explorer top share",
+        "Pair.Explorer top partner"
+      ],
+      "provider": "vega",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 3,
+      "id": "22f177cf70f2ab5ce386",
+      "source": "22f177cf70f2ab5ce386",
+      "title": "Portfolio concentration landscape",
+      "kind": "replacement",
+      "fields": [
+        "Concentration.Label",
+        "Concentration.Aggregate partner HHI",
+        "Concentration.Weighted product-market HHI",
+        "Concentration.Scatter portfolio USD B",
+        "Concentration.Scatter gap",
+        "Concentration.Scatter observed partners",
+        "Concentration.Scatter effective partners",
+        "Concentration.V6 Focal highlight"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 3,
+      "id": "785422a5d2e27fdee706",
+      "source": "785422a5d2e27fdee706",
+      "title": "Two concentration lenses",
+      "kind": "replacement",
+      "fields": [
+        "Concentration.Year",
+        "Concentration.Aggregate HHI history",
+        "Concentration.Product HHI history"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 3,
+      "id": "194990bde84d8844622e",
+      "source": "22f177cf70f2ab5ce386",
+      "title": "Distribution of aggregation gaps",
+      "kind": "new companion",
+      "fields": [
+        "Concentration.Label",
+        "Concentration.Scatter gap"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 4,
+      "id": "2d5e4f445608a8d82b06",
+      "source": "2d5e4f445608a8d82b06",
+      "title": "Endpoint exposure history matrix",
+      "kind": "replacement",
+      "fields": [
+        "ExposureMix.DisplayCategory",
+        "ExposureMix.Exposure annual heat",
+        "ExposureMix.Year"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 5,
+      "id": "7d89c1dab2c91b007b77",
+      "source": "7d89c1dab2c91b007b77",
+      "title": "Two weighting perspectives",
+      "kind": "replacement",
+      "fields": [
+        "Economic.Year",
+        "Economic.Equal entity rank association",
+        "Economic.Monetary rank association"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 5,
+      "id": "9aed4a5ecfd5bb9cacdb",
+      "source": "9aed4a5ecfd5bb9cacdb",
+      "title": "Economic scale and portfolio structure",
+      "kind": "replacement",
+      "fields": [
+        "EconProfiles.Label",
+        "EconProfiles.Log10 nominal GDP (USD)",
+        "EconProfiles.Selected structural outcome",
+        "EconProfiles.Profile portfolio B",
+        "EconProfiles.Nominal GDP (USD billions)",
+        "EconProfiles.Profile mapping"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 6,
+      "id": "fae38b654c33bbcf5675",
+      "source": "fae38b654c33bbcf5675",
+      "title": "Structural profile: entities versus money",
+      "kind": "replacement",
+      "fields": [
+        "Structural.ProfileLabel",
+        "Structural.Profile entity share",
+        "Structural.Profile value share",
+        "Structural.Profile support share"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 6,
+      "id": "e725f8ad61d8f81c2fd8",
+      "source": "e725f8ad61d8f81c2fd8",
+      "title": "Accounting bridge: four components",
+      "kind": "replacement",
+      "fields": [
+        "DecompositionComponents.Component",
+        "DecompositionComponents.Selected accounting component"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 7,
+      "id": "cae73c364033256e3c73",
+      "source": "cae73c364033256e3c73",
+      "title": "Archived model error leaderboard",
+      "kind": "replacement",
+      "fields": [
+        "ForecastAggregate.Model",
+        "ForecastAggregate.Archived MAE",
+        "ForecastAggregate.V5 model description"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 7,
+      "id": "372e370311f68c5669ca",
+      "source": "372e370311f68c5669ca",
+      "title": "Persistence versus integrated model",
+      "kind": "replacement",
+      "fields": [
+        "ForecastAnnual.Year",
+        "ForecastAnnual.B0 annual MAE",
+        "ForecastAnnual.M3 annual MAE"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 7,
+      "id": "0a02980ccd3a2170d6e4",
+      "source": "0a02980ccd3a2170d6e4",
+      "title": "Robustness: signed skill vs M2",
+      "kind": "replacement",
+      "fields": [
+        "ForecastSensitivity.Scenario",
+        "ForecastSensitivity.Sensitivity M3 skill vs M2",
+        "ForecastSensitivity.Sensitivity retained value share"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 8,
+      "id": "8df50d3436273f328fea",
+      "source": "8df50d3436273f328fea",
+      "title": "Archived predictive decision inventory",
+      "kind": "replacement",
+      "fields": [
+        "ForecastDecisions.Disposition",
+        "ForecastDecisions.Disposition count"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    },
+    {
+      "page": 8,
+      "id": "419d36db95c6786bc8f5",
+      "source": "419d36db95c6786bc8f5",
+      "title": "Original N04 / N05 publication controls",
+      "kind": "replacement",
+      "fields": [
+        "ClaimControls.Registry",
+        "ClaimControls.Publication",
+        "ClaimControls.Control count"
+      ],
+      "provider": "vegaLite",
+      "runtime": "DESKTOP_PENDING"
+    }
+  ],
+  "new_visuals": [
+    "082b4fd113a2f8030b13",
+    "8f1de7ca6650c76e8107",
+    "194990bde84d8844622e"
+  ],
+  "presentation_measures": [
+    {
+      "table": "Geo",
+      "name": "V6 Export rank history",
+      "expression": "VAR c = SELECTEDVALUE(Geo[Code]) VAR anchor = CALCULATE(SELECTEDVALUE(Geo[Rank]), REMOVEFILTERS(Geo), REMOVEFILTERS(DimYear), Geo[Code] = c, Geo[Role] = \"exporter\", Geo[Year] = 2024) RETURN IF(HASONEVALUE(Geo[Year]) && NOT ISBLANK(c) && NOT ISBLANK(anchor) && anchor <= 10, CALCULATE(SELECTEDVALUE(Geo[Rank]), Geo[Role] = \"exporter\"))"
+    },
+    {
+      "table": "Concentration",
+      "name": "V6 Focal highlight",
+      "expression": "VAR c = IF(ISFILTERED(Focal[Label]), SELECTEDVALUE(Focal[Code]), \"156\") RETURN IF(NOT ISBLANK(c) && NOT ISBLANK([Scatter aggregate HHI]) && NOT ISBLANK([Scatter product HHI]), IF(SELECTEDVALUE(Concentration[Code]) = c, 1, 0))"
+    }
+  ],
+  "data_unchanged": true,
+  "secondary_pages_unchanged": true,
+  "desktop_runtime_tested": false
+}

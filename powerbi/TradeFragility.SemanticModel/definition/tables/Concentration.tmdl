@@ -1,0 +1,380 @@
+table Concentration
+	lineageTag: dc67af07-270a-5c03-9f47-a7ed58f9c83a
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Portfolio aggregate HHI' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 29c7e50c-beb4-5ce9-8929-5356c7a7ea5a
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Portfolio product HHI' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: bd258026-18f8-58f5-83e2-88be99f9414f
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Portfolio HHI gap' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: e8f524fe-f884-5dd3-9622-29466be71389
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Observed partners' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Partners]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))
+		displayFolder: Concentration research
+		formatString: #,##0
+		lineageTag: 9d39256f-76cf-53fc-aa60-a25d5becc087
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Effective partners' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Effective]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))
+		displayFolder: Concentration research
+		formatString: 0.0
+		lineageTag: 8bef9189-4a90-5482-bab1-0506f61ffaa2
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Aggregate HHI history' = VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(HASONEVALUE(Concentration[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 782bba99-7977-594e-8ec7-02f2c87d74b1
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Product HHI history' = VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(HASONEVALUE(Concentration[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 11b55a02-2feb-5739-aaf0-7c217c4a8717
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Largest HHI gaps' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel),CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[GapRank]<=5))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: daee1b34-9a90-510d-a283-f76f8dddf673
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Scatter aggregate HHI' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 75b30095-f1ce-5a29-a191-4230362da3d1
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Scatter product HHI' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: be728309-7e22-5be2-ad5b-742799a985d3
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Scatter portfolio USD B' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Native]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc)/1000000)
+		displayFolder: Concentration research
+		formatString: $#,##0.00"B"
+		lineageTag: 2a190bcc-8272-5d7f-b445-c2238fb1d827
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Scatter gap' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 8ce6572f-0187-527a-b7f6-bc0b04f46401
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Scatter observed partners' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Partners]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))
+		displayFolder: Concentration research
+		formatString: 0
+		lineageTag: f87f8fa6-e09e-59d2-bcd5-ba792ce801cb
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Scatter effective partners' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Effective]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))
+		displayFolder: Concentration research
+		formatString: 0.0
+		lineageTag: 1cbf1594-34a5-515a-805d-07192c28cc54
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Concentration context' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") VAR focalLabel=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Label]),"China [156]") RETURN IF(ISBLANK(yr)||ISBLANK(dr)||ISBLANK(sc)||ISBLANK(focalLabel),"Select a single year, role, scope and focal entity",focalLabel & " | " & dr & " | " & FORMAT(yr,"0") & " | " & sc)
+		displayFolder: Concentration research
+		lineageTag: ecf5b00f-bac4-5b78-a20f-621a01c9e315
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Aggregate partner HHI' = [Scatter aggregate HHI]
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: a1cfe8aa-d159-5d93-bc84-ee55ec5b502d
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Weighted product-market HHI' = [Scatter product HHI]
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: fa0fab5d-84d9-529e-8ca2-597a4b515e52
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Ranked portfolio value (USD B)' = IF(NOT ISBLANK([Largest HHI gaps]),[Scatter portfolio USD B])
+		displayFolder: Concentration research
+		formatString: $#,##0.00"B"
+		lineageTag: e8c314a1-3cbd-5a99-b132-b7a366c1c682
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Ranked observed partners' = IF(NOT ISBLANK([Largest HHI gaps]),[Scatter observed partners])
+		displayFolder: Concentration research
+		formatString: 0
+		lineageTag: f8c6bf86-9147-5151-ade5-7741c239a36c
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab A label' = COALESCE(IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Label]),"China [156]"),"Select one reporting entity")
+		displayFolder: Concentration research
+		lineageTag: 4dc3e356-6f13-5693-ba9a-e673389ca07e
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab A aggregate HHI' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 8c8a60b1-5fa2-5fdb-bc10-294d5c15b231
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab A product HHI' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 3f252515-2cec-50ef-8953-411b85478811
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab A gap' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: fd2bc592-e5b6-5409-98d2-055ccc2789c3
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab A trade USD B' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Native]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c) / 1000000)
+		displayFolder: Concentration research
+		formatString: $#,##0.00"B"
+		lineageTag: 878d42fa-9ae5-5ef3-acf3-bdee5502fac7
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab A partners' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Partners]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0
+		lineageTag: 0d1d30a8-5e9a-53b9-a069-0ef839cdb2a7
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab A effective partners' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Effective]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.0
+		lineageTag: c9e5fb55-ec3e-50b5-972b-df1cffbbe46c
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab A product history' = VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 0f091ac5-7777-59b2-b494-0cf96096e874
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab A aggregate history' = VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),"156") RETURN IF(HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 9eab249c-1198-50a6-8985-a50d0a69c9c1
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab B label' = COALESCE(IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Label]),"USA [842]"),"Select one reporting entity")
+		displayFolder: Concentration research
+		lineageTag: ef70ff00-48f3-5592-aba7-9c98d8a7f0ed
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab B aggregate HHI' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),"842") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 1e2ba038-919e-5644-9d44-f881a0d7ffcc
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab B product HHI' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),"842") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 7e6cfb45-45d9-5497-b1ff-b78d39de3cfb
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab B gap' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),"842") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: edae81f4-d91b-55e6-adf4-1040ae6702f8
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab B trade USD B' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),"842") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Native]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c) / 1000000)
+		displayFolder: Concentration research
+		formatString: $#,##0.00"B"
+		lineageTag: 2a3431f8-2c19-5c15-a0ae-04e95b020417
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab B partners' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),"842") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Partners]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0
+		lineageTag: 5e674013-354a-5f63-8d06-e0779457c699
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab B effective partners' = VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),"842") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Effective]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.0
+		lineageTag: db6bcf15-640a-5ebb-b993-097c4dd5b778
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab B product history' = VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),"842") RETURN IF(HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 018a96b9-3cb7-5ce2-a609-53f3d41ff327
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab B aggregate history' = VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),"842") RETURN IF(HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Role]=r,Concentration[Scope]="full",Concentration[Code]=c))
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 9163f963-c66f-5701-b758-7031c3014389
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lab gap difference' = IF(NOT ISBLANK([Lab A gap])&&NOT ISBLANK([Lab B gap]),[Lab A gap]-[Lab B gap])
+		displayFolder: Concentration research
+		formatString: 0.000;-0.000;0.000
+		lineageTag: 2c9e315e-994f-52fc-9334-024017d1252d
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Hover entity title' = IF(HASONEVALUE(Concentration[Label]),SELECTEDVALUE(Concentration[Label]),"Hover one reporting entity")
+		displayFolder: Concentration research
+		lineageTag: 4c4509d5-d382-5022-84b0-d024552db60a
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Hover context' = IF(HASONEVALUE(Concentration[Label]),FORMAT([Selected Year],"0") & " | " & [Selected Direction] & " | " & IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full"))
+		displayFolder: Concentration research
+		lineageTag: 18a92630-c066-5027-999a-fe268ce59ea0
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Hover aggregate HHI' = IF(HASONEVALUE(Concentration[Label]),[Scatter aggregate HHI])
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 4b2977fa-0b69-5b70-9643-49fc997054c5
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Hover product HHI' = IF(HASONEVALUE(Concentration[Label]),[Scatter product HHI])
+		displayFolder: Concentration research
+		formatString: 0.000
+		lineageTag: 47fdd287-46eb-5197-9db0-fd57870531be
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Hover trade value' = IF(HASONEVALUE(Concentration[Label]),[Scatter portfolio USD B])
+		displayFolder: Concentration research
+		formatString: $#,##0.00"B"
+		lineageTag: 7c1b89a2-63c7-5bca-a39a-3b8394bd95a4
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Hover observed partners' = IF(HASONEVALUE(Concentration[Label]),[Scatter observed partners])
+		displayFolder: Concentration research
+		formatString: 0
+		lineageTag: 74076060-2827-5df3-a113-d725de0bf46c
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Hover effective partners' = IF(HASONEVALUE(Concentration[Label]),[Scatter effective partners])
+		displayFolder: Concentration research
+		formatString: 0.0
+		lineageTag: 114fc845-5836-5bb0-9f24-a72bad8eb4f2
+
+	/// Dynamic comparison of two accepted full-scope portfolios; no risk inference.
+	measure 'V5 lab interpretation' = VAR ap=[Lab A partners] VAR bp=[Lab B partners] VAR ae=[Lab A effective partners] VAR be=[Lab B effective partners] RETURN IF(ISBLANK(ap)||ISBLANK(bp)||ISBLANK(ae)||ISBLANK(be),"Choose two supported portfolios.","Observed partners: " & FORMAT(ap,"0") & " vs " & FORMAT(bp,"0") & " | Effective partners: " & FORMAT(ae,"0.0") & " vs " & FORMAT(be,"0.0") & ". Counts and monetary diversification differ.")
+		displayFolder: V5 Presentation
+		lineageTag: 5499312a-a6f8-593a-b9c1-b8f9e977887b
+
+	/// History of the single drillthrough reporting code, selected role and archived scope.
+	measure 'V5 drill aggregate history' = VAR r=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") RETURN IF(HASONEVALUE(Concentration[Label])&&HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(sc),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Role]=r,Concentration[Scope]=sc))
+		formatString: 0.000
+		displayFolder: V5 Presentation
+		lineageTag: 1396a217-4b7e-50f9-b810-f43e3a0499ae
+
+	/// History of the single drillthrough reporting code, selected role and archived scope.
+	measure 'V5 drill product history' = VAR r=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),"full") RETURN IF(HASONEVALUE(Concentration[Label])&&HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(sc),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Role]=r,Concentration[Scope]=sc))
+		formatString: 0.000
+		displayFolder: V5 Presentation
+		lineageTag: 77e811d3-585b-5240-89e0-dc9c61f600a8
+
+	/// V6 presentation only; derived from accepted curated data.
+	measure 'V6 Focal highlight' = VAR c = IF(ISFILTERED(Focal[Label]), SELECTEDVALUE(Focal[Code]), "156") RETURN IF(NOT ISBLANK(c) && NOT ISBLANK([Scatter aggregate HHI]) && NOT ISBLANK([Scatter product HHI]), IF(SELECTEDVALUE(Concentration[Code]) = c, 1, 0))
+		displayFolder: V6 Presentation
+		formatString: 0
+		lineageTag: 1d4e027e-87b3-5041-8618-0e0c95a53679
+
+	column Year
+		dataType: int64
+		lineageTag: 5df2a6f3-b98b-546a-8df4-6ef1d1ff8a2c
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Role
+		dataType: string
+		lineageTag: ba22e3ef-c83c-5a58-83f0-749f80bd499f
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Scope
+		dataType: string
+		lineageTag: 09b29348-1694-5bd0-b459-0455c54b56d5
+		summarizeBy: none
+		sourceColumn: Scope
+
+	column Code
+		dataType: string
+		lineageTag: 604e16e9-e1c7-5043-a24f-4f443aaba453
+		summarizeBy: none
+		sourceColumn: Code
+
+	column Label
+		dataType: string
+		lineageTag: 76e5435b-3e0d-58d5-9ef7-fb0429a7ed55
+		summarizeBy: none
+		sourceColumn: Label
+
+	column Native
+		dataType: double
+		lineageTag: 5e0ad94f-3197-5a75-a19a-2ce8a640b8f1
+		summarizeBy: none
+		sourceColumn: Native
+
+	column Aggregate
+		dataType: double
+		lineageTag: 205cf690-30a7-51f6-b8f9-02cc4c02d6b7
+		summarizeBy: none
+		sourceColumn: Aggregate
+
+	column Product
+		dataType: double
+		lineageTag: fa9da34d-4c8c-51b1-9f2b-31a4ea64b175
+		summarizeBy: none
+		sourceColumn: Product
+
+	column Gap
+		dataType: double
+		lineageTag: f27a752e-bb66-591c-a405-912c3ead9fec
+		summarizeBy: none
+		sourceColumn: Gap
+
+	column Partners
+		dataType: int64
+		lineageTag: b7293d62-1b68-5802-a62a-e9958d333f62
+		summarizeBy: none
+		sourceColumn: Partners
+
+	column Markets
+		dataType: int64
+		lineageTag: c4094542-2bb7-5378-ad97-a24da4652d22
+		summarizeBy: none
+		sourceColumn: Markets
+
+	column Effective
+		dataType: double
+		lineageTag: d393d466-afc3-5715-a876-60ad75ec598a
+		summarizeBy: none
+		sourceColumn: Effective
+
+	column GapRank
+		dataType: int64
+		lineageTag: 7373d503-a7b6-5dc6-bf9a-c792ce454e42
+		summarizeBy: none
+		sourceColumn: GapRank
+
+	partition Concentration = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Concentration.csv"), [Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Year", Int64.Type}, {"Role", type text}, {"Scope", type text}, {"Code", type text}, {"Label", type text}, {"Native", type number}, {"Aggregate", type number}, {"Product", type number}, {"Gap", type number}, {"Partners", Int64.Type}, {"Markets", Int64.Type}, {"Effective", type number}, {"GapRank", Int64.Type}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

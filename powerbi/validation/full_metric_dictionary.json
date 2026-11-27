@@ -1,0 +1,482 @@
+{
+  "tables": {
+    "Concentration": {
+      "grain": [
+        "Year",
+        "Role",
+        "Scope",
+        "Code"
+      ],
+      "scope": "N02 saved entity portfolios; separate scope denominators",
+      "rows": 40488,
+      "sha256": "19ecf5bc581ff3533d54001f2fabd262f1eb509f0aac40a4f5ebaa395f5b5858"
+    },
+    "ProductExposure": {
+      "grain": [
+        "Year",
+        "Code"
+      ],
+      "scope": "N03 full global year × HS product; strict majority; categories mutually exclusive",
+      "rows": 146967,
+      "sha256": "e1fc79a5d9956ed6cd0e6e6f671df7b4aead44ac51fe54daf202e60d5b12d08c"
+    },
+    "ExposureMix": {
+      "grain": [
+        "Year",
+        "Grain",
+        "Category"
+      ],
+      "scope": "N03 full scope strict >50% original denominator; unobserved remainder explicitly derived; product and aggregate distinct",
+      "rows": 270,
+      "sha256": "d3f65f350df16e0e460bf33358e500d6300d52f947f225ae887311f49b84396e"
+    },
+    "Economic": {
+      "grain": [
+        "Year",
+        "Role",
+        "Outcome"
+      ],
+      "scope": "N04 GDP/population common support; annual associations descriptive, not causal",
+      "rows": 150,
+      "sha256": "8fb105e9e3a3eb096a00c30837ce6e86d75b050c4361a84716ab714306e11545"
+    },
+    "Structural": {
+      "grain": [
+        "Year",
+        "Role",
+        "Measure",
+        "Population",
+        "Profile"
+      ],
+      "scope": "N05 EQ01 quartile profiles; counterpart-only exposure; retrospective sensitivity populations",
+      "rows": 720,
+      "sha256": "8d3af7901ed1aad2752e83032fbc62bf4ad9bcb07719cb7bcf046caf86fac60a"
+    },
+    "Decomposition": {
+      "grain": [
+        "YearFrom",
+        "YearTo",
+        "Role"
+      ],
+      "scope": "N05 EQ03 adjacent-year shared-code monetary weighted product HHI; bridges and components descriptive",
+      "rows": 58,
+      "sha256": "3d8f384ba1554318b2aad1d7898f5c7c60dee0dd0f33c2585ec631b5ba3cc590"
+    },
+    "ForecastAggregate": {
+      "grain": [
+        "Target",
+        "Role",
+        "Protocol",
+        "Model",
+        "Weight"
+      ],
+      "scope": "N06 immutable saved evaluation; no refits; annual-equal aggregates",
+      "rows": 288,
+      "sha256": "46eb06bb8ea1769b5b43bf6bba6a56934b1ffb5487746b82e9db08885adae9e1"
+    },
+    "ForecastAnnual": {
+      "grain": [
+        "Target",
+        "Role",
+        "Protocol",
+        "Model",
+        "Weight",
+        "Year"
+      ],
+      "scope": "N06 immutable saved evaluation; no refits; annual-equal aggregates",
+      "rows": 1656,
+      "sha256": "c27e3cc9b44436fb11c48cdc293a8b9111674e2daee893924045a9916566ffd9"
+    },
+    "ForecastSensitivity": {
+      "grain": [
+        "Target",
+        "Role",
+        "Protocol",
+        "Model",
+        "Weight",
+        "Sensitivity",
+        "Subgroup"
+      ],
+      "scope": "N06 immutable saved evaluation; no refits; annual-equal aggregates",
+      "rows": 4896,
+      "sha256": "fcc628845776e72eaa00c303e3062f698ae824716c0cb76cdec5edad39e54069"
+    },
+    "ForecastDecisions": {
+      "grain": [
+        "Target",
+        "Role",
+        "Protocol",
+        "Weight",
+        "Candidate",
+        "Comparator"
+      ],
+      "scope": "Original numerical dispositions, not a new scientific adjudication",
+      "rows": 192,
+      "sha256": "05a97d73172e80caa865f4906b111fec70b253d3f4877506bea825e913014e9e"
+    },
+    "Qualifications": {
+      "grain": [
+        "ID"
+      ],
+      "scope": "48 inherited and 8 predictive qualifications verbatim",
+      "rows": 56,
+      "sha256": "2aeacec20ee7b5e5ba6a074fd6ec70c0b34b1922a862507e3a9db0240e00ae93"
+    },
+    "ExposureDecisions": {
+      "grain": [
+        "Question"
+      ],
+      "scope": "Accepted N03 research decision table",
+      "rows": 6,
+      "sha256": "01ce6cb1380fbd604b4f7a28b91fbc3fe6a81e2f56958900852b90da1b6bb327"
+    },
+    "ClaimControls": {
+      "grain": [
+        "Registry",
+        "ID"
+      ],
+      "scope": "N04 original D1 decisions and N05 original E0 eligibility/disposition labels; no withheld propositions or inferred approval",
+      "rows": 130,
+      "sha256": "c6d20a71ccc5b83d063efd44467783a7b922e99ade6eb7088f34e11a7cca110e"
+    },
+    "ScopeChoice": {
+      "grain": [
+        "Scope"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 4,
+      "sha256": "9231887a49c707600fdea0038194894010133795d1021be3b0689bfa60a8b6b9"
+    },
+    "ProductChoice": {
+      "grain": [
+        "Label"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 5018,
+      "sha256": "7ccf5039d40bfb11dac4b92c32d3fa7793b3eb12c7ec0b00bbdc95462151d936"
+    },
+    "GrainChoice": {
+      "grain": [
+        "Grain"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 2,
+      "sha256": "1a3282b869b8521cd2d6c408e0afc3ac4b0442dec49802fb726c12f1a39e0063"
+    },
+    "ProfileChoice": {
+      "grain": [
+        "Population"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 3,
+      "sha256": "06f9dbf001f3c9f01d85082d970e4af7c70f4b9b15c58ad653984964ef26c9c0"
+    },
+    "ForecastTarget": {
+      "grain": [
+        "Target"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 2,
+      "sha256": "65ec4aab3c5328c14defb3c85a2b6c01ee8ba6a607859c53024d4afce72f396c"
+    },
+    "ForecastWeight": {
+      "grain": [
+        "Weight"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 2,
+      "sha256": "93ac552b5007fe7ec2690c5e377b38c1118786a7f7b9e8d6ef6d8e150beabc0c"
+    },
+    "ForecastProtocol": {
+      "grain": [
+        "Protocol"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 4,
+      "sha256": "991a22663b48f214e57066f65f6eed00953d661bbc286a9ce8f315de959736d7"
+    },
+    "EconOutcome": {
+      "grain": [
+        "Outcome"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 5,
+      "sha256": "fc147a103c9d8cb5ab0ef03bfb6fb9bf84fcef6d99ee51d1d6d2c2e601dcdd40"
+    }
+  },
+  "measures": {
+    "Pair": {
+      "Explorer value": {
+        "dax": "IF(ISFILTERED(Focal[Label]),IF(HASONEVALUE(Focal[Label]),[Selected Flow Bn]),CALCULATE([Selected Flow Bn],Focal[Code]=\"156\"))",
+        "format": "$#,##0.00\"B\""
+      },
+      "Explorer pairs": {
+        "dax": "IF(ISFILTERED(Focal[Label]),IF(HASONEVALUE(Focal[Label]),[Selected Flow Pairs]),CALCULATE([Selected Flow Pairs],Focal[Code]=\"156\"))",
+        "format": "#,##0"
+      },
+      "Explorer share": {
+        "dax": "IF(ISFILTERED(Focal[Label]),IF(HASONEVALUE(Focal[Label]),[Portfolio Share]),CALCULATE([Portfolio Share],Focal[Code]=\"156\"))",
+        "format": "0.0%"
+      },
+      "Explorer history": {
+        "dax": "IF(ISFILTERED(Focal[Label]),IF(HASONEVALUE(Focal[Label]),[Flow History Bn]),CALCULATE([Flow History Bn],Focal[Code]=\"156\"))",
+        "format": "$#,##0.0\"B\""
+      },
+      "Explorer context": {
+        "dax": "VAR FocalSel = IF(ISFILTERED(Focal[Label]), SELECTEDVALUE(Focal[Label]), \"China [156]\") RETURN IF(ISBLANK(FocalSel) || ISBLANK([Selected Year]) || ISBLANK([Selected Direction]), \"Select one focal, direction and year\", FocalSel & \" | \" & [Selected Direction] & \" | \" & FORMAT([Selected Year],\"0\"))",
+        "format": null
+      },
+      "Explorer top partner": {
+        "dax": "VAR ValSel = [Explorer value] VAR RankSel = RANKX(FILTER(ALLSELECTED(Partner[Label]), NOT ISBLANK([Explorer value])),[Explorer value],ValSel,DESC,DENSE) RETURN IF(NOT ISBLANK(ValSel) && RankSel <= 8,ValSel)",
+        "format": "$#,##0.0\"B\""
+      },
+      "Explorer top share": {
+        "dax": "IF(NOT ISBLANK([Explorer top partner]),[Explorer share])",
+        "format": "0.0%"
+      }
+    },
+    "Concentration": {
+      "Portfolio aggregate HHI": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))",
+        "format": "0.000"
+      },
+      "Portfolio product HHI": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))",
+        "format": "0.000"
+      },
+      "Portfolio HHI gap": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))",
+        "format": "0.000"
+      },
+      "Observed partners": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Partners]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))",
+        "format": "#,##0"
+      },
+      "Effective partners": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel), CALCULATE(SELECTEDVALUE(Concentration[Effective]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))",
+        "format": "0.0"
+      },
+      "Aggregate HHI history": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(HASONEVALUE(Concentration[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))",
+        "format": "0.000"
+      },
+      "Product HHI history": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") VAR CodeSel = IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(HASONEVALUE(Concentration[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel) && NOT ISBLANK(CodeSel),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[Code]=CodeSel))",
+        "format": "0.000"
+      },
+      "Largest HHI gaps": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ScopeSel = IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ScopeSel),CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=YearSel,Concentration[Role]=RoleSel,Concentration[Scope]=ScopeSel,Concentration[GapRank]<=5))",
+        "format": "0.000"
+      }
+    },
+    "ExposureMix": {
+      "Endpoint monetary share": {
+        "dax": "VAR YearSel = [Selected Year] VAR GrainSel = IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),\"product\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(GrainSel),CALCULATE(SELECTEDVALUE(ExposureMix[Share]),ExposureMix[Year]=YearSel,ExposureMix[Grain]=GrainSel))",
+        "format": "0.0%"
+      },
+      "Majority history": {
+        "dax": "VAR GrainSel = IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),\"product\") RETURN IF(HASONEVALUE(ExposureMix[Year]) && NOT ISBLANK(GrainSel),CALCULATE(SUM(ExposureMix[Share]),ExposureMix[Grain]=GrainSel,ExposureMix[Category] IN {\"Importer only\",\"Exporter only\",\"Mutual majority\"}))",
+        "format": "0.0%"
+      },
+      "Exposure annual heat": {
+        "dax": "VAR GrainSel = IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),\"product\") RETURN IF(HASONEVALUE(ExposureMix[Year]) && SELECTEDVALUE(ExposureMix[Year])>=2020 && HASONEVALUE(ExposureMix[Category]) && NOT ISBLANK(GrainSel),CALCULATE(SELECTEDVALUE(ExposureMix[Share]),ExposureMix[Grain]=GrainSel))",
+        "format": "0.0%"
+      }
+    },
+    "ProductExposure": {
+      "Product majority value": {
+        "dax": "VAR YearSel = [Selected Year] RETURN IF(NOT ISBLANK(YearSel),IF(ISFILTERED(ProductChoice[Label]),CALCULATE(SELECTEDVALUE(ProductExposure[Majority]),ProductExposure[Year]=YearSel,KEEPFILTERS(TREATAS(VALUES(ProductChoice[Label]),ProductExposure[Label])))/1000000,CALCULATE(SELECTEDVALUE(ProductExposure[Majority]),ProductExposure[Year]=YearSel,ProductExposure[Rank]<=5)/1000000))",
+        "format": "$#,##0.0\"B\""
+      },
+      "Product majority share": {
+        "dax": "VAR YearSel = [Selected Year] RETURN IF(NOT ISBLANK([Product majority value]),CALCULATE(SELECTEDVALUE(ProductExposure[Share]),ProductExposure[Year]=YearSel))",
+        "format": "0.0%"
+      }
+    },
+    "Economic": {
+      "Equal entity rank association": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(HASONEVALUE(Economic[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Rho]),Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))",
+        "format": "0.000"
+      },
+      "Monetary rank association": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(HASONEVALUE(Economic[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[MonetaryRho]),Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))",
+        "format": "0.000"
+      },
+      "Matched value coverage": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(HASONEVALUE(Economic[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Coverage]),Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))",
+        "format": "0.0%"
+      },
+      "Matched entities": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(HASONEVALUE(Economic[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Entities]),Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))",
+        "format": "#,##0"
+      },
+      "Reference equal rho": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Rho]),Economic[Year]=YearSel,Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))",
+        "format": "0.000"
+      },
+      "Reference monetary rho": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[MonetaryRho]),Economic[Year]=YearSel,Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))",
+        "format": "0.000"
+      },
+      "Reference support": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Coverage]),Economic[Year]=YearSel,Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))",
+        "format": "0.0%"
+      }
+    },
+    "Structural": {
+      "Profile entity share": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),\"full\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation) && HASONEVALUE(Structural[ProfileLabel]),CALCULATE(SELECTEDVALUE(Structural[EntityShare]),Structural[Year]=YearSel,Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation))",
+        "format": "0.0%"
+      },
+      "Profile value share": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),\"full\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation) && HASONEVALUE(Structural[ProfileLabel]),CALCULATE(SELECTEDVALUE(Structural[ValueShare]),Structural[Year]=YearSel,Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation))",
+        "format": "0.0%"
+      },
+      "Profile support share": {
+        "dax": "VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),\"full\") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation) && HASONEVALUE(Structural[ProfileLabel]),CALCULATE(SELECTEDVALUE(Structural[Coverage]),Structural[Year]=YearSel,Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation))",
+        "format": "0.0%"
+      },
+      "Low HHI high exposure history": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),\"full\") RETURN IF(HASONEVALUE(Structural[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(Structural[ValueShare]),Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation,Structural[Measure]=\"Product HHI\",Structural[Profile]=\"Low HHI / high exposure\"))",
+        "format": "0.0%"
+      },
+      "High HHI low exposure history": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),\"full\") RETURN IF(HASONEVALUE(Structural[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(Structural[ValueShare]),Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation,Structural[Measure]=\"Product HHI\",Structural[Profile]=\"High HHI / low exposure\"))",
+        "format": "0.0%"
+      }
+    },
+    "Decomposition": {
+      "Full HHI change": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo]) && NOT ISBLANK(RoleSel),CALCULATE(SELECTEDVALUE(Decomposition[FullChange]),Decomposition[Role]=RoleSel))",
+        "format": "0.0000"
+      },
+      "Shared HHI change": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo]) && NOT ISBLANK(RoleSel),CALCULATE(SELECTEDVALUE(Decomposition[SharedChange]),Decomposition[Role]=RoleSel))",
+        "format": "0.0000"
+      },
+      "Within outcome change": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo]) && NOT ISBLANK(RoleSel),CALCULATE(SELECTEDVALUE(Decomposition[Within]),Decomposition[Role]=RoleSel))",
+        "format": "0.0000"
+      },
+      "Monetary reweighting": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo]) && NOT ISBLANK(RoleSel),CALCULATE(SELECTEDVALUE(Decomposition[Reweight]),Decomposition[Role]=RoleSel))",
+        "format": "0.0000"
+      }
+    },
+    "ForecastAggregate": {
+      "Archived MAE": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAggregate[MAE]),ForecastAggregate[Role]=RoleSel,ForecastAggregate[Target]=TargetSel,ForecastAggregate[Weight]=WeightSel,ForecastAggregate[Protocol]=ProtocolOrPopulation))",
+        "format": "0.0000"
+      },
+      "Persistence MAE": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAggregate[MAE]),ForecastAggregate[Role]=RoleSel,ForecastAggregate[Target]=TargetSel,ForecastAggregate[Weight]=WeightSel,ForecastAggregate[Protocol]=ProtocolOrPopulation,ForecastAggregate[Model]=\"B0\"))",
+        "format": "0.0000"
+      },
+      "Integrated M3 MAE": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAggregate[MAE]),ForecastAggregate[Role]=RoleSel,ForecastAggregate[Target]=TargetSel,ForecastAggregate[Weight]=WeightSel,ForecastAggregate[Protocol]=ProtocolOrPopulation,ForecastAggregate[Model]=\"M3\"))",
+        "format": "0.0000"
+      },
+      "M3 relative to persistence": {
+        "dax": "IF(NOT ISBLANK([Integrated M3 MAE]) && [Persistence MAE]>0,1-DIVIDE([Integrated M3 MAE],[Persistence MAE]))",
+        "format": "0.0%"
+      }
+    },
+    "ForecastAnnual": {
+      "B0 annual MAE": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAnnual[MAE]),ForecastAnnual[Role]=RoleSel,ForecastAnnual[Target]=TargetSel,ForecastAnnual[Weight]=WeightSel,ForecastAnnual[Protocol]=ProtocolOrPopulation,ForecastAnnual[Model]=\"B0\"))",
+        "format": "0.0000"
+      },
+      "M3 annual MAE": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAnnual[MAE]),ForecastAnnual[Role]=RoleSel,ForecastAnnual[Target]=TargetSel,ForecastAnnual[Weight]=WeightSel,ForecastAnnual[Protocol]=ProtocolOrPopulation,ForecastAnnual[Model]=\"M3\"))",
+        "format": "0.0000"
+      }
+    },
+    "ForecastDecisions": {
+      "Archived pairwise skill": {
+        "dax": "IF(HASONEVALUE(ForecastDecisions[Comparison]),VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastDecisions[Skill]),ForecastDecisions[Role]=RoleSel,ForecastDecisions[Target]=TargetSel,ForecastDecisions[Weight]=WeightSel,ForecastDecisions[Protocol]=ProtocolOrPopulation)))",
+        "format": "0.0%"
+      },
+      "Archived disposition": {
+        "dax": "IF(HASONEVALUE(ForecastDecisions[Comparison]),VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastDecisions[Disposition]),ForecastDecisions[Role]=RoleSel,ForecastDecisions[Target]=TargetSel,ForecastDecisions[Weight]=WeightSel,ForecastDecisions[Protocol]=ProtocolOrPopulation)))",
+        "format": null
+      },
+      "Recorded wins": {
+        "dax": "IF(HASONEVALUE(ForecastDecisions[Comparison]),VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastDecisions[Wins]),ForecastDecisions[Role]=RoleSel,ForecastDecisions[Target]=TargetSel,ForecastDecisions[Weight]=WeightSel,ForecastDecisions[Protocol]=ProtocolOrPopulation)))",
+        "format": "0"
+      },
+      "Disposition count": {
+        "dax": "COUNTROWS(ForecastDecisions)",
+        "format": "0"
+      }
+    },
+    "ForecastSensitivity": {
+      "Sensitivity M3 MAE": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastSensitivity[MAE]),ForecastSensitivity[Role]=RoleSel,ForecastSensitivity[Target]=TargetSel,ForecastSensitivity[Weight]=WeightSel,ForecastSensitivity[Protocol]=ProtocolOrPopulation,ForecastSensitivity[Model]=\"M3\",ForecastSensitivity[Sensitivity] IN {\"R01\",\"R02\",\"R03\",\"R04\",\"R05\"}))",
+        "format": "0.0000"
+      },
+      "Sensitivity M2 MAE": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastSensitivity[MAE]),ForecastSensitivity[Role]=RoleSel,ForecastSensitivity[Target]=TargetSel,ForecastSensitivity[Weight]=WeightSel,ForecastSensitivity[Protocol]=ProtocolOrPopulation,ForecastSensitivity[Model]=\"M2\",ForecastSensitivity[Sensitivity] IN {\"R01\",\"R02\",\"R03\",\"R04\",\"R05\"}))",
+        "format": "0.0000"
+      },
+      "Sensitivity M3 skill vs M2": {
+        "dax": "IF(NOT ISBLANK([Sensitivity M3 MAE]) && [Sensitivity M2 MAE]>0,1-DIVIDE([Sensitivity M3 MAE],[Sensitivity M2 MAE]))",
+        "format": "0.0%"
+      },
+      "Retained sensitivity value": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastSensitivity[RetainedValue]),ForecastSensitivity[Role]=RoleSel,ForecastSensitivity[Target]=TargetSel,ForecastSensitivity[Weight]=WeightSel,ForecastSensitivity[Protocol]=ProtocolOrPopulation,ForecastSensitivity[Model]=\"M3\"))",
+        "format": "0.000"
+      },
+      "Original sensitivity value": {
+        "dax": "VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastSensitivity[OriginalValue]),ForecastSensitivity[Role]=RoleSel,ForecastSensitivity[Target]=TargetSel,ForecastSensitivity[Weight]=WeightSel,ForecastSensitivity[Protocol]=ProtocolOrPopulation,ForecastSensitivity[Model]=\"M3\"))",
+        "format": "0.000"
+      },
+      "Sensitivity retained value share": {
+        "dax": "IF(NOT ISBLANK([Sensitivity M3 MAE]),DIVIDE([Retained sensitivity value],[Original sensitivity value]))",
+        "format": "0.0%"
+      }
+    },
+    "ClaimControls": {
+      "Control count": {
+        "dax": "COUNTROWS(ClaimControls)",
+        "format": "0"
+      }
+    },
+    "Qualifications": {
+      "Restriction text": {
+        "dax": "IF(HASONEVALUE(Qualifications[ID]),SELECTEDVALUE(Qualifications[Restriction]),\"Select a qualification ID to read the full restriction.\")",
+        "format": null
+      },
+      "Qualification count": {
+        "dax": "COUNTROWS(Qualifications)",
+        "format": "0"
+      }
+    },
+    "ExposureDecisions": {
+      "Decision text": {
+        "dax": "SELECTEDVALUE(ExposureDecisions[Decision])",
+        "format": null
+      },
+      "Decision qualification": {
+        "dax": "SELECTEDVALUE(ExposureDecisions[Qualification])",
+        "format": null
+      }
+    },
+    "ScopeChoice": {},
+    "ProductChoice": {},
+    "GrainChoice": {},
+    "ProfileChoice": {},
+    "ForecastTarget": {},
+    "ForecastWeight": {},
+    "ForecastProtocol": {},
+    "EconOutcome": {}
+  },
+  "filter_contract": {
+    "02": "Year not applied to history; single focal; role-safe complete focal denominator",
+    "03": "Scope/focal/role select exact portfolio; year not applied to history; focal not applied to gap ranking",
+    "04": "Year to selected-year views; grain to global exposure only; product filter to global product ranking only",
+    "05": "Year to reference cards; role and outcome to common-support archive; other years blank",
+    "06": "Year to profile matrix; all years in history; fixed archived quartiles",
+    "07": "Protocol,target,weight,role identify exact saved evaluation; classifications frozen",
+    "08": "Qualification controls only affect qualification register; predictive dispositions and N03 decisions fixed"
+  }
+}

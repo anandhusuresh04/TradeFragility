@@ -1,0 +1,102 @@
+[
+  {
+    "id": "V2-01",
+    "correction": "MAE label precision five decimals",
+    "status": "Configured"
+  },
+  {
+    "id": "V2-02",
+    "correction": "All nine forecast models, ascending MAE, larger ranking",
+    "status": "Configured; actual visibility pending"
+  },
+  {
+    "id": "V2-03",
+    "correction": "Five primary sensitivities, enlarged signed chart",
+    "status": "Configured; actual visibility pending"
+  },
+  {
+    "id": "V2-04",
+    "correction": "Fixed negative prediction conclusion prominently displayed",
+    "status": "Configured"
+  },
+  {
+    "id": "V2-05",
+    "correction": "HHI ranking precision three decimals",
+    "status": "Configured"
+  },
+  {
+    "id": "V2-06",
+    "correction": "Scalar year axes; all observations retained",
+    "status": "Configured; Desktop scrollbar/labels pending"
+  },
+  {
+    "id": "V2-07",
+    "correction": "Readable product labels and exact full description tooltip",
+    "status": "Configured"
+  },
+  {
+    "id": "V2-08",
+    "correction": "Expanded heatmap and subtotal toggles",
+    "status": "Configured; visible rows/total suppression pending"
+  },
+  {
+    "id": "V2-09",
+    "correction": "Native HHI scatter with value bubbles and tooltips",
+    "status": "Configured; new visual Desktop pending"
+  },
+  {
+    "id": "V2-10",
+    "correction": "Accepted joint GDP-population portfolio scatter and support cards",
+    "status": "Configured; source readback passed"
+  },
+  {
+    "id": "V2-11",
+    "correction": "Grouped structural profiles; dynamic context",
+    "status": "Configured"
+  },
+  {
+    "id": "V2-12",
+    "correction": "Four signed accounting components and original full/shared history",
+    "status": "Configured; 58 full changes reconcile"
+  },
+  {
+    "id": "V2-13",
+    "correction": "Selected qualification reader, wrap and single-ID guard",
+    "status": "Configured; actual text wrapping pending"
+  },
+  {
+    "id": "V2-14",
+    "correction": "Original test archive fingerprint and preserved registers",
+    "status": "Configured"
+  },
+  {
+    "id": "V2-15",
+    "correction": "Verified geographic intelligence: reporting-code trade rankings and relationships",
+    "status": "Alternative implemented; historical maps deferred"
+  },
+  {
+    "id": "V2-16",
+    "correction": "Partner bar to history/detail, qualification row to reader",
+    "status": "Configured; local interactions pending"
+  },
+  {
+    "id": "V2-17",
+    "correction": "Replaced oversized static panels with dynamic/scatter analysis",
+    "status": "Configured"
+  },
+  {
+    "id": "V2-18",
+    "correction": "Report-wide chart typography, grid and layout refinements",
+    "status": "Configured; local visual review pending"
+  },
+  {
+    "id": "V2-19",
+    "correction": "Effective context cards on pages 02\u201307 (existing 01 context retained)",
+    "status": "Configured"
+  },
+  {
+    "id": "V2-20",
+    "correction": "Independent Python source and metric reconciliation plus Desktop DAX queries",
+    "status": "Python PASS; Desktop DAX execution pending"
+  }
+]

@@ -1,0 +1,258 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "e725f8ad61d8f81c2fd8",
+  "position": {
+    "x": 984,
+    "y": 667,
+    "width": 588,
+    "height": 278,
+    "z": 25000,
+    "tabOrder": 25000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DecompositionComponents"
+                    }
+                  },
+                  "Property": "Component"
+                }
+              },
+              "queryRef": "DecompositionComponents.Component",
+              "nativeQueryRef": "Component",
+              "displayName": "Component"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DecompositionComponents"
+                    }
+                  },
+                  "Property": "Selected accounting component"
+                }
+              },
+              "queryRef": "DecompositionComponents.Selected accounting component",
+              "nativeQueryRef": "Selected accounting component",
+              "displayName": "Change"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"width\":\"container\",\"height\":\"container\",\"background\":\"#14283D\",\"config\":{\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#365367\"}},\"transform\":[{\"filter\":\"isValid(datum.Change)\"},{\"calculate\":\"datum.Component === \\\"Within-outcome change\\\" ? 1 : datum.Component === \\\"Monetary reweighting\\\" ? 2 : datum.Component === \\\"Earlier bridge\\\" ? 3 : 4\",\"as\":\"Order\"},{\"window\":[{\"op\":\"sum\",\"field\":\"Change\",\"as\":\"End\"}],\"sort\":[{\"field\":\"Order\",\"order\":\"ascending\"}],\"frame\":[null,0]},{\"calculate\":\"datum.End - datum.Change\",\"as\":\"Start\"}],\"layer\":[{\"mark\":{\"type\":\"bar\",\"size\":35},\"encoding\":{\"x\":{\"field\":\"Component\",\"type\":\"nominal\",\"sort\":{\"field\":\"Order\",\"order\":\"ascending\"},\"axis\":{\"labelAngle\":-20,\"labelLimit\":120}},\"y\":{\"field\":\"End\",\"type\":\"quantitative\",\"title\":\"Cumulative HHI change\"},\"y2\":{\"field\":\"Start\"},\"color\":{\"condition\":{\"test\":\"datum.Change < 0\",\"value\":\"#C97B79\"},\"value\":\"#39C6B2\"},\"tooltip\":[{\"field\":\"Component\"},{\"field\":\"Change\",\"format\":\"+.5f\"},{\"field\":\"End\",\"format\":\"+.5f\"}]}},{\"mark\":{\"type\":\"rule\",\"strokeDash\":[4,4],\"color\":\"#AEC2D2\"},\"encoding\":{\"y\":{\"datum\":0,\"type\":\"quantitative\"}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Signed accounting components'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Full change = within + reweighting + both bridges'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

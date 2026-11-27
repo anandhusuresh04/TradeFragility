@@ -1,0 +1,58 @@
+table ProductNames
+	lineageTag: 50818288-47b1-59aa-b876-ca87ee8c72dc
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Full product description' = IF(NOT ISBLANK([Product majority value]),SELECTEDVALUE(ProductNames[Description]))
+		displayFolder: ProductNames research
+		lineageTag: 7563e5e3-b5a2-5779-b42d-417c308e8ab1
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 drill product title' = IF(HASONEVALUE(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[ShortLabel]),"Select one product at source")
+		displayFolder: V5 Presentation
+		lineageTag: 0ac71b41-b199-5b9b-85d4-a99512236974
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 drill product context' = IF(HASONEVALUE(ProductNames[ShortLabel])&&NOT ISBLANK([Selected Year]),"Global HS92 product | " & FORMAT([Selected Year],"0"),"No unique product/year context")
+		displayFolder: V5 Presentation
+		lineageTag: a36c18b5-c317-5704-93c0-95267f4cb862
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 drill product description' = IF(HASONEVALUE(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Description]),"Right-click a product bar and drill through from the source page.")
+		displayFolder: V5 Presentation
+		lineageTag: 2bc85e96-2d24-50be-8f90-29ec42f6b1aa
+
+	column Code
+		dataType: string
+		lineageTag: 60ecb52f-6d26-5b2b-a8e5-ff0a91c4622c
+		summarizeBy: none
+		sourceColumn: Code
+
+	column Label
+		dataType: string
+		lineageTag: a3f0b6b3-20d9-5d19-b969-82d0f20ab5af
+		summarizeBy: none
+		sourceColumn: Label
+
+	column ShortLabel
+		dataType: string
+		lineageTag: a79eaf2e-adea-5196-8571-838d70da91d7
+		summarizeBy: none
+		sourceColumn: ShortLabel
+
+	column Description
+		dataType: string
+		lineageTag: 1a08cfa6-70b0-5964-8434-88957230837e
+		summarizeBy: none
+		sourceColumn: Description
+
+	partition ProductNames = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ProductNames.csv"), [Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Code", type text}, {"Label", type text}, {"ShortLabel", type text}, {"Description", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

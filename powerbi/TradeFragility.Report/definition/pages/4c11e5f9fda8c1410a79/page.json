@@ -1,0 +1,259 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "4c11e5f9fda8c1410a79",
+  "displayName": "TT Global Product Profile",
+  "displayOption": "FitToPage",
+  "height": 440,
+  "width": 520,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1728'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Canvas_4c11e5f9fda8c1410a79.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "Canvas_4c11e5f9fda8c1410a79.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1728'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "164b1996794b9519762b",
+      "target": "62c064d27fd57957eb93",
+      "type": "NoFilter"
+    },
+    {
+      "source": "164b1996794b9519762b",
+      "target": "a2a66fc334f7c8a375c6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "164b1996794b9519762b",
+      "target": "e2ef61bd62cd55c62e76",
+      "type": "NoFilter"
+    },
+    {
+      "source": "164b1996794b9519762b",
+      "target": "e81521e728729bc2a800",
+      "type": "NoFilter"
+    },
+    {
+      "source": "164b1996794b9519762b",
+      "target": "b09606a321ef77e04982",
+      "type": "NoFilter"
+    },
+    {
+      "source": "62c064d27fd57957eb93",
+      "target": "164b1996794b9519762b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "62c064d27fd57957eb93",
+      "target": "a2a66fc334f7c8a375c6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "62c064d27fd57957eb93",
+      "target": "e2ef61bd62cd55c62e76",
+      "type": "NoFilter"
+    },
+    {
+      "source": "62c064d27fd57957eb93",
+      "target": "e81521e728729bc2a800",
+      "type": "NoFilter"
+    },
+    {
+      "source": "62c064d27fd57957eb93",
+      "target": "b09606a321ef77e04982",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2a66fc334f7c8a375c6",
+      "target": "164b1996794b9519762b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2a66fc334f7c8a375c6",
+      "target": "62c064d27fd57957eb93",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2a66fc334f7c8a375c6",
+      "target": "e2ef61bd62cd55c62e76",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2a66fc334f7c8a375c6",
+      "target": "e81521e728729bc2a800",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a2a66fc334f7c8a375c6",
+      "target": "b09606a321ef77e04982",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e2ef61bd62cd55c62e76",
+      "target": "164b1996794b9519762b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e2ef61bd62cd55c62e76",
+      "target": "62c064d27fd57957eb93",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e2ef61bd62cd55c62e76",
+      "target": "a2a66fc334f7c8a375c6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e2ef61bd62cd55c62e76",
+      "target": "e81521e728729bc2a800",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e2ef61bd62cd55c62e76",
+      "target": "b09606a321ef77e04982",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e81521e728729bc2a800",
+      "target": "164b1996794b9519762b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e81521e728729bc2a800",
+      "target": "62c064d27fd57957eb93",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e81521e728729bc2a800",
+      "target": "a2a66fc334f7c8a375c6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e81521e728729bc2a800",
+      "target": "e2ef61bd62cd55c62e76",
+      "type": "NoFilter"
+    },
+    {
+      "source": "e81521e728729bc2a800",
+      "target": "b09606a321ef77e04982",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b09606a321ef77e04982",
+      "target": "164b1996794b9519762b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b09606a321ef77e04982",
+      "target": "62c064d27fd57957eb93",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b09606a321ef77e04982",
+      "target": "a2a66fc334f7c8a375c6",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b09606a321ef77e04982",
+      "target": "e2ef61bd62cd55c62e76",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b09606a321ef77e04982",
+      "target": "e81521e728729bc2a800",
+      "type": "NoFilter"
+    }
+  ],
+  "type": "Tooltip",
+  "visibility": "HiddenInViewMode",
+  "pageBinding": {
+    "name": "4c11e5f9fda8c1410a79",
+    "type": "Tooltip",
+    "parameters": [
+      {
+        "name": "ab3c4081771becad18fb",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "ProductNames"
+              }
+            },
+            "Property": "ShortLabel"
+          }
+        }
+      }
+    ],
+    "acceptsFilterContext": "Default"
+  }
+}

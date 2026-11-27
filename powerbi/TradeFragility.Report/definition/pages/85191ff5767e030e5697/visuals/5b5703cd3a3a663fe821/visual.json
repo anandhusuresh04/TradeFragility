@@ -1,0 +1,288 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "5b5703cd3a3a663fe821",
+  "position": {
+    "x": 1020,
+    "y": 785,
+    "width": 552,
+    "height": 174,
+    "z": 34000,
+    "tabOrder": 34000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Geo"
+                    }
+                  },
+                  "Property": "Label"
+                }
+              },
+              "queryRef": "Geo.Label",
+              "nativeQueryRef": "Label",
+              "displayName": "Label"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Geo"
+                    }
+                  },
+                  "Property": "Import Top Share"
+                }
+              },
+              "queryRef": "Geo.Import Top Share",
+              "nativeQueryRef": "Import Top Share",
+              "displayName": "Import Top Share"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Geo"
+                    }
+                  },
+                  "Property": "Import Value Bn"
+                }
+              },
+              "queryRef": "Geo.Import Value Bn",
+              "nativeQueryRef": "Import Value Bn",
+              "displayName": "Import Value Bn"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Geo"
+                    }
+                  },
+                  "Property": "Import Rank"
+                }
+              },
+              "queryRef": "Geo.Import Rank",
+              "nativeQueryRef": "Import Rank",
+              "displayName": "Import Rank"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"background\":\"#14283D\",\"width\":\"container\",\"height\":\"container\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"left\":4,\"right\":38,\"top\":1,\"bottom\":1},\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#30485D\",\"gridOpacity\":0.48,\"domainColor\":\"#30485D\",\"tickColor\":\"#30485D\",\"labelFontSize\":11,\"titleFontSize\":12,\"labelLimit\":210,\"titlePadding\":8,\"labelPadding\":2},\"legend\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"labelFontSize\":11,\"titleFontSize\":11,\"orient\":\"bottom\",\"labelLimit\":220},\"text\":{\"font\":\"Segoe UI\",\"color\":\"#F2F5F8\"}},\"transform\":[{\"filter\":\"isValid(datum[\\\"Import Top Share\\\"]) && isValid(datum[\\\"Import Rank\\\"]) && datum[\\\"Import Rank\\\"] <= 5\"}],\"encoding\":{\"x\":{\"field\":\"Import Top Share\",\"type\":\"quantitative\",\"title\":null,\"scale\":{\"domain\":[0,0.2],\"nice\":false},\"axis\":{\"values\":[0,0.1,0.2],\"format\":\".0%\",\"grid\":true,\"labelFontSize\":10}},\"y\":{\"field\":\"Label\",\"type\":\"nominal\",\"title\":null,\"sort\":{\"field\":\"Import Rank\",\"order\":\"ascending\"},\"axis\":{\"labelLimit\":185,\"labelFontSize\":11,\"ticks\":false,\"domain\":false}},\"tooltip\":[{\"field\":\"Label\",\"type\":\"nominal\"},{\"field\":\"Import Rank\",\"type\":\"quantitative\",\"format\":\"d\"},{\"field\":\"Import Top Share\",\"type\":\"quantitative\",\"format\":\".2%\"},{\"field\":\"Import Value Bn\",\"type\":\"quantitative\",\"format\":\",.2f\",\"title\":\"Recorded value (USD B)\"}]},\"layer\":[{\"mark\":{\"type\":\"bar\",\"color\":\"#91B5D1\",\"size\":10}},{\"mark\":{\"type\":\"text\",\"align\":\"left\",\"dx\":5,\"fontSize\":11,\"color\":\"#F2F5F8\"},\"encoding\":{\"text\":{\"field\":\"Import Top Share\",\"type\":\"quantitative\",\"format\":\".1%\"}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Leading importer entities'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Top 5 reporting codes · annual share · common 0–20% scale'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

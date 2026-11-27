@@ -1,0 +1,175 @@
+table ProductExposure
+	lineageTag: cba024cf-fdf1-5182-90bd-73179eef071e
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Product majority value' = VAR YearSel = [Selected Year] RETURN IF(NOT ISBLANK(YearSel),IF(ISFILTERED(ProductChoice[Label]),CALCULATE(SELECTEDVALUE(ProductExposure[Majority]),ProductExposure[Year]=YearSel,KEEPFILTERS(TREATAS(VALUES(ProductChoice[Label]),ProductExposure[Label])))/1000000,CALCULATE(SELECTEDVALUE(ProductExposure[Majority]),ProductExposure[Year]=YearSel,ProductExposure[Rank]<=5)/1000000))
+		displayFolder: ProductExposure research
+		formatString: $#,##0.0"B"
+		lineageTag: 7217413f-d053-57d8-af16-3adfade0d001
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Product majority share' = VAR YearSel = [Selected Year] RETURN IF(NOT ISBLANK([Product majority value]),CALCULATE(SELECTEDVALUE(ProductExposure[Share]),ProductExposure[Year]=YearSel))
+		displayFolder: ProductExposure research
+		formatString: 0.0%
+		lineageTag: 625ab4ca-cd7e-54c0-b70a-7d6a427be46f
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Dossier trade value' = VAR y=[Selected Year] VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),"270900") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Native]),ProductExposure[Year]=y,KEEPFILTERS(ProductNames[Code]=c)) / 1000000)
+		displayFolder: ProductExposure research
+		formatString: $#,##0.00"B"
+		lineageTag: 3f6fdfd6-564c-529c-ab5d-e66742cebe76
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Dossier majority value' = VAR y=[Selected Year] VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),"270900") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Majority]),ProductExposure[Year]=y,KEEPFILTERS(ProductNames[Code]=c)) / 1000000)
+		displayFolder: ProductExposure research
+		formatString: $#,##0.00"B"
+		lineageTag: 608d4dc6-af52-5876-a876-ca7d73c2db2f
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Dossier majority share' = VAR y=[Selected Year] VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),"270900") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Share]),ProductExposure[Year]=y,KEEPFILTERS(ProductNames[Code]=c)))
+		displayFolder: ProductExposure research
+		formatString: 0.00%
+		lineageTag: 28fcb16e-e051-57ee-a95c-91fa831ff6e9
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Dossier relationships' = VAR y=[Selected Year] VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),"270900") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Relationships]),ProductExposure[Year]=y,KEEPFILTERS(ProductNames[Code]=c)))
+		displayFolder: ProductExposure research
+		formatString: #,##0
+		lineageTag: 487184c3-1ac9-59a8-9c02-c2bf956ff246
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Dossier description' = IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Description],"Select one product"),CALCULATE(SELECTEDVALUE(ProductNames[Description]),ProductNames[Code]="270900"))
+		displayFolder: ProductExposure research
+		lineageTag: ca8db784-35ce-56a2-b46c-288daa205ea2
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Dossier value history' = VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),"270900") RETURN IF(HASONEVALUE(ProductExposure[Year])&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Native]),KEEPFILTERS(ProductNames[Code]=c)) / 1000000)
+		displayFolder: ProductExposure research
+		formatString: $#,##0.0"B"
+		lineageTag: 18afcfa0-e3f4-5170-92e1-4d8c5fd96cc1
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Dossier majority history' = VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),"270900") RETURN IF(HASONEVALUE(ProductExposure[Year])&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Share]),KEEPFILTERS(ProductNames[Code]=c)))
+		displayFolder: ProductExposure research
+		formatString: 0.00%
+		lineageTag: 946d85e7-6f3f-54c6-9a49-43d6052c0a93
+
+	/// Drillthrough or tooltip requires exactly one source product; no silent default.
+	measure 'V5 drill product value' = IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier trade value])
+		formatString: $#,##0.00"B"
+		displayFolder: V5 Presentation
+		lineageTag: 48bc76af-ece5-57bb-81f2-edd2fc093ea4
+
+	/// Drillthrough or tooltip requires exactly one source product; no silent default.
+	measure 'V5 drill majority value' = IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier majority value])
+		formatString: $#,##0.00"B"
+		displayFolder: V5 Presentation
+		lineageTag: 9ad87e29-c81c-5fb5-aae5-4e6cf5059c58
+
+	/// Drillthrough or tooltip requires exactly one source product; no silent default.
+	measure 'V5 drill majority share' = IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier majority share])
+		formatString: 0.00%
+		displayFolder: V5 Presentation
+		lineageTag: c710f8c2-3246-5b2e-b78f-774d62270503
+
+	/// Drillthrough or tooltip requires exactly one source product; no silent default.
+	measure 'V5 drill product relationships' = IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier relationships])
+		formatString: #,##0
+		displayFolder: V5 Presentation
+		lineageTag: 578ca782-7fe4-51d5-8e17-ba5e03547263
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 drill product value history' = IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier value history])
+		formatString: $#,##0.00"B"
+		displayFolder: V5 Presentation
+		lineageTag: 253a9936-1330-536d-b4b6-67942084e196
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 drill majority history' = IF(HASONEVALUE(ProductNames[ShortLabel]),[Dossier majority history])
+		formatString: 0.00%
+		displayFolder: V5 Presentation
+		lineageTag: d9f85e58-e654-5fcd-9a1a-b86c32693e29
+
+	column Year
+		dataType: int64
+		lineageTag: 24685306-d395-5007-a68c-64b1ad004b01
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Code
+		dataType: string
+		lineageTag: 9e3daa6a-1713-5762-b78e-f3cc0d67c9da
+		summarizeBy: none
+		sourceColumn: Code
+
+	column Label
+		dataType: string
+		lineageTag: bb2298fc-4442-508d-9438-1b1741755594
+		summarizeBy: none
+		sourceColumn: Label
+
+	column Native
+		dataType: double
+		lineageTag: 75e2c65c-6872-596c-9292-2796338674cb
+		summarizeBy: none
+		sourceColumn: Native
+
+	column Relationships
+		dataType: int64
+		lineageTag: 4475a6e4-d33e-5458-a2cc-dfe217dbd444
+		summarizeBy: none
+		sourceColumn: Relationships
+
+	column ImporterOnly
+		dataType: double
+		lineageTag: da53bea6-2b23-5302-a2a9-5c2050877cfd
+		summarizeBy: none
+		sourceColumn: ImporterOnly
+
+	column ExporterOnly
+		dataType: double
+		lineageTag: 33c35f24-2f5c-52ba-8cfa-d98f3fbd1266
+		summarizeBy: none
+		sourceColumn: ExporterOnly
+
+	column Mutual
+		dataType: double
+		lineageTag: 9ccdd8f2-4bf2-5ee6-bb9b-00ab5c72ffbb
+		summarizeBy: none
+		sourceColumn: Mutual
+
+	column Neither
+		dataType: double
+		lineageTag: d1a42222-3f35-54a5-a5a7-ae4d8ec84646
+		summarizeBy: none
+		sourceColumn: Neither
+
+	column Majority
+		dataType: double
+		lineageTag: 3f88e900-eb86-5643-8f87-68914dee1a73
+		summarizeBy: none
+		sourceColumn: Majority
+
+	column Share
+		dataType: double
+		lineageTag: fe9a0b87-7792-5d0c-80af-d62f7bc79740
+		summarizeBy: none
+		sourceColumn: Share
+
+	column Rank
+		dataType: int64
+		lineageTag: 8207660b-8b28-5d98-be17-8197bcbdac71
+		summarizeBy: none
+		sourceColumn: Rank
+
+	partition ProductExposure = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ProductExposure.csv"), [Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Year", Int64.Type}, {"Code", type text}, {"Label", type text}, {"Native", type number}, {"Relationships", Int64.Type}, {"ImporterOnly", type number}, {"ExporterOnly", type number}, {"Mutual", type number}, {"Neither", type number}, {"Majority", type number}, {"Share", type number}, {"Rank", Int64.Type}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

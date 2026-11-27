@@ -1,0 +1,12 @@
+{
+  "canvas": "#0B1728",
+  "panel": "#14283D",
+  "elevated": "#193247",
+  "teal": "#39C6B2",
+  "gold": "#E7BB73",
+  "comparison": "#91B5D1",
+  "negative": "#C97B79",
+  "gutter_px": 12,
+  "card_radius_px": 9,
+  "sidebar": "original artwork and native navigation preserved"
+}

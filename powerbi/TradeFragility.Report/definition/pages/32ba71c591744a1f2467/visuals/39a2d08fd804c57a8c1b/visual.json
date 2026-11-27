@@ -1,0 +1,286 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "39a2d08fd804c57a8c1b",
+  "position": {
+    "x": 212,
+    "y": 774,
+    "width": 708,
+    "height": 244,
+    "z": 23000,
+    "tabOrder": 23000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ExposureDecisions"
+                    }
+                  },
+                  "Property": "Question"
+                }
+              },
+              "queryRef": "ExposureDecisions.Question",
+              "nativeQueryRef": "Question",
+              "displayName": "Question"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ExposureDecisions"
+                    }
+                  },
+                  "Property": "Decision text"
+                }
+              },
+              "queryRef": "ExposureDecisions.Decision text",
+              "nativeQueryRef": "Decision text",
+              "displayName": "Decision text"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ExposureDecisions"
+                    }
+                  },
+                  "Property": "Decision qualification"
+                }
+              },
+              "queryRef": "ExposureDecisions.Decision qualification",
+              "nativeQueryRef": "Decision qualification",
+              "displayName": "Decision qualification"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"background\":\"#14283D\",\"width\":\"container\",\"height\":\"container\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"left\":5,\"right\":4,\"top\":4,\"bottom\":3},\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#30485D\",\"gridOpacity\":0.48,\"domainColor\":\"#30485D\",\"tickColor\":\"#30485D\",\"labelFontSize\":11,\"titleFontSize\":12,\"labelLimit\":210,\"titlePadding\":8,\"labelPadding\":4},\"legend\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"labelFontSize\":11,\"titleFontSize\":11,\"orient\":\"bottom\",\"labelLimit\":220},\"text\":{\"font\":\"Segoe UI\",\"color\":\"#F2F5F8\"}},\"transform\":[{\"filter\":\"isValid(datum[\\\"Decision text\\\"])\"},{\"calculate\":\"replace(datum[\\\"Decision text\\\"], /_/g, \\\" \\\")\",\"as\":\"Decision display\"}],\"encoding\":{\"y\":{\"field\":\"Question\",\"type\":\"nominal\",\"title\":null,\"sort\":\"ascending\",\"axis\":null},\"tooltip\":[{\"field\":\"Question\",\"type\":\"nominal\"},{\"field\":\"Decision text\",\"type\":\"nominal\"},{\"field\":\"Decision qualification\",\"type\":\"nominal\"}]},\"layer\":[{\"mark\":{\"type\":\"text\",\"align\":\"left\",\"baseline\":\"middle\",\"fontSize\":12,\"color\":\"#91B5D1\"},\"encoding\":{\"x\":{\"value\":3},\"text\":{\"field\":\"Question\",\"type\":\"nominal\"}}},{\"mark\":{\"type\":\"text\",\"align\":\"left\",\"baseline\":\"middle\",\"fontSize\":11,\"fontWeight\":\"bold\",\"color\":\"#39C6B2\"},\"encoding\":{\"x\":{\"value\":104},\"text\":{\"field\":\"Decision display\",\"type\":\"nominal\"}}},{\"mark\":{\"type\":\"text\",\"align\":\"left\",\"baseline\":\"middle\",\"fontSize\":11,\"color\":\"#F2F5F8\",\"limit\":365},\"encoding\":{\"x\":{\"value\":330},\"text\":{\"field\":\"Decision qualification\",\"type\":\"nominal\"}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'N03 research decisions'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Question · original disposition · original qualification (hover for full text)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

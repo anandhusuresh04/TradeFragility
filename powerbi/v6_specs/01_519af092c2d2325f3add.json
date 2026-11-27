@@ -1,0 +1,152 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 14,
+    "top": 7,
+    "bottom": 6
+  },
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Global Trend Tn\"])"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "Year",
+      "type": "quantitative",
+      "scale": {
+        "domain": [
+          1995,
+          2024
+        ],
+        "nice": false
+      },
+      "axis": {
+        "values": [
+          1995,
+          2000,
+          2005,
+          2010,
+          2015,
+          2020,
+          2024
+        ],
+        "format": "d"
+      },
+      "title": null
+    },
+    "y": {
+      "field": "Global Trend Tn",
+      "type": "quantitative",
+      "title": "Recorded trade (nominal USD)",
+      "scale": {
+        "zero": true
+      },
+      "axis": {
+        "labelExpr": "\"$\" + format(datum.value, \"~g\") + \"T\"",
+        "tickCount": 5
+      }
+    },
+    "tooltip": [
+      {
+        "field": "Year",
+        "type": "quantitative",
+        "format": "d"
+      },
+      {
+        "field": "Global Trend Tn",
+        "type": "quantitative",
+        "format": ",.2f",
+        "title": "Recorded trade (USD T)"
+      },
+      {
+        "field": "Trend YoY",
+        "type": "quantitative",
+        "format": "+.2%",
+        "title": "Nominal annual change"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "area",
+        "color": "#39C6B2",
+        "opacity": 0.13
+      }
+    },
+    {
+      "mark": {
+        "type": "line",
+        "color": "#39C6B2",
+        "strokeWidth": 2.6
+      }
+    },
+    {
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 32,
+        "color": "#39C6B2",
+        "opacity": 0.85
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.Year == 2024"
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 90,
+        "color": "#E7BB73",
+        "stroke": "#14283D",
+        "strokeWidth": 1.5
+      }
+    }
+  ]
+}

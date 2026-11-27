@@ -1,0 +1,20 @@
+table ForecastProtocol
+	lineageTag: 170cbb2f-f71f-5d51-adce-bd314e22cf34
+
+	column Protocol
+		dataType: string
+		lineageTag: fb97fe63-13dd-59a6-be42-53e71d69759c
+		summarizeBy: none
+		sourceColumn: Protocol
+
+	partition ForecastProtocol = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ForecastProtocol.csv"), [Delimiter=",", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Protocol", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

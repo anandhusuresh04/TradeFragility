@@ -1,0 +1,105 @@
+{
+  "status": "V61_STATIC_CANDIDATE_DESKTOP_REQUIRED",
+  "source_manifest_files": 750,
+  "changes": [
+    {
+      "page": 1,
+      "id": "519af092c2d2325f3add",
+      "change": "Explicit trillion units"
+    },
+    {
+      "page": 1,
+      "id": "082b4fd113a2f8030b13",
+      "change": "Rank floor 1; directly labelled 2024 endpoints; fixed cohort leader emphasis"
+    },
+    {
+      "page": 1,
+      "id": "808576fbf26e10c4a999",
+      "change": "Compact five-row ranking; preserved measure bindings and incoming year filter"
+    },
+    {
+      "page": 1,
+      "id": "5b5703cd3a3a663fe821",
+      "change": "Compact five-row ranking; preserved measure bindings and incoming year filter"
+    },
+    {
+      "page": 2,
+      "id": "8f1de7ca6650c76e8107",
+      "change": "Reduced Vega design viewport; current focal label from original guarded context measure; full partner tooltips"
+    },
+    {
+      "page": 3,
+      "id": "22f177cf70f2ab5ce386",
+      "change": "Restore accepted pilot visual configuration and field bindings exactly; retain V6 position; focal highlighting deferred"
+    },
+    {
+      "page": 3,
+      "id": "785422a5d2e27fdee706",
+      "change": "Restore original native line chart and query; keep V6 geometry"
+    },
+    {
+      "page": 3,
+      "id": "194990bde84d8844622e",
+      "change": "Simplified explicit ten-bin aggregation with count; no focal filtering"
+    },
+    {
+      "page": 4,
+      "id": "2d5e4f445608a8d82b06",
+      "change": "Explicit five-year support, horizontal labels and cell values; full domain with sqrt color encoding"
+    },
+    {
+      "page": 5,
+      "id": "7d89c1dab2c91b007b77",
+      "change": "Increase observed gap shading and line contrast; retain full correlation domain"
+    },
+    {
+      "page": 5,
+      "id": "9aed4a5ecfd5bb9cacdb",
+      "change": "Human-readable log-dollar tick labels without changing data"
+    },
+    {
+      "page": 6,
+      "id": "fae38b654c33bbcf5675",
+      "change": "Bigger labels and readable legend; full source profile identifiers retained"
+    },
+    {
+      "page": 6,
+      "id": "e725f8ad61d8f81c2fd8",
+      "change": "Four signed component labels and net total bar computed from original components"
+    },
+    {
+      "page": 7,
+      "id": "0a02980ccd3a2170d6e4",
+      "change": "Signed axis and bar labels at two decimal percentage precision; zero rule retained"
+    },
+    {
+      "page": 7,
+      "id": "372e370311f68c5669ca",
+      "change": "Improve paired annual MAE line contrast, retain zero baseline"
+    },
+    {
+      "page": 7,
+      "id": "cae73c364033256e3c73",
+      "change": "Larger model and exact-error labels; existing full model-description tooltip retained"
+    },
+    {
+      "page": 8,
+      "id": "39a2d08fd804c57a8c1b",
+      "change": "Compact six original N03 decisions with full tooltip and readable text; no native horizontal scroll"
+    },
+    {
+      "page": 8,
+      "id": "419d36db95c6786bc8f5",
+      "change": "Larger publication status labels and cells; original status counts unchanged"
+    }
+  ],
+  "notes": [
+    "No new empirical data or DAX expressions.",
+    "Exact locally accepted pilot restored; focal highlight deferred.",
+    "Native concentration history restored; shade removed.",
+    "Histogram runtime unverified.",
+    "Existing exposure heatmap supports only 2020–2024.",
+    "Canvas sizes retained; Fit to Width advised for larger pages.",
+    "No independent Vega runtime available in build environment."
+  ]
+}

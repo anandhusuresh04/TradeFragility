@@ -1,0 +1,309 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": "container",
+  "background": "#14283D",
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Selected accounting component\"])"
+    },
+    {
+      "calculate": "datum.Component === \"Within-outcome change\" ? 1 : datum.Component === \"Monetary reweighting\" ? 2 : datum.Component === \"Earlier bridge\" ? 3 : 4",
+      "as": "Order"
+    },
+    {
+      "window": [
+        {
+          "op": "sum",
+          "field": "Selected accounting component",
+          "as": "End"
+        }
+      ],
+      "sort": [
+        {
+          "field": "Order",
+          "order": "ascending"
+        }
+      ],
+      "frame": [
+        null,
+        0
+      ]
+    },
+    {
+      "calculate": "datum.End - datum[\"Selected accounting component\"]",
+      "as": "Start"
+    },
+    {
+      "calculate": "datum.Order == 1 ? \"Within\" : datum.Order == 2 ? \"Reweight\" : datum.Order == 3 ? \"Earlier\" : \"Later\"",
+      "as": "Step"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "size": 28
+      },
+      "encoding": {
+        "x": {
+          "field": "Step",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "Within",
+            "Reweight",
+            "Earlier",
+            "Later",
+            "Net total"
+          ],
+          "axis": {
+            "labelAngle": 0,
+            "labelFontSize": 11
+          }
+        },
+        "y": {
+          "field": "End",
+          "type": "quantitative",
+          "title": "Cumulative HHI change",
+          "axis": {
+            "format": ".4f",
+            "tickCount": 5
+          }
+        },
+        "y2": {
+          "field": "Start"
+        },
+        "color": {
+          "condition": {
+            "test": "datum[\"Selected accounting component\"] < 0",
+            "value": "#C97B79"
+          },
+          "value": "#39C6B2"
+        },
+        "tooltip": [
+          {
+            "field": "Component",
+            "type": "nominal"
+          },
+          {
+            "field": "Selected accounting component",
+            "type": "quantitative",
+            "format": "+.6f",
+            "title": "Signed component"
+          },
+          {
+            "field": "End",
+            "type": "quantitative",
+            "format": "+.6f",
+            "title": "Running total"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          4
+        ],
+        "color": "#AEC2D2"
+      },
+      "encoding": {
+        "y": {
+          "datum": 0,
+          "type": "quantitative"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.Order == 4"
+        },
+        {
+          "calculate": "\"Net total\"",
+          "as": "Step"
+        }
+      ],
+      "mark": {
+        "type": "bar",
+        "color": "#E7BB73",
+        "size": 28
+      },
+      "encoding": {
+        "x": {
+          "field": "Step",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "Within",
+            "Reweight",
+            "Earlier",
+            "Later",
+            "Net total"
+          ],
+          "axis": {
+            "labelAngle": 0,
+            "labelFontSize": 11
+          }
+        },
+        "y": {
+          "field": "End",
+          "type": "quantitative",
+          "title": "Cumulative HHI change",
+          "axis": {
+            "format": ".4f",
+            "tickCount": 5
+          }
+        },
+        "y2": {
+          "datum": 0
+        },
+        "tooltip": [
+          {
+            "field": "End",
+            "type": "quantitative",
+            "format": "+.6f",
+            "title": "Sum of four accepted components"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "dy": -8,
+        "fontSize": 11,
+        "color": "#F2F5F8"
+      },
+      "encoding": {
+        "x": {
+          "field": "Step",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "Within",
+            "Reweight",
+            "Earlier",
+            "Later",
+            "Net total"
+          ],
+          "axis": {
+            "labelAngle": 0,
+            "labelFontSize": 11
+          }
+        },
+        "y": {
+          "field": "End",
+          "type": "quantitative",
+          "title": "Cumulative HHI change",
+          "axis": {
+            "format": ".4f",
+            "tickCount": 5
+          }
+        },
+        "text": {
+          "field": "Selected accounting component",
+          "type": "quantitative",
+          "format": "+.5f"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum.Order == 4"
+        },
+        {
+          "calculate": "\"Net total\"",
+          "as": "Step"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "dy": -8,
+        "fontSize": 11,
+        "fontWeight": "bold",
+        "color": "#E7BB73"
+      },
+      "encoding": {
+        "x": {
+          "field": "Step",
+          "type": "nominal",
+          "title": null,
+          "sort": [
+            "Within",
+            "Reweight",
+            "Earlier",
+            "Later",
+            "Net total"
+          ],
+          "axis": {
+            "labelAngle": 0,
+            "labelFontSize": 11
+          }
+        },
+        "y": {
+          "field": "End",
+          "type": "quantitative",
+          "title": "Cumulative HHI change",
+          "axis": {
+            "format": ".4f",
+            "tickCount": 5
+          }
+        },
+        "text": {
+          "field": "End",
+          "type": "quantitative",
+          "format": "+.5f"
+        }
+      }
+    }
+  ],
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 14,
+    "top": 17,
+    "bottom": 6
+  }
+}

@@ -1,0 +1,20 @@
+table ForecastTarget
+	lineageTag: 3b1e2e6c-3972-5ad9-ab60-f530b42729d9
+
+	column Target
+		dataType: string
+		lineageTag: fae9f63a-91ec-5e95-add6-05c3d70607cf
+		summarizeBy: none
+		sourceColumn: Target
+
+	partition ForecastTarget = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ForecastTarget.csv"), [Delimiter=",", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Target", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

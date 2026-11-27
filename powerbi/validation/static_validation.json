@@ -1,0 +1,3062 @@
+{
+  "status": "PAGE01_R3_STATIC_ACCEPTANCE_PASS_DESKTOP_PENDING",
+  "check_count": 607,
+  "checks": [
+    {
+      "check": "source archive hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "receipt hash",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "receipt preservation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source inventory count",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "manifest receipt binding",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02d-a766aec8645c/economy_indicator_year.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02d-a766aec8645c/indicator_semantics.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02d-a766aec8645c/manifest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02d-a766aec8645c/pair_totals.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02d-a766aec8645c/population_coverage.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02d-a766aec8645c/product_selection.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02d-a766aec8645c/summary.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02d-a766aec8645c/temporal_crosswalk.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/annual_structure.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/bilateral_transitions.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/chapter_composition.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/endpoint_annual.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/endpoint_transitions.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/exited_pairs.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/geographic_structure.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/manifest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/notebook_summary.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n01-342c2dd44f30/population_transitions.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/algorithm_benchmark.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/annual_reconciliation.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/endpoint_annual.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/endpoint_transitions.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/entity_concentration.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/historical_comparisons.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/manifest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1995_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1996_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1997_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1998_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1999_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2000_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2001_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2002_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2003_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2004_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2005_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2006_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2007_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2008_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2009_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2010_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2011_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2012_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2013_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2014_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2015_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2016_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2017_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2018_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2019_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2020_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2021_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2022_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2023_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2024_full.csv.gz",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/population_coverage.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/resources.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/storage_benchmark.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n02-historical-8f32daede33f/summary.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/aggregate_product_comparisons.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/annual_bilateral_exposure.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/annual_product_exposure.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/bilateral_case_candidates.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/entity_exposure_profiles.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/exposure_robustness.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/feasibility_report.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/grain_comparison_bins.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/historical_case_candidates.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/historical_exposure_transitions.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/joint_exposure_bins.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/product_exposure_profiles.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/recovery_coverage.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/research_metadata.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/resources.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/sensitivity_case_candidates.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/signed_exposure_bins.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/exploration/02e-n03-exposure-20261126_132613_669844/validation_checks.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/aggregate_summary_2024.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/aggregation_gap_distribution.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/concentration_threshold_exposure.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/historical_aggregation_gap.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/historical_concentration_endpoints.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/historical_robustness_conclusions.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/large_entity_gap_examples.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/partner_leadership_changes.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/population_sensitivity_2024.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/reciprocal_product_flow_evidence.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/research_metadata.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/research_question_synthesis.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/selected_country_product_cases.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/selected_historical_decompositions.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/uae_endpoint_reporting_comparison.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook02_research/N02_R1_20261126_121809_787030/uae_endpoint_sensitivity_2022_2024.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/key_findings.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/notebook_validation.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/publication_metadata.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T01_aggregate_exposure.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T02_aggregate_signed_distribution.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T03_aggregate_product_comparisons.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T04_product_aggregate_density_2024.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T05_majority_category_composition_2024.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T06_majority_population_annual.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T07_recovery_coverage.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T08_bilateral_case_evidence.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T09_product_contrasts_2024.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T10_product_rankings_2024.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T11_directional_entity_profiles_2024.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T12_historical_majority_evolution.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T13_adjacent_year_retention.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T14_historical_transition_states.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T15_latest_majority_transition_matrix.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T16_latest_majority_loss_observability.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T17_exact_historical_case.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T18_threshold_sensitivity_2024.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T19_population_robustness.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T20_post2000_endpoint_robustness.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T21_uae_conditional_sensitivity.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T22_numerical_boundary_sensitivity.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T23_denominator_sensitivity_case.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source member artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T24_research_question_decisions.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Coffee CRC",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "annual years",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "entity labels unique",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "chapter labels cover observed codes",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1995 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1995 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1995 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1995 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 1995",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1996 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1996 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1996 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1996 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 1996",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1997 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1997 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1997 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1997 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 1997",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1998 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1998 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1998 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1998 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 1998",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1999 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1999 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1999 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1999 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 1999",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2000 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2000 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2000 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2000 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2001 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2001 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2001 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2001 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2001",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2002 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2002 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2002 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2002 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2002",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2003 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2003 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2003 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2003 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2003",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2004 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2004 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2004 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2004 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2004",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2005 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2005 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2005 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2005 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2005",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2006 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2006 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2006 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2006 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2006",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2007 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2007 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2007 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2007 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2007",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2008 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2008 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2008 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2008 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2008",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2009 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2009 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2009 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2009 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2009",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2010 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2010 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2010 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2010 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2010",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2011 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2011 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2011 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2011 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2011",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2012 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2012 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2012 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2012 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2012",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2013 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2013 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2013 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2013 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2013",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2014 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2014 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2014 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2014 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2014",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2015 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2015 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2015 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2015 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2015",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2016 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2016 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2016 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2016 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2016",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2017 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2017 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2017 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2017 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2017",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2018 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2018 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2018 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2018 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2018",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2019 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2019 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2019 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2019 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2019",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2020 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2020 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2020 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2020 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2021 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2021 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2021 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2021 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2021",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2022 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2022 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2022 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2022 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2022",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2023 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2023 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2023 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2023 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2023",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2024 pair annual values/counts",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2024 chapter annual totals and share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2024 exporter geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2024 importer geography shares",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "finite values 2024",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1995 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1995 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1995 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1996 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1996 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1996 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1997 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1997 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1997 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1998 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1998 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1998 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1999 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1999 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "1999 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2000 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2000 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2000 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2001 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2001 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2001 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2002 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2002 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2002 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2003 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2003 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2003 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2004 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2004 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2004 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2005 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2005 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2005 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2006 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2006 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2006 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2007 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2007 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2007 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2008 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2008 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2008 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2009 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2009 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2009 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2010 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2010 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2010 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2011 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2011 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2011 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2012 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2012 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2012 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2013 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2013 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2013 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2014 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2014 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2014 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2015 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2015 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2015 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2016 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2016 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2016 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2017 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2017 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2017 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2018 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2018 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2018 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2019 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2019 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2019 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2020 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2020 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2020 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2021 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2021 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2021 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2022 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2022 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2022 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2023 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2023 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2023 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2024 exporter shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2024 importer shares sum to one",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "2024 chapter top five unique boundary",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "geo rows",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all pair rows",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "common geographic axis covers every observed share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all interaction enums valid",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "interaction whitelist exact",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "chart cross-filter all disabled",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "headline titles separated from values",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "no duplicate historical visual",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination ab661a8e16712ff2ffd9",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 6355ef4b09a6a294b9c9",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination f026f76f0ff65028a698",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination c0b6b36875d3523c214a",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 80d3f808aaadf2ad4fb1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 5d9c75966897ebba5a6a",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 41dfe7daef280a277815",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 93aad2c63935d8f6fe16",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination c8c2fb044800085f1af2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination d34c8541c898e2f0ea49",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination ca7df0b3302e8b1c0585",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination e2704a398a32249fb959",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination edddb0e7080977580be7",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination d25efcc784cd6eaf2374",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination e287ddad012b0b5e9316",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 420c0d7a20873073cb39",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 8d7930bfa0cdd184f140",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 25b52899868c0dc9b2db",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 61da134ba3a61b7569b3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 4f665804038bb8e2e61c",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 7c077d83a6ecb5b65cc6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination e9cffe44fd6133d5611d",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination b1aabdb40e23f34b4715",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 90718dca2d178ce1940b",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 2ccc0777d37000b52ac9",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 1c081a5fcc62f2ef3dae",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 8558c9978baf0c56d2ab",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 2863d20b54269368d973",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination c14eb1875bc6cdf13527",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 5ac408630e2cd6b770b0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination fb6a4aacd0261965c317",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 2e43a5107fc7da21e7e2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination c39c9f2e70b6b500d0c9",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination ca8284edafd31d14cf37",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 795a90137b6a218ef150",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 25670435b40c07b6fcf0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination a05e4de6837ab9e67ec6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 4d6532a734e7e7596d56",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 106152ee729295f7eed8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 82ea16594778ea5cb15d",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 0a9e61e526ccdb8a0103",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination aa2b51e323ee83b88298",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 3e3c3bc25b175826b284",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination a79c04aa04a834df15f8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination fe50e9a657bc38d210d7",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination d72737c9a06d4937d065",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination dcacc0e74e8c9f622c4e",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 6dac973dc331ec234cb2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination fdac09565912b2b5b0b2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 41887f0cdef7b13a1a23",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination ed7dc68f5b1808764184",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 2635a71b9b1fe469d27a",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 118dcae67ba508cd64b8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 988e2922b3bd79a7b609",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 7e294a3acd65e2c1dbb2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 850ebd84b743f3d546de",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination ee83808f03fb907403ee",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 2ad0e1f065c96a004400",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination fab78d2db9c81e9c087a",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination 319a7168de00e620d7bb",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination d669dbe23ba7152dd0b6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination a3feaf2c3133f9e36f51",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination ec4a045fefe400fefd16",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "navigation destination d8f5e7a499085b282485",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 0 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 1 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 2 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 3 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 4 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 5 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 6 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 7 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 8 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 9 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 10 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 11 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 12 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/12/Annual/Reference Context",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 13 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 14 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 15 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/15/DimYear/Year",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 16 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/16/DimChapter/Label",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 17 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 18 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 19 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 20 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/20/Annual/Global Trade Tn",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 21 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 22 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/22/Annual/Reporting Entities",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 23 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 24 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/24/Annual/Observed HS Products",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 25 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 26 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/26/Annual/Directed Pairs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 27 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 28 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/28/Annual/Underlying Records M",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 29 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/29/Annual/Year",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/29/Annual/Global Trend Tn",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/29/Annual/Trend YoY",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 30 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/30/Annual/Research Takeaway",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 31 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/31/DimChapter/Label",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/31/Chapter/Leading Chapter Share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/31/Chapter/Visible Chapter Value Bn",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 32 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/32/Geo/Label",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/32/Geo/Export Top Share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/32/Geo/Export Value Bn",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/32/Geo/Export Rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 33 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/33/Geo/Label",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/33/Geo/Import Top Share",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/33/Geo/Import Value Bn",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/33/Geo/Import Rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 34 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 0 35 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "field binding 0/35/Annual/Structure Takeaway",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 0 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 1 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 2 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 3 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 4 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 5 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 6 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 7 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 8 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 9 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 10 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 11 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 1 12 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 0 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 1 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 2 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 3 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 4 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 5 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 6 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 7 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 8 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 9 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 10 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 11 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 2 12 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 0 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 1 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 2 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 3 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 4 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 5 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 6 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 7 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 8 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 9 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 10 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 11 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 3 12 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 0 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 1 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 2 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 3 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 4 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 5 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 6 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 7 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 8 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 9 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 10 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 11 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 4 12 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 0 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 1 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 2 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 3 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 4 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 5 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 6 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 7 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 8 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 9 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 10 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 11 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 5 12 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 0 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 1 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 2 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 3 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 4 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 5 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 6 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 7 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 8 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 9 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 10 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 11 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 6 12 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 0 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 1 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 2 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 3 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 4 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 5 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 6 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 7 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 8 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 9 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 10 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 11 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "visual 7 12 bounds",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unique visual ids",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "interactions refer to Page01 visuals",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource Fluent2-CY26SU11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource TradeFragilityTheme.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource Canvas_01.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource Canvas_02.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource Canvas_03.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource Canvas_04.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource Canvas_05.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource Canvas_06.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource Canvas_07.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "resource Canvas_08.png",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "JSON parse",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all layouts non-overlapping",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "source archives unchanged",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "tables": {
+    "DimYear": 30,
+    "DimChapter": 96,
+    "Focal": 234,
+    "Partner": 234,
+    "Direction": 2,
+    "Annual": 30,
+    "Chapter": 2880,
+    "Pair": 870755,
+    "Geo": 13359
+  },
+  "measures": 36,
+  "page01_visuals": 36,
+  "implemented_pages": 1,
+  "planned_tabs": 7,
+  "desktop_open_refresh_dax_render_interactions": "NOT RUN",
+  "official_json_schema_validation": "NOT RUN (schema network unavailable; Coffee schema versions reused)",
+  "tmdl_engine_parse": "NOT RUN",
+  "raw_baci_read": false,
+  "models_fitted": 0,
+  "notebooks_executed": 0
+}

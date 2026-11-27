@@ -1,0 +1,144 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 14,
+    "top": 7,
+    "bottom": 6
+  },
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Scatter gap\"]) && datum[\"Scatter gap\"] >= -0.000000001 && datum[\"Scatter gap\"] <= 1.000000001"
+    },
+    {
+      "calculate": "min(9, max(0, floor(datum[\"Scatter gap\"]*10)))",
+      "as": "Bin"
+    },
+    {
+      "calculate": "datum.Bin / 10",
+      "as": "Lower"
+    },
+    {
+      "calculate": "(datum.Bin + 1) / 10",
+      "as": "Upper"
+    },
+    {
+      "aggregate": [
+        {
+          "op": "count",
+          "as": "Portfolios"
+        }
+      ],
+      "groupby": [
+        "Lower",
+        "Upper"
+      ]
+    }
+  ],
+  "mark": {
+    "type": "bar",
+    "color": "#39C6B2",
+    "stroke": "#14283D",
+    "strokeWidth": 1
+  },
+  "encoding": {
+    "x": {
+      "field": "Lower",
+      "type": "quantitative",
+      "title": "Aggregation gap (HHI units)",
+      "scale": {
+        "domain": [
+          0,
+          1
+        ],
+        "nice": false
+      },
+      "axis": {
+        "values": [
+          0,
+          0.2,
+          0.4,
+          0.6,
+          0.8,
+          1
+        ],
+        "format": ".1f"
+      }
+    },
+    "x2": {
+      "field": "Upper"
+    },
+    "y": {
+      "field": "Portfolios",
+      "type": "quantitative",
+      "title": "Reporting portfolios",
+      "axis": {
+        "tickMinStep": 1,
+        "tickCount": 5
+      },
+      "scale": {
+        "zero": true
+      }
+    },
+    "tooltip": [
+      {
+        "field": "Lower",
+        "type": "quantitative",
+        "format": ".1f",
+        "title": "Bin lower bound"
+      },
+      {
+        "field": "Upper",
+        "type": "quantitative",
+        "format": ".1f",
+        "title": "Bin upper bound"
+      },
+      {
+        "field": "Portfolios",
+        "type": "quantitative",
+        "format": "d"
+      }
+    ]
+  }
+}

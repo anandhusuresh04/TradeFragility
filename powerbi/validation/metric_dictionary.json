@@ -1,0 +1,218 @@
+{
+  "unit": "Source value is thousand nominal USD; divide by 1e9 for USD trillions, 1e6 for USD billions.",
+  "measures": {
+    "Annual": {
+      "Selected Year": {
+        "dax": "IF(ISFILTERED(DimYear[Year]), SELECTEDVALUE(DimYear[Year]), 2024)",
+        "format": "0",
+        "scope": "Default 2024 if year cleared; ambiguous multiple-year selection is blank."
+      },
+      "Global Trade Tn": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[ValueNative]), DimYear[Year] = Y) / 1000000000)",
+        "format": "$0.00\"T\"",
+        "scope": "Full annual population only; year selector only."
+      },
+      "Reporting Entities": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[Entities]), DimYear[Year] = Y))",
+        "format": "#,##0",
+        "scope": "Full annual population only; year selector only."
+      },
+      "Observed HS Products": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[Products]), DimYear[Year] = Y))",
+        "format": "#,##0",
+        "scope": "Full annual population only; year selector only."
+      },
+      "Directed Pairs": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[Pairs]), DimYear[Year] = Y))",
+        "format": "#,##0",
+        "scope": "Full annual population only; year selector only."
+      },
+      "Underlying Records M": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[Records]), DimYear[Year] = Y) / 1000000)",
+        "format": "0.00\"M\"",
+        "scope": "Full annual population only; year selector only."
+      },
+      "Global YoY Pct": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[YoYPct]), DimYear[Year] = Y) / 100)",
+        "format": "0.0%",
+        "scope": "Full annual population only; year selector only."
+      },
+      "Global Trend Tn": {
+        "dax": "IF(HASONEVALUE(Annual[Year]), SUM(Annual[ValueNative]) / 1000000000)",
+        "format": "$0.00\"T\"",
+        "scope": "Global annual history, independent of selection year."
+      },
+      "Trend YoY": {
+        "dax": "IF(HASONEVALUE(Annual[Year]), SELECTEDVALUE(Annual[YoYPct]) / 100)",
+        "format": "0.00%",
+        "scope": "Year-on-year nominal value change from accepted annual record."
+      },
+      "Global Context": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(ISBLANK(Y), \"Select one year\", \"GLOBAL | \" & FORMAT(Y,\"0\") & \" | NOMINAL USD\")",
+        "format": null,
+        "scope": "Current headline context."
+      },
+      "Reference Context": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(ISBLANK(Y), \"Select exactly one reference year\", IF(ISFILTERED(DimYear[Year]), \"Selected year: \", \"Latest available: \") & FORMAT(Y,\"0\"))",
+        "format": null,
+        "scope": "Explicit selected vs cleared reference year."
+      },
+      "Peak Trade Tn": {
+        "dax": "CALCULATE(MAX(Annual[ValueNative]), REMOVEFILTERS(DimYear), REMOVEFILTERS(Annual)) / 1000000000",
+        "format": "$0.00\"T\"",
+        "scope": "Peak in frozen 1995–2024 annual series, not real trade volume."
+      },
+      "Peak Year": {
+        "dax": "VAR P = [Peak Trade Tn] RETURN CALCULATE(MIN(Annual[Year]), REMOVEFILTERS(DimYear), FILTER(ALL(Annual), ABS(Annual[ValueNative] / 1000000000 - P) < 0.000000001))",
+        "format": "0",
+        "scope": "Earliest year at frozen nominal value peak."
+      },
+      "Change from Peak": {
+        "dax": "IF(NOT ISBLANK([Selected Year]), DIVIDE([Global Trade Tn], [Peak Trade Tn]) - 1)",
+        "format": "0.00%",
+        "scope": "Selected year nominal value relative to full-period nominal peak; blank when selection unsupported."
+      },
+      "Research Takeaway": {
+        "dax": "VAR Y = [Selected Year] VAR G = [Global YoY Pct] VAR P = [Change from Peak] RETURN IF(ISBLANK(Y), \"Select one year\", IF(ISBLANK(G), \"First observed year; no prior-year comparison\", FORMAT(G,\"+0.00%;-0.00%;0.00%\") & \" vs prior year\") & \" | \" & IF(ABS(P)<0.000000001,\"Period peak\",FORMAT(ABS(P),\"0.00%\") & \" below \" & FORMAT([Peak Year],\"0\") & \" peak\"))",
+        "format": null,
+        "scope": "Nominal change only, full annual population."
+      },
+      "Structure Takeaway": {
+        "dax": "VAR Y = [Selected Year] VAR A = CALCULATE(SELECTEDVALUE(Annual[ValueNative]), DimYear[Year] = Y) VAR C = TOPN(5, CALCULATETABLE(Chapter, REMOVEFILTERS(DimChapter), DimYear[Year] = Y), Chapter[ValueNative], DESC, Chapter[Code], ASC) VAR E = SUMX(FILTER(ALL(Geo), Geo[Year] = Y && Geo[Role] = \"exporter\" && Geo[Rank] <= 5), Geo[Share]) VAR I = SUMX(FILTER(ALL(Geo), Geo[Year] = Y && Geo[Role] = \"importer\" && Geo[Rank] <= 5), Geo[Share]) RETURN IF(ISBLANK(Y) || ISBLANK(A) || A <= 0, \"Select one reference year\", \"Top five shares of annual trade | HS chapters \" & FORMAT(DIVIDE(SUMX(C, Chapter[ValueNative]), A), \"0.0%\") & \"  ·  Exporters \" & FORMAT(E, \"0.0%\") & \"  ·  Importers \" & FORMAT(I, \"0.0%\"))",
+        "format": null,
+        "scope": "Top five full annual chapters by nominal value, deterministic code tie-break; top five shares separately by endpoint role; never add these percentages. Not affected by chapter focus."
+      }
+    },
+    "Chapter": {
+      "Chapter Value Bn": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SUM(Chapter[ValueNative]), DimYear[Year] = Y) / 1000000)",
+        "format": "$0.00",
+        "scope": "Global chapter values; no entity or partner slicing."
+      },
+      "Chapter Global Share": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), DIVIDE(CALCULATE(SUM(Chapter[ValueNative]), DimYear[Year] = Y), CALCULATE(SELECTEDVALUE(Annual[ValueNative]), DimYear[Year] = Y)))",
+        "format": "0.00%",
+        "scope": "Denominator is entire accepted annual recorded trade, not selected chapters."
+      },
+      "Leading Chapter Share": {
+        "dax": "VAR V = [Chapter Global Share] VAR R = RANKX(FILTER(ALLSELECTED(DimChapter[Label]), NOT ISBLANK([Chapter Global Share])), [Chapter Global Share], V, DESC, DENSE) RETURN IF(NOT ISBLANK(V) && R <= 5, V)",
+        "format": "0.0%",
+        "scope": "Top five dense ranks among selected chapters; shares use entire annual denominator."
+      },
+      "Visible Chapter Value Bn": {
+        "dax": "IF(NOT ISBLANK([Leading Chapter Share]), [Chapter Value Bn])",
+        "format": "$#,##0.00\"B\"",
+        "scope": "Tooltip gated by visible chapter rank."
+      }
+    },
+    "Pair": {
+      "Selected Direction": {
+        "dax": "IF(ISFILTERED(Direction[Direction]), SELECTEDVALUE(Direction[Direction]), \"Export\")",
+        "format": null,
+        "scope": "Default export viewpoint; no double counting."
+      },
+      "Flow Native": {
+        "dax": "VAR D = [Selected Direction] RETURN SWITCH(D, \"Export\", CALCULATE(SUM(Pair[ValueNative]), TREATAS(VALUES(Focal[Code]),Pair[ExporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ImporterCode])), \"Import\", CALCULATE(SUM(Pair[ValueNative]), TREATAS(VALUES(Focal[Code]),Pair[ImporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ExporterCode])))",
+        "format": "0.000",
+        "scope": "Role-switching filters applied to the single directed pair fact; no import/export union."
+      },
+      "Flow Records": {
+        "dax": "VAR D = [Selected Direction] RETURN SWITCH(D, \"Export\", CALCULATE(SUM(Pair[Records]), TREATAS(VALUES(Focal[Code]),Pair[ExporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ImporterCode])), \"Import\", CALCULATE(SUM(Pair[Records]), TREATAS(VALUES(Focal[Code]),Pair[ImporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ExporterCode])))",
+        "format": "#,##0",
+        "scope": "Role-switching filters applied to the single directed pair fact; no import/export union."
+      },
+      "Flow Pairs": {
+        "dax": "VAR D = [Selected Direction] RETURN SWITCH(D, \"Export\", CALCULATE(COUNTROWS(Pair), TREATAS(VALUES(Focal[Code]),Pair[ExporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ImporterCode])), \"Import\", CALCULATE(COUNTROWS(Pair), TREATAS(VALUES(Focal[Code]),Pair[ImporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ExporterCode])))",
+        "format": "#,##0",
+        "scope": "Role-switching filters applied to the single directed pair fact; no import/export union."
+      },
+      "Selected Flow Bn": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE([Flow Native], DimYear[Year] = Y) / 1000000)",
+        "format": "$0.00",
+        "scope": "Selected year and role filters; nominal USD billions."
+      },
+      "Selected Flow Pairs": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE([Flow Pairs], DimYear[Year] = Y))",
+        "format": "#,##0",
+        "scope": "Directed pair count for selected support."
+      },
+      "Portfolio Share": {
+        "dax": "DIVIDE([Selected Flow Bn], CALCULATE([Selected Flow Bn], REMOVEFILTERS(Partner)))",
+        "format": "0.00%",
+        "scope": "Selected partner share of complete selected focal portfolio; no renormalization."
+      },
+      "Leading Partner Bn": {
+        "dax": "VAR V = [Selected Flow Bn] VAR R = RANKX(FILTER(ALLSELECTED(Partner[Label]), NOT ISBLANK([Selected Flow Bn])), [Selected Flow Bn], V, DESC, DENSE) RETURN IF(NOT ISBLANK(V) && R <= 8, V)",
+        "format": "$0.0",
+        "scope": "Top eight dense ranks within selected role/partner support; ties retained."
+      },
+      "Flow History Bn": {
+        "dax": "IF(HASONEVALUE(DimYear[Year]), [Flow Native] / 1000000)",
+        "format": "$0.0",
+        "scope": "All years, actual directed flows; missing records stay blank."
+      },
+      "Bilateral Context": {
+        "dax": "VAR Y = [Selected Year] VAR D = [Selected Direction] VAR V = [Selected Flow Bn] RETURN IF(ISBLANK(Y) || ISBLANK(D), \"Select one year and direction\", IF(ISBLANK(V), \"No recorded flow on selected support\", D & \" | \" & FORMAT(Y,\"0\") & \" | $\" & FORMAT(V,\"#,##0.0\") & \"B | \" & FORMAT([Portfolio Share],\"0.0%\") & \" of focal selection\"))",
+        "format": null,
+        "scope": "Descriptive evidence only; no causal inference."
+      }
+    },
+    "Geo": {
+      "Export Top Share": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[Share]), DimYear[Year] = Y, Geo[Role] = \"exporter\", Geo[Rank] <= 5))",
+        "format": "0.0%",
+        "scope": "Top five accepted reporting entities, same-role full global annual denominator."
+      },
+      "Export Value Bn": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[ValueNative]), DimYear[Year] = Y, Geo[Role] = \"exporter\", Geo[Rank] <= 5) / 1000000)",
+        "format": "$#,##0.00\"B\"",
+        "scope": "Nominal USD billion; one reporting entity/year/role."
+      },
+      "Export Rank": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[Rank]), DimYear[Year] = Y, Geo[Role] = \"exporter\", Geo[Rank] <= 5))",
+        "format": "0",
+        "scope": "Deterministic rank by accepted share, lexical code tie-break."
+      },
+      "Import Top Share": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[Share]), DimYear[Year] = Y, Geo[Role] = \"importer\", Geo[Rank] <= 5))",
+        "format": "0.0%",
+        "scope": "Top five accepted reporting entities, same-role full global annual denominator."
+      },
+      "Import Value Bn": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[ValueNative]), DimYear[Year] = Y, Geo[Role] = \"importer\", Geo[Rank] <= 5) / 1000000)",
+        "format": "$#,##0.00\"B\"",
+        "scope": "Nominal USD billion; one reporting entity/year/role."
+      },
+      "Import Rank": {
+        "dax": "VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[Rank]), DimYear[Year] = Y, Geo[Role] = \"importer\", Geo[Rank] <= 5))",
+        "format": "0",
+        "scope": "Deterministic rank by accepted share, lexical code tie-break."
+      }
+    },
+    "DimYear": {},
+    "DimChapter": {},
+    "Focal": {},
+    "Partner": {},
+    "Direction": {}
+  },
+  "table_grains": {
+    "Annual": "year; full population",
+    "Chapter": "year × HS chapter; full population",
+    "Pair": "year × exporter code × importer code; full recorded population; retained for Page 02",
+    "Geo": "year × endpoint role × BACI reporting code; accepted share; amount independently reconciled from Pair",
+    "DimYear": "year",
+    "DimChapter": "chapter code",
+    "Focal": "reporting entity code, disconnected role selector",
+    "Partner": "counterpart entity code, disconnected role selector",
+    "Direction": "import/export, disconnected role selector"
+  },
+  "filter_contract": {
+    "year": "one year; cleared explicitly means latest 2024; historical trend unaffected",
+    "chapter": "composition visual only; full global denominator; rank within selected support",
+    "geography": "top 5 separately per endpoint role, no spatial coordinates; all entity values remain in denominator",
+    "bilateral": "retained in model for planned Page 02, not presented on Page 01",
+    "all_chart_interactions": "disabled to protect independent analytical panels",
+    "reset": "ClearAllSlicers restores clear state, labelled latest 2024 and all chapters"
+  },
+  "chapter_label_note": "Editorial abbreviated HS chapter labels, not full legal headings. Codes and values unchanged. Source reference: https://comtradeplus.un.org/en/reference-tables?table=cmd%3AH0 ; full official HS92 title table could not be fetched; verify labels before public release."
+}

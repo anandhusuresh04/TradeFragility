@@ -1,0 +1,20 @@
+table Direction
+	lineageTag: fd072cc1-df91-5f1f-8ff6-4fa4c06a9afe
+
+	column Direction
+		dataType: string
+		lineageTag: cb186dc3-c369-527d-9d87-780023965f33
+		summarizeBy: none
+		sourceColumn: Direction
+
+	partition Direction = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Direction.csv"), [Delimiter=",", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Direction", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,2017 @@
+{
+  "status": "R3_STATIC_AND_DATA_READBACK_PASS_DESKTOP_PENDING",
+  "checks": 498,
+  "failed": 0,
+  "r2_original_measures_preserved": 35,
+  "r2_data_files_identical": 9,
+  "original_interactions_preserved": 72,
+  "added_measure": "Structure Takeaway",
+  "new_insight_reference_2024": {
+    "chapter_top5_share": 0.5237140439442382,
+    "exporter_top5_share": 0.3714730696284401,
+    "importer_top5_share": 0.35586524959016214,
+    "chapter_codes": [
+      "85",
+      "27",
+      "84",
+      "87",
+      "30"
+    ]
+  },
+  "max_endpoint_share": 0.18336983907451174,
+  "desktop_dax_rendering_executed": false,
+  "checks_detail": [
+    {
+      "check": "R2 archive pinned SHA256",
+      "pass": true
+    },
+    {
+      "check": "R2 ZIP CRC",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member .gitignore",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member READ_ME_FIRST.md",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/.platform",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/RegisteredResources/Canvas_01.png",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/RegisteredResources/Canvas_02.png",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/RegisteredResources/Canvas_03.png",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/RegisteredResources/Canvas_04.png",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/RegisteredResources/Canvas_05.png",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/RegisteredResources/Canvas_06.png",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/RegisteredResources/Canvas_07.png",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/RegisteredResources/Canvas_08.png",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/RegisteredResources/TradeFragilityTheme.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/StaticResources/SharedResources/BaseThemes/Fluent2-CY26SU11.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/page.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/0a9e61e526ccdb8a0103/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/36fe0c7a5b87f502deac/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/3e3c3bc25b175826b284/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/6dac973dc331ec234cb2/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/95d3629d0bfc55a07ada/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/98617e7ac69c2a7e47f7/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/9c841aaecec64810daf5/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/a79c04aa04a834df15f8/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/aa2b51e323ee83b88298/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/d72737c9a06d4937d065/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/dcacc0e74e8c9f622c4e/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/e45c01f128dfad3ce141/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/fe50e9a657bc38d210d7/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/page.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/03fed3296a5b4ef5f027/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/0f6cea1b09f285a0a183/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/25b52899868c0dc9b2db/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/3366894119e7c12549af/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/4f665804038bb8e2e61c/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/61da134ba3a61b7569b3/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/7c077d83a6ecb5b65cc6/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/7e36f140dd558ac2fa79/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/8d7930bfa0cdd184f140/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/90718dca2d178ce1940b/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/b1aabdb40e23f34b4715/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/e9cffe44fd6133d5611d/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/fab63981a00dadccc762/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/page.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/2ad0e1f065c96a004400/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/319a7168de00e620d7bb/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/7f95c80bd8f703ef1726/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/8d707944f524baa5d260/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/a3feaf2c3133f9e36f51/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/c2736e13959bdfdab5fd/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/d669dbe23ba7152dd0b6/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/d8f5e7a499085b282485/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/e9a580d70a62a5c9d72e/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/ec4a045fefe400fefd16/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/ed53b7292efa09c6ae3a/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/ee83808f03fb907403ee/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/fab78d2db9c81e9c087a/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/page.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/38905124112994f9506d/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/420c0d7a20873073cb39/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/7c4c341bb41cb78ffbfb/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/9061c7a86d7b8341a837/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/a75993422b8895e511a7/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/bb7c9264b755c96bedae/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/c8c2fb044800085f1af2/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/ca7df0b3302e8b1c0585/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/d25efcc784cd6eaf2374/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/d34c8541c898e2f0ea49/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/e2704a398a32249fb959/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/e287ddad012b0b5e9316/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/edddb0e7080977580be7/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/page.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/01f271bcc9df6da34b03/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/028317fe1a77a2893515/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/093f7560f7d88a731a25/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/0ea581edecb56f484d7d/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/0f3b4c373a080ef382a2/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/243a0612842c3a798501/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/36b5598ef785220bfb71/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/3e1adf8fa8592da52c8b/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/3f19b4aa5c80a51f56f1/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/41dfe7daef280a277815/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/48313e19a27be657ac43/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/4d6fcb99e76141e60afb/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/519af092c2d2325f3add/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/563d79ba44e3801dbfef/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/578fb782ce3e26ab1d79/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/5b5703cd3a3a663fe821/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/5d9c75966897ebba5a6a/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/6355ef4b09a6a294b9c9/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/808576fbf26e10c4a999/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/80d3f808aaadf2ad4fb1/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/81d846968dd2fdfdcf10/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/93aad2c63935d8f6fe16/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/97b6d01518f06827efe3/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/9a6074f4c41f8de47e45/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/9c229d0e59a4bc07eb1a/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/9fac8ed91ee3609c4ce4/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/ab661a8e16712ff2ffd9/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/ab99841040c51782b30d/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/b0ee94afedcc25ab21d8/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/b1deb9bbcb4788cc3752/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/c0b6b36875d3523c214a/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/c9d0c9dab088ffc951c9/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/d061235f9738e30ebf16/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/d06576e64dae9a2defb6/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/f026f76f0ff65028a698/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/page.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/1c081a5fcc62f2ef3dae/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/2863d20b54269368d973/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/2ccc0777d37000b52ac9/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/2e43a5107fc7da21e7e2/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/3549f6364a3d84ab2c25/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/5ac408630e2cd6b770b0/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/8558c9978baf0c56d2ab/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/90f01c43a907db0ab11f/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/a6b94b6efa0a85c99754/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/af383cc1f2955d351b5c/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/c14eb1875bc6cdf13527/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/eb5d5e4c2cead11bdf06/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/fb6a4aacd0261965c317/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/page.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/118dcae67ba508cd64b8/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/2635a71b9b1fe469d27a/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/41887f0cdef7b13a1a23/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/4f73a1402e8e26f11841/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/6bc82bba378a369e901d/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/7e294a3acd65e2c1dbb2/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/850ebd84b743f3d546de/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/988e2922b3bd79a7b609/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/aadf74a99e9f1c33cfe5/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/d02e5f784732ce06391e/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/e7e363279dfe03fd5028/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/ed7dc68f5b1808764184/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/fdac09565912b2b5b0b2/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/page.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/106152ee729295f7eed8/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/12a75f5b4add6b1dc8b5/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/1f4c665543a3f97cfd35/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/25670435b40c07b6fcf0/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/4d42b5f9bc6f180f84ac/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/4d6532a734e7e7596d56/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/7803f600db982ccf2d34/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/795a90137b6a218ef150/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/82ea16594778ea5cb15d/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/8aaaa068ba5e3c74dd0f/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/a05e4de6837ab9e67ec6/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/c39c9f2e70b6b500d0c9/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/ca8284edafd31d14cf37/visual.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/pages/pages.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/report.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition/version.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.Report/definition.pbir",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/.platform",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/database.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/expressions.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/model.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/relationships.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/tables/Annual.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/tables/Chapter.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/tables/DimChapter.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/tables/DimYear.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/tables/Direction.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/tables/Focal.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/tables/Geo.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/tables/Pair.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition/tables/Partner.tmdl",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.SemanticModel/definition.pbism",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member TradeFragility.pbip",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member dashboard_data/Annual.csv",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member dashboard_data/Chapter.csv",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member dashboard_data/DimChapter.csv",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member dashboard_data/DimYear.csv",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member dashboard_data/Direction.csv",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member dashboard_data/Focal.csv",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member dashboard_data/Geo.csv",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member dashboard_data/Pair.csv",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member dashboard_data/Partner.csv",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member generator/build_trade_pbi.py",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member validation/Desktop_Acceptance.dax",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member validation/audit_r2.py",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member validation/expected_values.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member validation/independent_readback.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member validation/metric_dictionary.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member validation/r2_review_notes.md",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member validation/source_register.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member validation/static_validation.json",
+      "pass": true
+    },
+    {
+      "check": "R2 registered member verify_package.py",
+      "pass": true
+    },
+    {
+      "check": "unchanged source register",
+      "pass": true
+    },
+    {
+      "check": "unchanged accepted reference values",
+      "pass": true
+    },
+    {
+      "check": "identical R2 curated data DimYear",
+      "pass": true
+    },
+    {
+      "check": "identical R2 curated data DimChapter",
+      "pass": true
+    },
+    {
+      "check": "identical R2 curated data Focal",
+      "pass": true
+    },
+    {
+      "check": "identical R2 curated data Partner",
+      "pass": true
+    },
+    {
+      "check": "identical R2 curated data Direction",
+      "pass": true
+    },
+    {
+      "check": "identical R2 curated data Annual",
+      "pass": true
+    },
+    {
+      "check": "identical R2 curated data Chapter",
+      "pass": true
+    },
+    {
+      "check": "identical R2 curated data Pair",
+      "pass": true
+    },
+    {
+      "check": "identical R2 curated data Geo",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Selected Year",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Global Trade Tn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Reporting Entities",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Observed HS Products",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Directed Pairs",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Underlying Records M",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Global YoY Pct",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Global Trend Tn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Trend YoY",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Global Context",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Reference Context",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Peak Trade Tn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Peak Year",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Change from Peak",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Annual/Research Takeaway",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Chapter/Chapter Value Bn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Chapter/Chapter Global Share",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Chapter/Leading Chapter Share",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Chapter/Visible Chapter Value Bn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Selected Direction",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Flow Native",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Flow Records",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Flow Pairs",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Selected Flow Bn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Selected Flow Pairs",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Portfolio Share",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Leading Partner Bn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Flow History Bn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Pair/Bilateral Context",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Geo/Export Top Share",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Geo/Export Value Bn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Geo/Export Rank",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Geo/Import Top Share",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Geo/Import Value Bn",
+      "pass": true
+    },
+    {
+      "check": "original metric preserved Geo/Import Rank",
+      "pass": true
+    },
+    {
+      "check": "exactly one additional measure",
+      "pass": true
+    },
+    {
+      "check": "original semantic table definition preserved DimChapter",
+      "pass": true
+    },
+    {
+      "check": "original semantic table definition preserved Focal",
+      "pass": true
+    },
+    {
+      "check": "one additional Annual TMDL block",
+      "pass": true
+    },
+    {
+      "check": "original semantic table definition preserved Annual",
+      "pass": true
+    },
+    {
+      "check": "original semantic table definition preserved Chapter",
+      "pass": true
+    },
+    {
+      "check": "original semantic table definition preserved Direction",
+      "pass": true
+    },
+    {
+      "check": "original semantic table definition preserved Pair",
+      "pass": true
+    },
+    {
+      "check": "original semantic table definition preserved DimYear",
+      "pass": true
+    },
+    {
+      "check": "original semantic table definition preserved Partner",
+      "pass": true
+    },
+    {
+      "check": "original semantic table definition preserved Geo",
+      "pass": true
+    },
+    {
+      "check": "semantic relationships.tmdl unchanged",
+      "pass": true
+    },
+    {
+      "check": "semantic model.tmdl unchanged",
+      "pass": true
+    },
+    {
+      "check": "semantic database.tmdl unchanged",
+      "pass": true
+    },
+    {
+      "check": "only local data-root relocation",
+      "pass": true
+    },
+    {
+      "check": "page order and active page unchanged",
+      "pass": true
+    },
+    {
+      "check": "all original interactions preserved",
+      "pass": true
+    },
+    {
+      "check": "valid interaction enum",
+      "pass": true
+    },
+    {
+      "check": "all tested visual identifiers retained",
+      "pass": true
+    },
+    {
+      "check": "one additional visual",
+      "pass": true
+    },
+    {
+      "check": "new insight bound to additional measure",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 01f271bcc9df6da34b03",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 01f271bcc9df6da34b03",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 028317fe1a77a2893515",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 028317fe1a77a2893515",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 093f7560f7d88a731a25",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 093f7560f7d88a731a25",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 0ea581edecb56f484d7d",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 0ea581edecb56f484d7d",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 0f3b4c373a080ef382a2",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 0f3b4c373a080ef382a2",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 243a0612842c3a798501",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 243a0612842c3a798501",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 36b5598ef785220bfb71",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 36b5598ef785220bfb71",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 3e1adf8fa8592da52c8b",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 3e1adf8fa8592da52c8b",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 3f19b4aa5c80a51f56f1",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 3f19b4aa5c80a51f56f1",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 41dfe7daef280a277815",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 41dfe7daef280a277815",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged 41dfe7daef280a277815",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 48313e19a27be657ac43",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 48313e19a27be657ac43",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 4d6fcb99e76141e60afb",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 4d6fcb99e76141e60afb",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 519af092c2d2325f3add",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 519af092c2d2325f3add",
+      "pass": true
+    },
+    {
+      "check": "unchanged chart sort 519af092c2d2325f3add",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 563d79ba44e3801dbfef",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 563d79ba44e3801dbfef",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 578fb782ce3e26ab1d79",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 578fb782ce3e26ab1d79",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged 578fb782ce3e26ab1d79",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 5b5703cd3a3a663fe821",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 5b5703cd3a3a663fe821",
+      "pass": true
+    },
+    {
+      "check": "unchanged chart sort 5b5703cd3a3a663fe821",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 5d9c75966897ebba5a6a",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 5d9c75966897ebba5a6a",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged 5d9c75966897ebba5a6a",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 6355ef4b09a6a294b9c9",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 6355ef4b09a6a294b9c9",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged 6355ef4b09a6a294b9c9",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 808576fbf26e10c4a999",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 808576fbf26e10c4a999",
+      "pass": true
+    },
+    {
+      "check": "unchanged chart sort 808576fbf26e10c4a999",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 80d3f808aaadf2ad4fb1",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 80d3f808aaadf2ad4fb1",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged 80d3f808aaadf2ad4fb1",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 81d846968dd2fdfdcf10",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 81d846968dd2fdfdcf10",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged 81d846968dd2fdfdcf10",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 93aad2c63935d8f6fe16",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 93aad2c63935d8f6fe16",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged 93aad2c63935d8f6fe16",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 97b6d01518f06827efe3",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 97b6d01518f06827efe3",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 9a6074f4c41f8de47e45",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 9a6074f4c41f8de47e45",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 9c229d0e59a4bc07eb1a",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 9c229d0e59a4bc07eb1a",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings 9fac8ed91ee3609c4ce4",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type 9fac8ed91ee3609c4ce4",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings ab661a8e16712ff2ffd9",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type ab661a8e16712ff2ffd9",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged ab661a8e16712ff2ffd9",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings ab99841040c51782b30d",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type ab99841040c51782b30d",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings b0ee94afedcc25ab21d8",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type b0ee94afedcc25ab21d8",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings b1deb9bbcb4788cc3752",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type b1deb9bbcb4788cc3752",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged b1deb9bbcb4788cc3752",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings c0b6b36875d3523c214a",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type c0b6b36875d3523c214a",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged c0b6b36875d3523c214a",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings c9d0c9dab088ffc951c9",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type c9d0c9dab088ffc951c9",
+      "pass": true
+    },
+    {
+      "check": "unchanged chart sort c9d0c9dab088ffc951c9",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings d061235f9738e30ebf16",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type d061235f9738e30ebf16",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings d06576e64dae9a2defb6",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type d06576e64dae9a2defb6",
+      "pass": true
+    },
+    {
+      "check": "unchanged original field bindings f026f76f0ff65028a698",
+      "pass": true
+    },
+    {
+      "check": "unchanged visual type f026f76f0ff65028a698",
+      "pass": true
+    },
+    {
+      "check": "tested slicer/button definition unchanged f026f76f0ff65028a698",
+      "pass": true
+    },
+    {
+      "check": "two common geographic ranges",
+      "pass": true
+    },
+    {
+      "check": "numeric continuous year axis requested",
+      "pass": true
+    },
+    {
+      "check": "year filters new insight",
+      "pass": true
+    },
+    {
+      "check": "chapter cannot filter new insight",
+      "pass": true
+    },
+    {
+      "check": "chart crossfilter blocked for new insight",
+      "pass": true
+    },
+    {
+      "check": "1995 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "1995 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1995 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "1995 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1995 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "1996 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "1996 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1996 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "1996 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1996 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "1997 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "1997 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1997 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "1997 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1997 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "1998 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "1998 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1998 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "1998 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1998 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "1999 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "1999 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1999 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "1999 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "1999 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2000 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2000 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2000 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2000 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2000 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2001 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2001 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2001 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2001 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2001 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2002 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2002 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2002 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2002 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2002 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2003 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2003 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2003 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2003 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2003 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2004 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2004 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2004 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2004 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2004 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2005 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2005 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2005 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2005 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2005 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2006 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2006 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2006 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2006 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2006 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2007 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2007 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2007 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2007 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2007 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2008 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2008 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2008 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2008 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2008 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2009 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2009 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2009 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2009 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2009 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2010 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2010 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2010 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2010 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2010 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2011 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2011 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2011 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2011 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2011 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2012 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2012 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2012 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2012 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2012 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2013 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2013 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2013 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2013 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2013 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2014 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2014 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2014 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2014 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2014 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2015 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2015 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2015 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2015 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2015 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2016 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2016 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2016 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2016 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2016 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2017 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2017 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2017 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2017 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2017 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2018 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2018 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2018 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2018 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2018 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2019 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2019 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2019 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2019 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2019 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2020 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2020 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2020 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2020 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2020 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2021 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2021 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2021 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2021 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2021 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2022 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2022 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2022 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2022 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2022 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2023 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2023 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2023 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2023 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2023 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "2024 exporter rank membership",
+      "pass": true
+    },
+    {
+      "check": "2024 exporter shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2024 importer rank membership",
+      "pass": true
+    },
+    {
+      "check": "2024 importer shares reconcile",
+      "pass": true
+    },
+    {
+      "check": "2024 chapter top five share reconciles",
+      "pass": true
+    },
+    {
+      "check": "common axis covers all 30 years",
+      "pass": true
+    },
+    {
+      "check": "all prior R2 data readback tests rerun",
+      "pass": true
+    },
+    {
+      "check": "all generator checks passed",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+table Chapter
+	lineageTag: 2798bca7-25fe-578c-980c-9e22e2cc5761
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Chapter Value Bn' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SUM(Chapter[ValueNative]), DimYear[Year] = Y) / 1000000)
+		displayFolder: Chapter research
+		formatString: $0.00
+		lineageTag: 70f78210-fddf-5fc2-8fc7-0f8a929303e7
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Chapter Global Share' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), DIVIDE(CALCULATE(SUM(Chapter[ValueNative]), DimYear[Year] = Y), CALCULATE(SELECTEDVALUE(Annual[ValueNative]), DimYear[Year] = Y)))
+		displayFolder: Chapter research
+		formatString: 0.00%
+		lineageTag: 8175b6e8-393c-5024-ad4e-7dc1ba06e902
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Leading Chapter Share' = VAR V = [Chapter Global Share] VAR R = RANKX(FILTER(ALLSELECTED(DimChapter[Label]), NOT ISBLANK([Chapter Global Share])), [Chapter Global Share], V, DESC, DENSE) RETURN IF(NOT ISBLANK(V) && R <= 5, V)
+		displayFolder: Chapter research
+		formatString: 0.0%
+		lineageTag: 938f5d8e-5030-54d6-8f5b-730f39376968
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Visible Chapter Value Bn' = IF(NOT ISBLANK([Leading Chapter Share]), [Chapter Value Bn])
+		displayFolder: Chapter research
+		formatString: $#,##0.00"B"
+		lineageTag: 757f3ca1-6f42-544a-860e-01b53e1b00c6
+
+	column Year
+		dataType: int64
+		lineageTag: e7213ed9-e43c-59b9-a73c-1e48e9e5d86e
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Code
+		dataType: string
+		lineageTag: 5907ad21-ac6e-5efc-aa33-566545578830
+		summarizeBy: none
+		sourceColumn: Code
+		isHidden
+
+	column ValueNative
+		dataType: double
+		lineageTag: bce7ced0-448f-557f-b808-771920b6125e
+		summarizeBy: none
+		sourceColumn: ValueNative
+		isHidden
+
+	column Records
+		dataType: int64
+		lineageTag: b946c39e-915a-5d16-b834-a2b379eca089
+		summarizeBy: none
+		sourceColumn: Records
+		isHidden
+
+	column AcceptedShare
+		dataType: double
+		lineageTag: 064a1325-ecbf-5eef-97cb-17cefeff0a62
+		summarizeBy: none
+		sourceColumn: AcceptedShare
+		isHidden
+
+	partition Chapter = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Chapter.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Year", Int64.Type}, {"Code", type text}, {"ValueNative", type number}, {"Records", Int64.Type}, {"AcceptedShare", type number}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

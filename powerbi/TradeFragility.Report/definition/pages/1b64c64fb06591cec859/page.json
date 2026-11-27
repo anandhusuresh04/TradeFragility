@@ -1,0 +1,209 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "1b64c64fb06591cec859",
+  "displayName": "TT Bilateral Relationship",
+  "displayOption": "FitToPage",
+  "height": 440,
+  "width": 520,
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1728'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Canvas_1b64c64fb06591cec859.png'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "Canvas_1b64c64fb06591cec859.png"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fit'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#0B1728'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "visualInteractions": [
+    {
+      "source": "be51147cee11e9b1b7fb",
+      "target": "7ae54f8f31cf2ae208fd",
+      "type": "NoFilter"
+    },
+    {
+      "source": "be51147cee11e9b1b7fb",
+      "target": "a19b26124349e46ffe03",
+      "type": "NoFilter"
+    },
+    {
+      "source": "be51147cee11e9b1b7fb",
+      "target": "7e85a35d1723e975f082",
+      "type": "NoFilter"
+    },
+    {
+      "source": "be51147cee11e9b1b7fb",
+      "target": "b619b91ffead798100a9",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7ae54f8f31cf2ae208fd",
+      "target": "be51147cee11e9b1b7fb",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7ae54f8f31cf2ae208fd",
+      "target": "a19b26124349e46ffe03",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7ae54f8f31cf2ae208fd",
+      "target": "7e85a35d1723e975f082",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7ae54f8f31cf2ae208fd",
+      "target": "b619b91ffead798100a9",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a19b26124349e46ffe03",
+      "target": "be51147cee11e9b1b7fb",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a19b26124349e46ffe03",
+      "target": "7ae54f8f31cf2ae208fd",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a19b26124349e46ffe03",
+      "target": "7e85a35d1723e975f082",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a19b26124349e46ffe03",
+      "target": "b619b91ffead798100a9",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7e85a35d1723e975f082",
+      "target": "be51147cee11e9b1b7fb",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7e85a35d1723e975f082",
+      "target": "7ae54f8f31cf2ae208fd",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7e85a35d1723e975f082",
+      "target": "a19b26124349e46ffe03",
+      "type": "NoFilter"
+    },
+    {
+      "source": "7e85a35d1723e975f082",
+      "target": "b619b91ffead798100a9",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b619b91ffead798100a9",
+      "target": "be51147cee11e9b1b7fb",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b619b91ffead798100a9",
+      "target": "7ae54f8f31cf2ae208fd",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b619b91ffead798100a9",
+      "target": "a19b26124349e46ffe03",
+      "type": "NoFilter"
+    },
+    {
+      "source": "b619b91ffead798100a9",
+      "target": "7e85a35d1723e975f082",
+      "type": "NoFilter"
+    }
+  ],
+  "type": "Tooltip",
+  "visibility": "HiddenInViewMode",
+  "pageBinding": {
+    "name": "1b64c64fb06591cec859",
+    "type": "Tooltip",
+    "parameters": [
+      {
+        "name": "8b059b9bf9731fdd1709",
+        "fieldExpr": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Partner"
+              }
+            },
+            "Property": "Label"
+          }
+        }
+      }
+    ],
+    "acceptsFilterContext": "Default"
+  }
+}

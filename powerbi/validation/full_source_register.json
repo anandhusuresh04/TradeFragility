@@ -1,0 +1,342 @@
+{
+  "archives": {
+    "r3": {
+      "file": "TradeFragility_PBI_Page01_R3_Final.zip",
+      "sha256": "0cddbb66d2f91e7e085bbab67161a1e87c77929bb4c2371007f11e984e62dceb"
+    },
+    "src": {
+      "file": "TradeFragility_PBI_Source_Inputs_20261127_155627_69ae6b6a.zip",
+      "sha256": "47d411c01184e6e60610244f5d87b79a7c2f8f48b7611ea542597d78adc8a3a8"
+    },
+    "n04": {
+      "file": "TradeFragility_N04_D1_Evidence(1).zip",
+      "sha256": "e3b403741025a1319c96886c164708e938330364a96a475965de315b0be20ca9"
+    },
+    "n05": {
+      "file": "TradeFragility_N05_C1_Review_20261126_214303_936.zip",
+      "sha256": "6b22651cd0a315c328691d2a7e24d353dee544850e3caa2cefdb7985ea74dfea"
+    },
+    "n06": {
+      "file": "TradeFragility_Notebook06_Refined_Publication.zip",
+      "sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "coffee": {
+      "file": "Coffee_Intelligence_DesignV3_NativeFallback(1).zip",
+      "sha256": "962ba165d12b5f8c32aaf241e0a3438041822de60eeda275de92ea08e5d20e13"
+    },
+    "receipt": {
+      "file": "N06_CONTROLLED_INSTALL_20261127_134812_674941_a72f2c98.json",
+      "sha256": "392ab5f551d7bbd40cb8ffb270790115cc850fcb12fb91f12e16510f7e4fe31b"
+    },
+    "n05pub": {
+      "file": "N05_E1_R1_20261127_011859_940_REVIEW.zip",
+      "sha256": "7a2fd1f81a73218cf2ba8074ccb01e85305686bc15dfd3b69a40e1ba413343cc"
+    },
+    "n05audit": {
+      "file": "N05_E1_R2_AUDIT_20261127_012342_267_REVIEW.zip",
+      "sha256": "51d31b9357e11ecb0370d737e69c64ae94846747553373e31ceebf6820ad4565"
+    },
+    "n05registry": {
+      "file": "N05_E0_publication_claim_registry.json",
+      "sha256": "d9d22dfd7b19f1310f950a8ff28af3ae4d80c9cdc42af70cc7a83e2665f57a2d"
+    }
+  },
+  "members": {
+    "src/sources/artifacts/exploration/02e-n02-historical-8f32daede33f/entity_concentration.csv": {
+      "sha256": "37b0a477d99ace675c62c022019965c4b0800b698cf688cba282fa43908a0059",
+      "bytes": 7619483,
+      "archive_sha256": "47d411c01184e6e60610244f5d87b79a7c2f8f48b7611ea542597d78adc8a3a8"
+    },
+    "src/sources/artifacts/exploration/02e-n03-exposure-20261126_132613_669844/product_exposure_profiles.csv": {
+      "sha256": "6ca4b4b398033e9a61854db48321a4befb04d6e6bd24e06877d365a98e4adfc2",
+      "bytes": 34077154,
+      "archive_sha256": "47d411c01184e6e60610244f5d87b79a7c2f8f48b7611ea542597d78adc8a3a8"
+    },
+    "src/sources/artifacts/exploration/02e-n03-exposure-20261126_132613_669844/annual_product_exposure.csv": {
+      "sha256": "9a1f06a463f4cb3f301983bc6b6aaf59384cd94374f6627d1f8cf6c8859f509a",
+      "bytes": 1545369,
+      "archive_sha256": "47d411c01184e6e60610244f5d87b79a7c2f8f48b7611ea542597d78adc8a3a8"
+    },
+    "src/sources/artifacts/exploration/02e-n03-exposure-20261126_132613_669844/annual_bilateral_exposure.csv": {
+      "sha256": "2c4f7254ab3d8a50525f860b4ce71b738d514d5774b8d8ab5c7b594f093627f9",
+      "bytes": 1346203,
+      "archive_sha256": "47d411c01184e6e60610244f5d87b79a7c2f8f48b7611ea542597d78adc8a3a8"
+    },
+    "n04/annual_cross_sectional_results.csv": {
+      "sha256": "fd3eb485d299535d78602cc5100e7e1a186b4bfe846ff0ab0503dd2c226ad7d6",
+      "bytes": 4034122,
+      "archive_sha256": "e3b403741025a1319c96886c164708e938330364a96a475965de315b0be20ca9"
+    },
+    "n05/evidence\\eq01_profile_summary.csv": {
+      "sha256": "ac54047bab0de712ade6876e88d07e05bafa7858103aa30fbfc9829a35175e71",
+      "bytes": 5387819,
+      "archive_sha256": "6b22651cd0a315c328691d2a7e24d353dee544850e3caa2cefdb7985ea74dfea"
+    },
+    "n05/evidence\\eq03_decomposition.csv": {
+      "sha256": "136b2586385d797d3f7816a7312da58ec2b2d406309462f2d4c5e3ba5138e50f",
+      "bytes": 570817,
+      "archive_sha256": "6b22651cd0a315c328691d2a7e24d353dee544850e3caa2cefdb7985ea74dfea"
+    },
+    "n06/n06_evidence/devval/results/aggregate_evaluation.jsonl": {
+      "sha256": "f171aaa9f8059f2710cc08d906a3d9f86e16d938dd72ec637232e2df50e0b4c7",
+      "bytes": 61189,
+      "archive_sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "n06/n06_evidence/test/results/aggregate_evaluation.jsonl": {
+      "sha256": "96bc90f4a257cb3ea0c3a8359fb956b35c1437d2d7f43a95af3011d704a9ad64",
+      "bytes": 59302,
+      "archive_sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "n06/n06_evidence/devval/results/annual_evaluation.jsonl": {
+      "sha256": "253b64d4a60756f40d2ed57d904d4f43953097bf5679dab622c418a907097caf",
+      "bytes": 584086,
+      "archive_sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "n06/n06_evidence/test/results/annual_evaluation.jsonl": {
+      "sha256": "eb104161fe0b21d7163a5cab3577fd3f28f06fcbaf70c0a81499930734739cf0",
+      "bytes": 443661,
+      "archive_sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "n06/n06_evidence/devval/results/sensitivity_aggregates.jsonl": {
+      "sha256": "05826c5e2661dae5db03ad34f4bbd8d2c4f53a364eb73e0385eb9ca29e0e6e2f",
+      "bytes": 942433,
+      "archive_sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "n06/n06_evidence/test/results/sensitivity_aggregates.jsonl": {
+      "sha256": "31ce37a7f20f587e356cab1bbc80eac1a27b71199801d2ec2c34d3c4ca1781b7",
+      "bytes": 911331,
+      "archive_sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "n06/n06_evidence/devval/results/comparison_decision.jsonl": {
+      "sha256": "c5e521e39a2652a01fb22f7788521e791ee2fc98cffdce4fee6c64c3d22745fd",
+      "bytes": 42276,
+      "archive_sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "n06/n06_evidence/test/results/comparison_decision.jsonl": {
+      "sha256": "65cff5739916ab9aa2d2fb43577a16542088a4a0bc17597118ac4bdacecd7a6b",
+      "bytes": 84283,
+      "archive_sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "n06/n06_evidence/C1/scientific_qualifications.json": {
+      "sha256": "ce7e72b31ea48c4ee11f6f66a2ade97b3052f53550c24c878633f51508a12e67",
+      "bytes": 4851,
+      "archive_sha256": "d95ade74d19aa0bff44efebe1fe103c65cdd87c7ea8c5f699cfcbbdb22322faa"
+    },
+    "src/sources/artifacts/notebook03_research/N03_C1_R1_20261126_151708_642854/tables/T24_research_question_decisions.csv": {
+      "sha256": "0f828a5f85e3ad12983c7cd97e915787e43fe048180658c9b020f924734e2b5d",
+      "bytes": 527,
+      "archive_sha256": "47d411c01184e6e60610244f5d87b79a7c2f8f48b7611ea542597d78adc8a3a8"
+    },
+    "n04/scientific_decision_registry.csv": {
+      "sha256": "b26623102b8296b58d5548d7bea8cfc5a09c6c216019f74bb4c8ec9b0a47b27a",
+      "bytes": 34486,
+      "archive_sha256": "e3b403741025a1319c96886c164708e938330364a96a475965de315b0be20ca9"
+    }
+  },
+  "tables": {
+    "Concentration": {
+      "grain": [
+        "Year",
+        "Role",
+        "Scope",
+        "Code"
+      ],
+      "scope": "N02 saved entity portfolios; separate scope denominators",
+      "rows": 40488,
+      "sha256": "19ecf5bc581ff3533d54001f2fabd262f1eb509f0aac40a4f5ebaa395f5b5858"
+    },
+    "ProductExposure": {
+      "grain": [
+        "Year",
+        "Code"
+      ],
+      "scope": "N03 full global year × HS product; strict majority; categories mutually exclusive",
+      "rows": 146967,
+      "sha256": "e1fc79a5d9956ed6cd0e6e6f671df7b4aead44ac51fe54daf202e60d5b12d08c"
+    },
+    "ExposureMix": {
+      "grain": [
+        "Year",
+        "Grain",
+        "Category"
+      ],
+      "scope": "N03 full scope strict >50% original denominator; unobserved remainder explicitly derived; product and aggregate distinct",
+      "rows": 270,
+      "sha256": "d3f65f350df16e0e460bf33358e500d6300d52f947f225ae887311f49b84396e"
+    },
+    "Economic": {
+      "grain": [
+        "Year",
+        "Role",
+        "Outcome"
+      ],
+      "scope": "N04 GDP/population common support; annual associations descriptive, not causal",
+      "rows": 150,
+      "sha256": "8fb105e9e3a3eb096a00c30837ce6e86d75b050c4361a84716ab714306e11545"
+    },
+    "Structural": {
+      "grain": [
+        "Year",
+        "Role",
+        "Measure",
+        "Population",
+        "Profile"
+      ],
+      "scope": "N05 EQ01 quartile profiles; counterpart-only exposure; retrospective sensitivity populations",
+      "rows": 720,
+      "sha256": "8d3af7901ed1aad2752e83032fbc62bf4ad9bcb07719cb7bcf046caf86fac60a"
+    },
+    "Decomposition": {
+      "grain": [
+        "YearFrom",
+        "YearTo",
+        "Role"
+      ],
+      "scope": "N05 EQ03 adjacent-year shared-code monetary weighted product HHI; bridges and components descriptive",
+      "rows": 58,
+      "sha256": "3d8f384ba1554318b2aad1d7898f5c7c60dee0dd0f33c2585ec631b5ba3cc590"
+    },
+    "ForecastAggregate": {
+      "grain": [
+        "Target",
+        "Role",
+        "Protocol",
+        "Model",
+        "Weight"
+      ],
+      "scope": "N06 immutable saved evaluation; no refits; annual-equal aggregates",
+      "rows": 288,
+      "sha256": "46eb06bb8ea1769b5b43bf6bba6a56934b1ffb5487746b82e9db08885adae9e1"
+    },
+    "ForecastAnnual": {
+      "grain": [
+        "Target",
+        "Role",
+        "Protocol",
+        "Model",
+        "Weight",
+        "Year"
+      ],
+      "scope": "N06 immutable saved evaluation; no refits; annual-equal aggregates",
+      "rows": 1656,
+      "sha256": "c27e3cc9b44436fb11c48cdc293a8b9111674e2daee893924045a9916566ffd9"
+    },
+    "ForecastSensitivity": {
+      "grain": [
+        "Target",
+        "Role",
+        "Protocol",
+        "Model",
+        "Weight",
+        "Sensitivity",
+        "Subgroup"
+      ],
+      "scope": "N06 immutable saved evaluation; no refits; annual-equal aggregates",
+      "rows": 4896,
+      "sha256": "fcc628845776e72eaa00c303e3062f698ae824716c0cb76cdec5edad39e54069"
+    },
+    "ForecastDecisions": {
+      "grain": [
+        "Target",
+        "Role",
+        "Protocol",
+        "Weight",
+        "Candidate",
+        "Comparator"
+      ],
+      "scope": "Original numerical dispositions, not a new scientific adjudication",
+      "rows": 192,
+      "sha256": "05a97d73172e80caa865f4906b111fec70b253d3f4877506bea825e913014e9e"
+    },
+    "Qualifications": {
+      "grain": [
+        "ID"
+      ],
+      "scope": "48 inherited and 8 predictive qualifications verbatim",
+      "rows": 56,
+      "sha256": "2aeacec20ee7b5e5ba6a074fd6ec70c0b34b1922a862507e3a9db0240e00ae93"
+    },
+    "ExposureDecisions": {
+      "grain": [
+        "Question"
+      ],
+      "scope": "Accepted N03 research decision table",
+      "rows": 6,
+      "sha256": "01ce6cb1380fbd604b4f7a28b91fbc3fe6a81e2f56958900852b90da1b6bb327"
+    },
+    "ClaimControls": {
+      "grain": [
+        "Registry",
+        "ID"
+      ],
+      "scope": "N04 original D1 decisions and N05 original E0 eligibility/disposition labels; no withheld propositions or inferred approval",
+      "rows": 130,
+      "sha256": "c6d20a71ccc5b83d063efd44467783a7b922e99ade6eb7088f34e11a7cca110e"
+    },
+    "ScopeChoice": {
+      "grain": [
+        "Scope"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 4,
+      "sha256": "9231887a49c707600fdea0038194894010133795d1021be3b0689bfa60a8b6b9"
+    },
+    "ProductChoice": {
+      "grain": [
+        "Label"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 5018,
+      "sha256": "7ccf5039d40bfb11dac4b92c32d3fa7793b3eb12c7ec0b00bbdc95462151d936"
+    },
+    "GrainChoice": {
+      "grain": [
+        "Grain"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 2,
+      "sha256": "1a3282b869b8521cd2d6c408e0afc3ac4b0442dec49802fb726c12f1a39e0063"
+    },
+    "ProfileChoice": {
+      "grain": [
+        "Population"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 3,
+      "sha256": "06f9dbf001f3c9f01d85082d970e4af7c70f4b9b15c58ad653984964ef26c9c0"
+    },
+    "ForecastTarget": {
+      "grain": [
+        "Target"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 2,
+      "sha256": "65ec4aab3c5328c14defb3c85a2b6c01ee8ba6a607859c53024d4afce72f396c"
+    },
+    "ForecastWeight": {
+      "grain": [
+        "Weight"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 2,
+      "sha256": "93ac552b5007fe7ec2690c5e377b38c1118786a7f7b9e8d6ef6d8e150beabc0c"
+    },
+    "ForecastProtocol": {
+      "grain": [
+        "Protocol"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 4,
+      "sha256": "991a22663b48f214e57066f65f6eed00953d661bbc286a9ce8f315de959736d7"
+    },
+    "EconOutcome": {
+      "grain": [
+        "Outcome"
+      ],
+      "scope": "Disconnected presentation selector; default explicit on page",
+      "rows": 5,
+      "sha256": "fc147a103c9d8cb5ab0ef03bfb6fb9bf84fcef6d99ee51d1d6d2c2e601dcdd40"
+    }
+  },
+  "original_r3_data_preserved": true
+}

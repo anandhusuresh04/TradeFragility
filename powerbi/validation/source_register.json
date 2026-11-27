@@ -1,0 +1,328 @@
+{
+  "source_archive_sha256": "47d411c01184e6e60610244f5d87b79a7c2f8f48b7611ea542597d78adc8a3a8",
+  "receipt_sha256": "392ab5f551d7bbd40cb8ffb270790115cc850fcb12fb91f12e16510f7e4fe31b",
+  "coffee_reference_sha256": "962ba165d12b5f8c32aaf241e0a3438041822de60eeda275de92ea08e5d20e13",
+  "all_120_source_members_verified": true,
+  "used_sources": {
+    "artifacts/exploration/02e-n01-342c2dd44f30/annual_structure.csv": {
+      "bytes": 8570,
+      "sha256": "ac1d3b03e30e87fd8825a5b66316ad86c6813388ba1a735a4ff494b818385a89"
+    },
+    "artifacts/exploration/02e-n01-342c2dd44f30/chapter_composition.csv": {
+      "bytes": 156480,
+      "sha256": "68663b8c094539e1de068c596d0f9cbde033e40baf711b55a0df09325a61aeac"
+    },
+    "artifacts/exploration/02e-n01-342c2dd44f30/geographic_structure.csv": {
+      "bytes": 612609,
+      "sha256": "d0e6409a414960b5e6d93d642bb5a0bf54a2901af4e6dd10d63ff0e3d9b2e79b"
+    },
+    "artifacts/exploration/02e-n03-exposure-20261126_132613_669844/entity_exposure_profiles.csv": {
+      "bytes": 2057146,
+      "sha256": "8d1873f6df5e0015bd758fcbf2b2c2ee9d40fe4d7a0554fc4d20f9566bc46c40"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1995_full.csv.gz": {
+      "bytes": 184009,
+      "sha256": "e161555c299f17ebfed720980e66f8865f7b436256536994c06ac25dd897ba39"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1996_full.csv.gz": {
+      "bytes": 198798,
+      "sha256": "48dc5e8df76f6ef241016d997b8375234771f7a3856180f776beadeb0a6de90e"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1997_full.csv.gz": {
+      "bytes": 208660,
+      "sha256": "5d2533db8275b7c0ee4342309058cdf33e4697c36b587596412670db651665bc"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1998_full.csv.gz": {
+      "bytes": 216708,
+      "sha256": "39106598a4cd950df1719c8d8920a7926df0065bc6530c7cf6cc1a21dfb0823e"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/1999_full.csv.gz": {
+      "bytes": 222932,
+      "sha256": "5e65d0e6d40a07b5e65de292f95ba6762a8ec22bc01e8821d1b8da8203f5939b"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2000_full.csv.gz": {
+      "bytes": 250412,
+      "sha256": "ea204af734206f5bb770992516266143f98e5375644a02a5f35df163ce49d8e4"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2001_full.csv.gz": {
+      "bytes": 256570,
+      "sha256": "84d0c1ac35b440e52448dc55f48edc80a9a04ed40c4b606c0385b441a03938d3"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2002_full.csv.gz": {
+      "bytes": 262666,
+      "sha256": "7b3dfff181631429cc84ec24168b6873da83b67efe7476d14a33082403415778"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2003_full.csv.gz": {
+      "bytes": 267499,
+      "sha256": "890f55bc97db61986bb0605d007ead35769e0abbb5878f4c35def05389467e88"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2004_full.csv.gz": {
+      "bytes": 275831,
+      "sha256": "85f6e92a8389a47c78b395111330f650b31d441e124f087f2f5c677e8c58d4dc"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2005_full.csv.gz": {
+      "bytes": 280177,
+      "sha256": "86b6ef2e09ced967d8ff7dab7f830e6ab85592c3a5933f41249fac36a2c24820"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2006_full.csv.gz": {
+      "bytes": 289944,
+      "sha256": "1e8940461ddf191b380c29d518d0cafd9609565a4ed725bbc648ad40b5a5fcb6"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2007_full.csv.gz": {
+      "bytes": 294846,
+      "sha256": "82fbc47ed971f8bb921d2ff3213a21f41867791abdefcd88f7aa0d0977b2c217"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2008_full.csv.gz": {
+      "bytes": 300467,
+      "sha256": "5a0db73574c3361177e31fc33a3558fe2ac0be844c45a9a587ad3dcb78f16cc7"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2009_full.csv.gz": {
+      "bytes": 298531,
+      "sha256": "736e00ba83485fb52a266f84f46b8578075e7cfc7e95b705c7886964ae16c7ff"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2010_full.csv.gz": {
+      "bytes": 303384,
+      "sha256": "ff45c8d49be0c6b4da769aba29950d4992b91104da16805e5f12dca4582d642b"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2011_full.csv.gz": {
+      "bytes": 307158,
+      "sha256": "27a33b3e61ee489ee5b9c5a7db827a6bfc4f93070f0e03ffa57fb379bd6a21c0"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2012_full.csv.gz": {
+      "bytes": 308827,
+      "sha256": "634547f8bb1252a1ff3313ed676bd06fa2825377c27f19704fa8cc51e896d7b8"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2013_full.csv.gz": {
+      "bytes": 312800,
+      "sha256": "88e14b07b2b703b5e3eaade05edc8b8321d70ffdfd064b370ccf8437a72241dc"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2014_full.csv.gz": {
+      "bytes": 310030,
+      "sha256": "41e92f7b68c7a2546c2f1561c2ab8074c255698d696def1184d09be60be72e6f"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2015_full.csv.gz": {
+      "bytes": 313623,
+      "sha256": "5a3ec9c7bb62f6c8fe340b4a4c4c6e55d8e65ca40cf6da7c8d5cd252eab3a906"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2016_full.csv.gz": {
+      "bytes": 318004,
+      "sha256": "5007d7426d680ecc08b0f58a67e7f4902d60ccc346344cbd1fc1e15a7ba7d2f1"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2017_full.csv.gz": {
+      "bytes": 321961,
+      "sha256": "6f778b142be35f27313dcf5927afb2923a4da11ef71437c1696d8e6f15cc65ca"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2018_full.csv.gz": {
+      "bytes": 322622,
+      "sha256": "cf962c048514bca1d92b437f2d03f1ef8cd9047a0e56740bd38c849fdfb57688"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2019_full.csv.gz": {
+      "bytes": 321485,
+      "sha256": "05ab05d136a76f47903e18cf6c8e4e173f6871086eea463f54e12351f42627c3"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2020_full.csv.gz": {
+      "bytes": 314132,
+      "sha256": "a6904b7faf0f731c489f42cd09f990d6c94f72ff5c03a4dc96085545f956e1c4"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2021_full.csv.gz": {
+      "bytes": 323591,
+      "sha256": "2b4dab7c6b2410d91c8d412f357fb7d44a73ff00af3c1de604cca1d1d8143340"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2022_full.csv.gz": {
+      "bytes": 322982,
+      "sha256": "8df8e26afd8d551c5bf18b8ac2959e9cfbab57b538a528298a5cbe82fd3323dd"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2023_full.csv.gz": {
+      "bytes": 321078,
+      "sha256": "5a8e84f6038bf31794f9351a34a5193e562dd59dd24732c359967d38a6246567"
+    },
+    "artifacts/exploration/02e-n02-historical-8f32daede33f/pair_totals/2024_full.csv.gz": {
+      "bytes": 299523,
+      "sha256": "89ad767cef4962cb27f308c09429a9c011600595a74b09455e214ffbc68c5fe4"
+    }
+  },
+  "curated_tables": {
+    "DimYear": {
+      "rows": 30,
+      "columns": [
+        [
+          "Year",
+          "int64"
+        ]
+      ],
+      "sha256": "6f2c5168e8f999481ee789549c7e54745f70b00bc062589c5467333de4f71d53"
+    },
+    "DimChapter": {
+      "rows": 96,
+      "columns": [
+        [
+          "Code",
+          "string"
+        ],
+        [
+          "Label",
+          "string"
+        ]
+      ],
+      "sha256": "0982245a8a30f5945d1a4f5187cfc6618fb333290eed8c6674f9ab1bac5b5335"
+    },
+    "Focal": {
+      "rows": 234,
+      "columns": [
+        [
+          "Code",
+          "string"
+        ],
+        [
+          "Label",
+          "string"
+        ]
+      ],
+      "sha256": "bd6f7f70b480e3098778939a63c4b6049b265c446659821f872c9bab6a1a04b2"
+    },
+    "Partner": {
+      "rows": 234,
+      "columns": [
+        [
+          "Code",
+          "string"
+        ],
+        [
+          "Label",
+          "string"
+        ]
+      ],
+      "sha256": "bd6f7f70b480e3098778939a63c4b6049b265c446659821f872c9bab6a1a04b2"
+    },
+    "Direction": {
+      "rows": 2,
+      "columns": [
+        [
+          "Direction",
+          "string"
+        ]
+      ],
+      "sha256": "c411a048e591fa3edb4608caa1fe4ef30595dcf98309f7716d0a6d6a017c7eda"
+    },
+    "Annual": {
+      "rows": 30,
+      "columns": [
+        [
+          "Year",
+          "int64"
+        ],
+        [
+          "ValueNative",
+          "double"
+        ],
+        [
+          "Entities",
+          "int64"
+        ],
+        [
+          "Products",
+          "int64"
+        ],
+        [
+          "Pairs",
+          "int64"
+        ],
+        [
+          "Records",
+          "int64"
+        ],
+        [
+          "YoYPct",
+          "double"
+        ]
+      ],
+      "sha256": "d2c736ee53fe0670099845a4435a017230960045aa395f7211fab6fc4d4abef9"
+    },
+    "Chapter": {
+      "rows": 2880,
+      "columns": [
+        [
+          "Year",
+          "int64"
+        ],
+        [
+          "Code",
+          "string"
+        ],
+        [
+          "ValueNative",
+          "double"
+        ],
+        [
+          "Records",
+          "int64"
+        ],
+        [
+          "AcceptedShare",
+          "double"
+        ]
+      ],
+      "sha256": "2ad314cbe29e7e00f12f70bdb8285845070b07eb9233f83ce6128115bf1e1432"
+    },
+    "Pair": {
+      "rows": 870755,
+      "columns": [
+        [
+          "Year",
+          "int64"
+        ],
+        [
+          "ExporterCode",
+          "string"
+        ],
+        [
+          "ImporterCode",
+          "string"
+        ],
+        [
+          "ValueNative",
+          "double"
+        ],
+        [
+          "Records",
+          "int64"
+        ]
+      ],
+      "sha256": "11de5f02016e0fd6d6d43a8a787592f24b081a479e5984bd96e8f6ac1a996dba"
+    },
+    "Geo": {
+      "rows": 13359,
+      "columns": [
+        [
+          "Year",
+          "int64"
+        ],
+        [
+          "Role",
+          "string"
+        ],
+        [
+          "Code",
+          "string"
+        ],
+        [
+          "Label",
+          "string"
+        ],
+        [
+          "Share",
+          "double"
+        ],
+        [
+          "ValueNative",
+          "double"
+        ],
+        [
+          "Rank",
+          "int64"
+        ]
+      ],
+      "sha256": "016feee936f6a597a5bfc19c86a58ddb6784d34c7a6c9bf37c467ce9e5409a9f"
+    }
+  }
+}

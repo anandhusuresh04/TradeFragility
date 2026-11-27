@@ -1,0 +1,20 @@
+table EconOutcome
+	lineageTag: c62c66f0-6ce5-57c8-8336-a321847c61c7
+
+	column Outcome
+		dataType: string
+		lineageTag: 13995c6f-e7e0-5946-b597-3312130eac3e
+		summarizeBy: none
+		sourceColumn: Outcome
+
+	partition EconOutcome = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\EconOutcome.csv"), [Delimiter=",", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Outcome", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

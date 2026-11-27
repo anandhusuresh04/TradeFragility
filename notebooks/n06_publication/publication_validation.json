@@ -1,0 +1,132 @@
+{
+  "status": "REFINED_PUBLICATION_NOTEBOOK_EXECUTED_AND_REVIEWED",
+  "original_package_sha256": "5a8b95a54a6f4850015a1d825405ffc4f97df32be3648c0c356241d09e52879e",
+  "original_package_manifest_members_verified": 60,
+  "notebook_sha256": "fe2222ff4b8d5ea3d65cd8c483258fc240798a74b2a8722debdf8abd01e2a039",
+  "html_sha256": "cc1947e7ab2b0d9e0337d997e0d3e1acc845e691f05f7114565bcab5402c5fc8",
+  "cells": 38,
+  "markdown_cells": 20,
+  "code_cells_executed": 18,
+  "errors": 0,
+  "stderr_outputs": 0,
+  "figure_count": 9,
+  "embedded_notebook_figures": 9,
+  "embedded_html_figures": 9,
+  "all_original_cell_ids_and_order_preserved": true,
+  "exact_unchanged_scientific_output_cells": [
+    4,
+    8,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37
+  ],
+  "identical_markdown_tables": 12,
+  "selected_exact_evidence_files": 46,
+  "evidence_files_including_pinned_manifest_byte_identical": 47,
+  "evidence_manifest_sha256": "e5ef3b64812341a186ec3666abc03ef82bb87126252a7f371096ac38c6989f6b",
+  "source_archives_sha256_verified": 6,
+  "original_execution_manifest_members_verified": {
+    "devval": 33,
+    "test": 40
+  },
+  "publication_reconciliation": {
+    "aggregate_means": 288,
+    "relative_comparisons": 192,
+    "persistence_magnitude_gates": 24,
+    "validation_comparator_selections": 8,
+    "population_complete": 10328,
+    "eligible": 10312,
+    "observable": 10303,
+    "issued_forecasts": 186300
+  },
+  "inherited_qualifications": 48,
+  "additional_predictive_qualifications": 8,
+  "evidence_location_checks": {
+    "notebook_directory": "PASS",
+    "repository_root": "PASS",
+    "explicit_evidence_directory": "PASS"
+  },
+  "figures": {
+    "F01.png": {
+      "sha256": "cc00a8c76df57c301d07d0eeb0aeda4735f7bda791ee433f84956b0ef5ec8c4f",
+      "pixels": [
+        2086,
+        960
+      ]
+    },
+    "F02.png": {
+      "sha256": "917f80323d5fc5112777ecce10aee8b2b356ea26d19095d43a592f33076b6234",
+      "pixels": [
+        2017,
+        1926
+      ]
+    },
+    "F03.png": {
+      "sha256": "21940b42c789cdb8f7f7b5e32021060893d8e1e5f6cbce2447047616cbc817cb",
+      "pixels": [
+        2076,
+        1746
+      ]
+    },
+    "F04.png": {
+      "sha256": "0d52296419c2bdea6f4932cf3957c607ed5ffdbcf803d9ad5389d0ce6e26f058",
+      "pixels": [
+        2066,
+        1638
+      ]
+    },
+    "F05.png": {
+      "sha256": "417e335abdbddac6cc12f3f6ca4de0ce4d0611019703ef977d3add7e6399f542",
+      "pixels": [
+        2066,
+        1236
+      ]
+    },
+    "F05b.png": {
+      "sha256": "64bf1c1b88dc015c3c7c511e1eb988f4329a8aa335997c7294a776b1f6b6561f",
+      "pixels": [
+        2110,
+        1578
+      ]
+    },
+    "F06.png": {
+      "sha256": "f2c13d2d4b697f2ff981edaabd52e1a910de16b78212d4d07d10041d7cde359d",
+      "pixels": [
+        2066,
+        2056
+      ]
+    },
+    "F07.png": {
+      "sha256": "c683e2f3d4d3c46b45d85b855ef11519e902be136392e5af3664c05d9c8c2c4c",
+      "pixels": [
+        2017,
+        1570
+      ]
+    },
+    "F08.png": {
+      "sha256": "66c241cc595e21e02e9bf9a3baf6087d8caa7c6a1d8aaf989ff36eda5c754de4",
+      "pixels": [
+        2045,
+        1183
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.13.5",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "matplotlib": "3.10.8",
+    "nbclient": "0.10.4",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41"
+  },
+  "limitations": [
+    "Publication-layer execution in Linux preparation environment; Windows and VS Code local rendering not directly tested.",
+    "Visual inspection of saved figures at approximately 650\u2013850 pixel preview width.",
+    "No new model fitting, no raw BACI data access, no original research files overwritten.",
+    "Original estimation and preservation audit evidence retained, not rerun by this notebook.",
+    "No installation into the permanent project."
+  ]
+}

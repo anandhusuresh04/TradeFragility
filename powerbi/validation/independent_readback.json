@@ -1,0 +1,142 @@
+{
+  "status": "R2_INDEPENDENT_DATA_READBACK_PASS",
+  "checks": 927550,
+  "unchanged_r1_csvs": [
+    "Annual",
+    "Chapter",
+    "Pair",
+    "DimYear",
+    "Focal",
+    "Partner",
+    "Direction"
+  ],
+  "chapter_codes_unchanged": true,
+  "geographic_rows": 13359,
+  "pair_rows": 870755,
+  "peak_year": 2022,
+  "peak_usd_trillion": 24.145991347396645,
+  "annual_insight_reference": {
+    "1995": {
+      "change_from_peak": -0.7899721315913508,
+      "yoy_fraction": null
+    },
+    "1996": {
+      "change_from_peak": -0.7777139230236505,
+      "yoy_fraction": 0.05836467636689844
+    },
+    "1997": {
+      "change_from_peak": -0.768045183488206,
+      "yoy_fraction": 0.043496829252482654
+    },
+    "1998": {
+      "change_from_peak": -0.7699104747710548,
+      "yoy_fraction": -0.00804161478903337
+    },
+    "1999": {
+      "change_from_peak": -0.7615483964221024,
+      "yoy_fraction": 0.03634271634326673
+    },
+    "2000": {
+      "change_from_peak": -0.7300423736370967,
+      "yoy_fraction": 0.13212753578615902
+    },
+    "2001": {
+      "change_from_peak": -0.7380178652719718,
+      "yoy_fraction": -0.02954349444513794
+    },
+    "2002": {
+      "change_from_peak": -0.7253812056821869,
+      "yoy_fraction": 0.04823481419030112
+    },
+    "2003": {
+      "change_from_peak": -0.6825453656533647,
+      "yoy_fraction": 0.1559829149175007
+    },
+    "2004": {
+      "change_from_peak": -0.6169794945406786,
+      "yoy_fraction": 0.2065361913762249
+    },
+    "2005": {
+      "change_from_peak": -0.5651728101248154,
+      "yoy_fraction": 0.13525825295890156
+    },
+    "2006": {
+      "change_from_peak": -0.4993918891013187,
+      "yoy_fraction": 0.15128060653791864
+    },
+    "2007": {
+      "change_from_peak": -0.42161186897577496,
+      "yoy_fraction": 0.1553710745635238
+    },
+    "2008": {
+      "change_from_peak": -0.33189629737816784,
+      "yoy_fraction": 0.15511309237749457
+    },
+    "2009": {
+      "change_from_peak": -0.48441266486482026,
+      "yoy_fraction": -0.22828247604097093
+    },
+    "2010": {
+      "change_from_peak": -0.37744644101516533,
+      "yoy_fraction": 0.20746480093738107
+    },
+    "2011": {
+      "change_from_peak": -0.2577105178266965,
+      "yoy_fraction": 0.19233031674209033
+    },
+    "2012": {
+      "change_from_peak": -0.25375237057265754,
+      "yoy_fraction": 0.0053323499107790105
+    },
+    "2013": {
+      "change_from_peak": -0.24593826924774542,
+      "yoy_fraction": 0.010471190817595608
+    },
+    "2014": {
+      "change_from_peak": -0.2400197006324638,
+      "yoy_fraction": 0.007848917898773627
+    },
+    "2015": {
+      "change_from_peak": -0.3352766388157803,
+      "yoy_fraction": -0.12534132564040187
+    },
+    "2016": {
+      "change_from_peak": -0.3503176728407441,
+      "yoy_fraction": -0.022627509281707696
+    },
+    "2017": {
+      "change_from_peak": -0.27011574472648403,
+      "yoy_fraction": 0.12344791409817787
+    },
+    "2018": {
+      "change_from_peak": -0.2083771281757273,
+      "yoy_fraction": 0.08458685895015088
+    },
+    "2019": {
+      "change_from_peak": -0.23111759547143895,
+      "yoy_fraction": -0.02872638993275534
+    },
+    "2020": {
+      "change_from_peak": -0.2886635050430356,
+      "yoy_fraction": -0.07484357716168685
+    },
+    "2021": {
+      "change_from_peak": -0.11222378272403466,
+      "yoy_fraction": 0.24803974429805606
+    },
+    "2022": {
+      "change_from_peak": 0.0,
+      "yoy_fraction": 0.12640998997290095
+    },
+    "2023": {
+      "change_from_peak": -0.04916381411121695,
+      "yoy_fraction": -0.04916381411121691
+    },
+    "2024": {
+      "change_from_peak": -0.05437611353274363,
+      "yoy_fraction": -0.00548180590819073
+    }
+  },
+  "dax_engine_executed": false,
+  "desktop_rendered": false
+}

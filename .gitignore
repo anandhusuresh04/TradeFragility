@@ -1,0 +1,51 @@
+# Raw and generated data
+data/raw/
+data/external/
+data/interim/
+data/processed/
+
+# Generated artifacts and logs
+artifacts/
+logs/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Temporary downloads
+*.part
+*.tmp
+
+# IDE and operating system
+.vscode/
+.DS_Store
+Thumbs.db
+
+# TradeFragility publication safeguards
+# Keep curated data local until redistribution permissions are reviewed.
+/powerbi/dashboard_data/
+# Power BI local model caches and personal settings
+**/.pbi/
+*.pbix
+*.pbit
+# Additional local caches and credentials
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+
+# Detailed local predictive research evidence
+/notebooks/n06_evidence/

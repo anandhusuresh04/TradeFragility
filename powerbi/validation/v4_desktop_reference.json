@@ -1,0 +1,265 @@
+{
+  "fixed_test_lenses": {
+    "Aggregate HHI|export|test_fixed|Equal entity": {
+      "persistence_mae": 0.04767789657495513,
+      "integrated_mae": 0.04809265780546503,
+      "signed_skill": -0.008699235081771173
+    },
+    "Aggregate HHI|export|test_fixed|Origin value": {
+      "persistence_mae": 0.006972646725285347,
+      "integrated_mae": 0.014084223992254428,
+      "signed_skill": -1.0199250796946187
+    },
+    "Aggregate HHI|import|test_fixed|Equal entity": {
+      "persistence_mae": 0.025099303052238,
+      "integrated_mae": 0.024457220584476868,
+      "signed_skill": 0.02558168513383796
+    },
+    "Aggregate HHI|import|test_fixed|Origin value": {
+      "persistence_mae": 0.0057691074749719184,
+      "integrated_mae": 0.0072432769087907595,
+      "signed_skill": -0.2555281627555426
+    },
+    "Product HHI|export|test_fixed|Equal entity": {
+      "persistence_mae": 0.04583975604706146,
+      "integrated_mae": 0.04526824018836308,
+      "signed_skill": 0.012467689795548464
+    },
+    "Product HHI|export|test_fixed|Origin value": {
+      "persistence_mae": 0.011549383420828646,
+      "integrated_mae": 0.01477907924387343,
+      "signed_skill": -0.2796422722636618
+    },
+    "Product HHI|import|test_fixed|Equal entity": {
+      "persistence_mae": 0.02957358770149373,
+      "integrated_mae": 0.02989405866878852,
+      "signed_skill": -0.01083639125998248
+    },
+    "Product HHI|import|test_fixed|Origin value": {
+      "persistence_mae": 0.011278094987725829,
+      "integrated_mae": 0.012786201476109047,
+      "signed_skill": -0.13371996689374588
+    }
+  },
+  "all_lenses": {
+    "Aggregate HHI|export|development_rolling|Equal entity": {
+      "persistence_mae": 0.04362913045885701,
+      "integrated_mae": 0.04379538757910098,
+      "signed_skill": -0.0038106906668871066
+    },
+    "Aggregate HHI|export|development_rolling|Origin value": {
+      "persistence_mae": 0.006383556030221401,
+      "integrated_mae": 0.011228679559396972,
+      "signed_skill": -0.7590007052867564
+    },
+    "Aggregate HHI|export|test_expanding|Equal entity": {
+      "persistence_mae": 0.04767789657495513,
+      "integrated_mae": 0.04809157314550091,
+      "signed_skill": -0.008676485337297368
+    },
+    "Aggregate HHI|export|test_expanding|Origin value": {
+      "persistence_mae": 0.006972646725285347,
+      "integrated_mae": 0.013617291773634807,
+      "signed_skill": -0.9529587988809995
+    },
+    "Aggregate HHI|export|test_fixed|Equal entity": {
+      "persistence_mae": 0.04767789657495513,
+      "integrated_mae": 0.04809265780546503,
+      "signed_skill": -0.008699235081771173
+    },
+    "Aggregate HHI|export|test_fixed|Origin value": {
+      "persistence_mae": 0.006972646725285347,
+      "integrated_mae": 0.014084223992254428,
+      "signed_skill": -1.0199250796946187
+    },
+    "Aggregate HHI|export|validation_fixed|Equal entity": {
+      "persistence_mae": 0.03741183023323431,
+      "integrated_mae": 0.03995939609323567,
+      "signed_skill": -0.06809519459805169
+    },
+    "Aggregate HHI|export|validation_fixed|Origin value": {
+      "persistence_mae": 0.005176400285483591,
+      "integrated_mae": 0.009870854831305325,
+      "signed_skill": -0.9068955812761623
+    },
+    "Aggregate HHI|import|development_rolling|Equal entity": {
+      "persistence_mae": 0.02849066403794067,
+      "integrated_mae": 0.02825755347220832,
+      "signed_skill": 0.008181998335381802
+    },
+    "Aggregate HHI|import|development_rolling|Origin value": {
+      "persistence_mae": 0.004749582693168589,
+      "integrated_mae": 0.007208012954657884,
+      "signed_skill": -0.5176097396988792
+    },
+    "Aggregate HHI|import|test_expanding|Equal entity": {
+      "persistence_mae": 0.025099303052238,
+      "integrated_mae": 0.02437345340111365,
+      "signed_skill": 0.028919115786349647
+    },
+    "Aggregate HHI|import|test_expanding|Origin value": {
+      "persistence_mae": 0.0057691074749719184,
+      "integrated_mae": 0.006937094453106851,
+      "signed_skill": -0.2024554028854555
+    },
+    "Aggregate HHI|import|test_fixed|Equal entity": {
+      "persistence_mae": 0.025099303052238,
+      "integrated_mae": 0.024457220584476868,
+      "signed_skill": 0.02558168513383796
+    },
+    "Aggregate HHI|import|test_fixed|Origin value": {
+      "persistence_mae": 0.0057691074749719184,
+      "integrated_mae": 0.0072432769087907595,
+      "signed_skill": -0.2555281627555426
+    },
+    "Aggregate HHI|import|validation_fixed|Equal entity": {
+      "persistence_mae": 0.0221390522955345,
+      "integrated_mae": 0.022913422628951706,
+      "signed_skill": -0.03497757370460697
+    },
+    "Aggregate HHI|import|validation_fixed|Origin value": {
+      "persistence_mae": 0.004993176688520529,
+      "integrated_mae": 0.00756876603319853,
+      "signed_skill": -0.5158217914858416
+    },
+    "Product HHI|export|development_rolling|Equal entity": {
+      "persistence_mae": 0.04307434460376709,
+      "integrated_mae": 0.04288500321726313,
+      "signed_skill": 0.004395688158361555
+    },
+    "Product HHI|export|development_rolling|Origin value": {
+      "persistence_mae": 0.010233574935089923,
+      "integrated_mae": 0.013269054772874036,
+      "signed_skill": -0.2966196912650487
+    },
+    "Product HHI|export|test_expanding|Equal entity": {
+      "persistence_mae": 0.04583975604706146,
+      "integrated_mae": 0.045317344505217586,
+      "signed_skill": 0.01139647299404345
+    },
+    "Product HHI|export|test_expanding|Origin value": {
+      "persistence_mae": 0.011549383420828646,
+      "integrated_mae": 0.01465656461118316,
+      "signed_skill": -0.2690343784717453
+    },
+    "Product HHI|export|test_fixed|Equal entity": {
+      "persistence_mae": 0.04583975604706146,
+      "integrated_mae": 0.04526824018836308,
+      "signed_skill": 0.012467689795548464
+    },
+    "Product HHI|export|test_fixed|Origin value": {
+      "persistence_mae": 0.011549383420828646,
+      "integrated_mae": 0.01477907924387343,
+      "signed_skill": -0.2796422722636618
+    },
+    "Product HHI|export|validation_fixed|Equal entity": {
+      "persistence_mae": 0.038466616772886736,
+      "integrated_mae": 0.03824677511151569,
+      "signed_skill": 0.005715128592385099
+    },
+    "Product HHI|export|validation_fixed|Origin value": {
+      "persistence_mae": 0.00927431285535783,
+      "integrated_mae": 0.011770034856142433,
+      "signed_skill": -0.2691004756587232
+    },
+    "Product HHI|import|development_rolling|Equal entity": {
+      "persistence_mae": 0.03411963233797635,
+      "integrated_mae": 0.03301837732006073,
+      "signed_skill": 0.03227628618641021
+    },
+    "Product HHI|import|development_rolling|Origin value": {
+      "persistence_mae": 0.010185345144297963,
+      "integrated_mae": 0.01159065250375817,
+      "signed_skill": -0.13797346477227013
+    },
+    "Product HHI|import|test_expanding|Equal entity": {
+      "persistence_mae": 0.02957358770149373,
+      "integrated_mae": 0.0296644570255043,
+      "signed_skill": -0.0030726513444285786
+    },
+    "Product HHI|import|test_expanding|Origin value": {
+      "persistence_mae": 0.011278094987725829,
+      "integrated_mae": 0.012744614022034372,
+      "signed_skill": -0.13003251310656494
+    },
+    "Product HHI|import|test_fixed|Equal entity": {
+      "persistence_mae": 0.02957358770149373,
+      "integrated_mae": 0.02989405866878852,
+      "signed_skill": -0.01083639125998248
+    },
+    "Product HHI|import|test_fixed|Origin value": {
+      "persistence_mae": 0.011278094987725829,
+      "integrated_mae": 0.012786201476109047,
+      "signed_skill": -0.13371996689374588
+    },
+    "Product HHI|import|validation_fixed|Equal entity": {
+      "persistence_mae": 0.029190064670301698,
+      "integrated_mae": 0.028156748708048733,
+      "signed_skill": 0.035399577696183404
+    },
+    "Product HHI|import|validation_fixed|Origin value": {
+      "persistence_mae": 0.009777052480953993,
+      "integrated_mae": 0.010751528162397939,
+      "signed_skill": -0.09966967890806089
+    }
+  },
+  "comparison_lab_2024_export": {
+    "156": {
+      "Native": 3590798467.941,
+      "Aggregate": 0.0389549419939319,
+      "Product": 0.1022750847258648,
+      "Gap": 0.0633201427319329,
+      "Partners": 208.0,
+      "Effective": 25.67068384175164,
+      "trade_USD_B": 3590.798467941
+    },
+    "842": {
+      "Native": 1862230918.775,
+      "Aggregate": 0.0560387493618068,
+      "Product": 0.1660967840242651,
+      "Gap": 0.1100580346624582,
+      "Partners": 220.0,
+      "Effective": 17.844795099612803,
+      "trade_USD_B": 1862.2309187750002
+    }
+  },
+  "product_dossier_2024_270900": {
+    "Native": 1308313206.838,
+    "Majority": 316255302.645,
+    "Relationships": 1267.0,
+    "Share": 0.2417275167689718,
+    "trade_USD_B": 1308.313206838,
+    "majority_USD_B": 316.255302645
+  },
+  "bilateral_2024": {
+    "export|None": {
+      "observed_years": 30,
+      "peak_year": 2022,
+      "peak_USD_B": 3607.438889681,
+      "reference_value_USD_B": 3590.798467941,
+      "reference_portfolio_share": 1.0
+    },
+    "export|842": {
+      "observed_years": 30,
+      "peak_year": 2022,
+      "peak_USD_B": 563.2578840590002,
+      "reference_value_USD_B": 448.760922777,
+      "reference_portfolio_share": 0.12497524625332816
+    },
+    "import|None": {
+      "observed_years": 30,
+      "peak_year": 2022,
+      "peak_USD_B": 2285.273977186,
+      "reference_value_USD_B": 2160.709873175,
+      "reference_portfolio_share": 1.0
+    },
+    "import|842": {
+      "observed_years": 30,
+      "peak_year": 2022,
+      "peak_USD_B": 162.968726899,
+      "reference_value_USD_B": 155.069050278,
+      "reference_portfolio_share": 0.07176764090504095
+    }
+  },
+  "lab_default_gap_difference": -0.0467378919305253
+}

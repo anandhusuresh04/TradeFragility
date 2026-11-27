@@ -1,0 +1,109 @@
+table ExposureMix
+	lineageTag: 67ad6525-f58e-5ecb-af9c-c9652208d06e
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Endpoint monetary share' = VAR YearSel = [Selected Year] VAR GrainSel = IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),"product") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(GrainSel),CALCULATE(SELECTEDVALUE(ExposureMix[Share]),ExposureMix[Year]=YearSel,ExposureMix[Grain]=GrainSel))
+		displayFolder: ExposureMix research
+		formatString: 0.0%
+		lineageTag: 8c9ad1ba-8ede-548f-acd2-09afbf83c352
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Majority history' = VAR GrainSel = IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),"product") RETURN IF(HASONEVALUE(ExposureMix[Year]) && NOT ISBLANK(GrainSel),CALCULATE(SUM(ExposureMix[Share]),ExposureMix[Grain]=GrainSel,ExposureMix[Category] IN {"Importer only","Exporter only","Mutual majority"}))
+		displayFolder: ExposureMix research
+		formatString: 0.0%
+		lineageTag: 6cb1758e-c5da-5b03-bcbc-a40b16222071
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Exposure annual heat' = VAR GrainSel = IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),"product") RETURN IF(HASONEVALUE(ExposureMix[Year]) && SELECTEDVALUE(ExposureMix[Year])>=2020 && HASONEVALUE(ExposureMix[Category]) && NOT ISBLANK(GrainSel),CALCULATE(SELECTEDVALUE(ExposureMix[Share]),ExposureMix[Grain]=GrainSel))
+		displayFolder: ExposureMix research
+		formatString: 0.0%
+		lineageTag: 7a615ddb-f4b2-56b6-8271-5890491baa32
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Majority headline' = VAR yr=[Selected Year] VAR gr=IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),"product") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(gr),CALCULATE(SUM(ExposureMix[Share]),ExposureMix[Year]=yr,ExposureMix[Grain]=gr,ExposureMix[Category] IN {"Importer only","Exporter only","Mutual majority"}))
+		displayFolder: ExposureMix research
+		formatString: 0.00%
+		lineageTag: d7e78e26-8568-553c-906a-f92c5d407d41
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Mutual headline' = VAR yr=[Selected Year] VAR gr=IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),"product") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(gr),CALCULATE(SUM(ExposureMix[Share]),ExposureMix[Year]=yr,ExposureMix[Grain]=gr,ExposureMix[Category] = "Mutual majority"))
+		displayFolder: ExposureMix research
+		formatString: 0.00%
+		lineageTag: 3858c5af-15bc-509c-a8d2-839671d9a478
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Exposure context' = VAR yr=[Selected Year] VAR gr=IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),"product") RETURN IF(ISBLANK(yr)||ISBLANK(gr),"Select one year and grain",FORMAT(yr,"0") & " | " & gr & " endpoint grain")
+		displayFolder: ExposureMix research
+		lineageTag: 70968fc8-c4e6-5232-b3b6-1f74449e50d8
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Exposure class color' = IF(NOT ISBLANK([Endpoint monetary share]),SWITCH(SELECTEDVALUE(ExposureMix[Category]),"Unobserved in selected leaders","#8995A4","Neither (observed subset)","#526579","Mutual majority","#E7BB73","Importer only","#39C6B2","Exporter only","#7197B5","#7197B5"))
+		displayFolder: ExposureMix research
+		lineageTag: 6d025689-2f41-5c1e-b9ed-e1c417f7137f
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Majority class share' = CALCULATE([Endpoint monetary share], KEEPFILTERS(ExposureMix[Category] IN {"Importer only","Exporter only","Mutual majority"}))
+		displayFolder: ExposureMix research
+		formatString: 0.0%
+		lineageTag: 84438e40-be23-581f-b028-e33c55c7b390
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Coverage and neither share' = CALCULATE([Endpoint monetary share], KEEPFILTERS(ExposureMix[Category] IN {"Neither (observed subset)","Unobserved in selected leaders"}))
+		displayFolder: ExposureMix research
+		formatString: 0.0%
+		lineageTag: 72f9a265-658e-571a-be3c-3a768a50753b
+
+	column Year
+		dataType: int64
+		lineageTag: db945b71-fb25-5cca-94f4-9802a652bb88
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Grain
+		dataType: string
+		lineageTag: f6d484ea-25c5-5773-8c15-58f2d035b90e
+		summarizeBy: none
+		sourceColumn: Grain
+
+	column Category
+		dataType: string
+		lineageTag: 69abc196-2bc1-5e4a-a1e1-a6d1a1306b20
+		summarizeBy: none
+		sourceColumn: Category
+
+	column Native
+		dataType: double
+		lineageTag: 87c08c5d-25c0-51b7-83fa-0adc1e2666c1
+		summarizeBy: none
+		sourceColumn: Native
+
+	column Share
+		dataType: double
+		lineageTag: f63ca7e0-b018-5685-b0d0-b9e671ab9d95
+		summarizeBy: none
+		sourceColumn: Share
+
+	column Relationships
+		dataType: int64
+		lineageTag: 426add2a-fcb7-53a0-a533-4aca21bdd914
+		summarizeBy: none
+		sourceColumn: Relationships
+
+	column DisplayCategory
+		dataType: string
+		lineageTag: 900907ca-d051-53fa-bb94-57083566df93
+		summarizeBy: none
+		sourceColumn: DisplayCategory
+
+	partition ExposureMix = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ExposureMix.csv"), [Delimiter=",", Columns=6, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Year", Int64.Type}, {"Grain", type text}, {"Category", type text}, {"Native", type number}, {"Share", type number}, {"Relationships", Int64.Type}}, "en-US"),
+					Display = Table.AddColumn(Typed, "DisplayCategory", each if [Category] = "Neither (observed subset)" then (if [Grain] = "aggregate" then "Neither — all directed pairs" else "Neither — selected leaders") else if [Category] = "Unobserved in selected leaders" then "Outside selected leaders" else [Category], type text)
+				in
+					Display
+
+	annotation PBI_ResultType = Table

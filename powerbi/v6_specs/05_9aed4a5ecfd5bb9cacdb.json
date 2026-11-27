@@ -1,0 +1,131 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 14,
+    "top": 7,
+    "bottom": 6
+  },
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Log10 nominal GDP (USD)\"]) && isValid(datum[\"Selected structural outcome\"])"
+    }
+  ],
+  "mark": {
+    "type": "circle",
+    "opacity": 0.65,
+    "color": "#39C6B2",
+    "stroke": "#91B5D1",
+    "strokeWidth": 0.25
+  },
+  "encoding": {
+    "x": {
+      "field": "Log10 nominal GDP (USD)",
+      "type": "quantitative",
+      "title": "Nominal GDP (USD, logarithmic scale)",
+      "scale": {
+        "zero": false
+      },
+      "axis": {
+        "values": [
+          8,
+          9,
+          10,
+          11,
+          12,
+          13
+        ],
+        "labelExpr": "datum.value == 8 ? \"$100M\" : datum.value == 9 ? \"$1B\" : datum.value == 10 ? \"$10B\" : datum.value == 11 ? \"$100B\" : datum.value == 12 ? \"$1T\" : \"$10T\""
+      }
+    },
+    "y": {
+      "field": "Selected structural outcome",
+      "type": "quantitative",
+      "title": "Selected structural outcome",
+      "scale": {
+        "zero": true
+      }
+    },
+    "size": {
+      "field": "Profile portfolio B",
+      "type": "quantitative",
+      "title": "Portfolio value (USD B)",
+      "scale": {
+        "range": [
+          20,
+          400
+        ]
+      },
+      "legend": null
+    },
+    "tooltip": [
+      {
+        "field": "Label",
+        "type": "nominal",
+        "title": "Reporting entity"
+      },
+      {
+        "field": "Nominal GDP (USD billions)",
+        "type": "quantitative",
+        "format": ",.2f"
+      },
+      {
+        "field": "Selected structural outcome",
+        "type": "quantitative",
+        "format": ",.4f"
+      },
+      {
+        "field": "Profile portfolio B",
+        "type": "quantitative",
+        "format": ",.2f",
+        "title": "Portfolio (USD B)"
+      },
+      {
+        "field": "Mapping qualification",
+        "type": "nominal",
+        "title": "Mapping qualification"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+table ForecastWeight
+	lineageTag: 57d25241-b433-5316-87f9-b0b2e2f5c7cb
+
+	column Weight
+		dataType: string
+		lineageTag: 9f913f4f-8bc3-51ba-8c77-1efc7518b5ce
+		summarizeBy: none
+		sourceColumn: Weight
+
+	partition ForecastWeight = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ForecastWeight.csv"), [Delimiter=",", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Weight", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

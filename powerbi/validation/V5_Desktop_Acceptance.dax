@@ -1,0 +1,35 @@
+// Execute each EVALUATE block separately. Compare against v5_desktop_reference.json and v4_desktop_reference.json.
+// Desktop engine tests have NOT been executed in the build environment.
+// A. Forecast default: archived Product HHI, exports, test_fixed, equal entity. Lowest observed model B4.
+EVALUATE
+ROW("Best observed",[V5 best observed model],"B0",[V5 B0 precision],"M3",[V5 M3 precision],"Skill",[V5 skill precision])
+
+// B. Monetary imports: B0 should have lowest observed MAE; M3 skill negative.
+EVALUATE
+CALCULATETABLE(ROW("Best observed",[V5 best observed model],"B0",[V5 B0 precision],"M3",[V5 M3 precision],"Skill",[V5 skill precision]),TREATAS({"Import"},Direction[Direction]),TREATAS({"Origin value"},ForecastWeight[Weight]))
+
+// C. Archived featured EQ01 shares and separate EQ03 full net change, default 2024 export/full.
+EVALUATE
+ROW("Entity share",[V5 featured entity share],"Monetary share",[V5 featured value share],"Full net change",[V5 full net precision])
+
+// D. Product drill-through: non-default year and explicit product code label. Compare product|2019|270900.
+EVALUATE
+CALCULATETABLE(ROW("Title",[V5 drill product title],"Context",[V5 drill product context],"Value B",[V5 drill product value],"Majority B",[V5 drill majority value],"Share",[V5 drill majority share],"Relationships",[V5 drill product relationships]),TREATAS({2019},DimYear[Year]),TREATAS({"270900 | Crude petroleum oils"},ProductNames[ShortLabel]))
+
+// E. Entity drillthrough: non-default 2019 import/full, Germany. Keep code-specific context.
+EVALUATE
+CALCULATETABLE(ROW("Title",[Hover entity title],"Context",[Hover context],"Trade B",[Hover trade value],"Aggregate HHI",[Hover aggregate HHI],"Product HHI",[Hover product HHI],"Observed partners",[Hover observed partners],"Effective partners",[Hover effective partners]),TREATAS({2019},DimYear[Year]),TREATAS({"Import"},Direction[Direction]),TREATAS({"Germany [276]"},Concentration[Label]))
+
+// F. Bilateral drillthrough: Germany imports from China, non-default year. Full focal denominator retained.
+EVALUATE
+CALCULATETABLE(ROW("Title",[V5 drill relationship title],"Context",[Explorer context],"Trade B",[V5 drill relationship value],"Share",[V5 drill relationship share],"Pairs",[V5 drill relationship pairs],"History",[V5 drill history summary]),TREATAS({2019},DimYear[Year]),TREATAS({"Import"},Direction[Direction]),TREATAS({"Germany [276]"},Focal[Label]),TREATAS({"China [156]"},Partner[Label]))
+
+// G. All new drillthrough-specific measures must return blank without a unique source row.
+EVALUATE
+ROW("Entity blank",ISBLANK([Hover aggregate HHI]),"Product blank",ISBLANK([V5 drill product value]),"Relationship blank",ISBLANK([V5 drill relationship value]))
+
+// H. Original research inventory; qualification selections must not change the archive counts.
+EVALUATE
+ROW("Qualifications",[Qualification count],"Accepted notebooks",[V5 accepted notebooks],"Archived comparisons",[V5 archived comparison inventory])
+
+// I. All original V4 regression checks also apply: execute validation/V4_Desktop_Acceptance.dax.

@@ -1,0 +1,48 @@
+{
+  "base_archive_sha256": "5a05ab6b182bb7f9354cd87fc2a90c42d679725fdd37d8c6843c9c551699c910",
+  "new_sources": {
+    "product_exposure_profiles.csv": {
+      "archive": "TradeFragility_PBI_Source_Inputs_20261127_155627_69ae6b6a.zip",
+      "archive_sha256": "47d411c01184e6e60610244f5d87b79a7c2f8f48b7611ea542597d78adc8a3a8",
+      "member": "sources/artifacts/exploration/02e-n03-exposure-20261126_132613_669844/product_exposure_profiles.csv",
+      "sha256": "6ca4b4b398033e9a61854db48321a4befb04d6e6bd24e06877d365a98e4adfc2"
+    },
+    "directional_trade_context.csv": {
+      "archive": "TradeFragility_N04_C1_Evidence(1).zip",
+      "archive_sha256": "f38639cb14d5b9ea9ffde9b15616f8944300e1a2bbb2d38ae54faa24713b20c9",
+      "member": "directional_trade_context.csv",
+      "sha256": "40458efba274e05566251bb38736ce6e3c6139aaa6554ddfcdfd7c7b50b9c4ff"
+    }
+  },
+  "new_tables": {
+    "ProductNames": {
+      "rows": 5018,
+      "grain": [
+        "Label"
+      ],
+      "scope": "Full accepted HS92 descriptions; display excerpts or editorial aliases; original labels retained",
+      "sha256": "9651fe375f08a73e9cfcb2a357063390a653c490a2ffff1b8c486695fea1eb6c"
+    },
+    "EconProfiles": {
+      "rows": 6054,
+      "grain": [
+        "Year",
+        "Role",
+        "Code"
+      ],
+      "scope": "N04 EQ01 joint GDP-population accepted membership; descriptive entity profiles; mappings qualified",
+      "sha256": "3ac3f0e08c26796d78c22605fe1013566f2b5563335b5494f1f3df1a8f068f73"
+    },
+    "DecompositionComponents": {
+      "rows": 232,
+      "grain": [
+        "YearTo",
+        "Role",
+        "Component"
+      ],
+      "scope": "Exact accepted EQ03 component rows, reshaped only; full change is the sum of four signed components",
+      "sha256": "fc84c5544e9530f1d8c9bb20bde215bfd24cda7723adf2820f91c63247b08920"
+    }
+  },
+  "all_30_existing_tables_unchanged": true
+}

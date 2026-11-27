@@ -1,0 +1,163 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.4.0/schema.json",
+  "themeCollection": {
+    "baseTheme": {
+      "name": "Fluent2-CY26SU11",
+      "reportVersionAtImport": {
+        "visual": "2.15.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "SharedResources"
+    },
+    "customTheme": {
+      "name": "TradeFragilityTheme.json",
+      "reportVersionAtImport": {
+        "visual": "2.15.0",
+        "report": "3.4.0",
+        "page": "2.3.1"
+      },
+      "type": "RegisteredResources"
+    }
+  },
+  "objects": {
+    "section": [
+      {
+        "properties": {
+          "verticalAlignment": {
+            "expr": {
+              "Literal": {
+                "Value": "'Top'"
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "resourcePackages": [
+    {
+      "name": "SharedResources",
+      "type": "SharedResources",
+      "items": [
+        {
+          "name": "Fluent2-CY26SU11",
+          "path": "BaseThemes/Fluent2-CY26SU11.json",
+          "type": "BaseTheme"
+        }
+      ]
+    },
+    {
+      "name": "RegisteredResources",
+      "type": "RegisteredResources",
+      "items": [
+        {
+          "name": "TradeFragilityTheme.json",
+          "path": "TradeFragilityTheme.json",
+          "type": "CustomTheme"
+        },
+        {
+          "name": "Canvas_01.png",
+          "path": "Canvas_01.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_02.png",
+          "path": "Canvas_02.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_03.png",
+          "path": "Canvas_03.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_04.png",
+          "path": "Canvas_04.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_05.png",
+          "path": "Canvas_05.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_06.png",
+          "path": "Canvas_06.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_07.png",
+          "path": "Canvas_07.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_08.png",
+          "path": "Canvas_08.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_83230506efa48624031a.png",
+          "path": "Canvas_83230506efa48624031a.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_6abb6baa44940fa739c9.png",
+          "path": "Canvas_6abb6baa44940fa739c9.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_87b37c6311b9037b76f3.png",
+          "path": "Canvas_87b37c6311b9037b76f3.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_0d1f25f01796c66c3a74.png",
+          "path": "Canvas_0d1f25f01796c66c3a74.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_68931396c4af9c12e95c.png",
+          "path": "Canvas_68931396c4af9c12e95c.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_29edf796c6e2e7c77c7b.png",
+          "path": "Canvas_29edf796c6e2e7c77c7b.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_9f4d3bb6b74689689195.png",
+          "path": "Canvas_9f4d3bb6b74689689195.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_ce2b4c5fa0b5405cc086.png",
+          "path": "Canvas_ce2b4c5fa0b5405cc086.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_4c11e5f9fda8c1410a79.png",
+          "path": "Canvas_4c11e5f9fda8c1410a79.png",
+          "type": "Image"
+        },
+        {
+          "name": "Canvas_1b64c64fb06591cec859.png",
+          "path": "Canvas_1b64c64fb06591cec859.png",
+          "type": "Image"
+        }
+      ]
+    }
+  ],
+  "settings": {
+    "useStylableVisualContainerHeader": true,
+    "exportDataMode": "AllowSummarized",
+    "defaultDrillFilterOtherVisuals": false,
+    "allowChangeFilterTypes": true,
+    "useEnhancedTooltips": true,
+    "useDefaultAggregateDisplayName": false
+  },
+  "publicCustomVisuals": [
+    "deneb7E15AEF80B9E4D4F8E12924291ECE89A"
+  ]
+}

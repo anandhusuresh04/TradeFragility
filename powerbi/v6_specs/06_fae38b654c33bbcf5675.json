@@ -1,0 +1,163 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 13,
+      "titleFontSize": 12,
+      "labelLimit": 265,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 12,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "width": "container",
+  "height": "container",
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#7197B5",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "ProfileLabel",
+          "type": "nominal",
+          "title": null
+        },
+        "x": {
+          "field": "Profile entity share",
+          "type": "quantitative",
+          "axis": {
+            "format": "%"
+          },
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "title": "Share"
+        },
+        "x2": {
+          "field": "Profile value share"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "fold": [
+            "Profile entity share",
+            "Profile value share"
+          ],
+          "as": [
+            "Perspective",
+            "Share"
+          ]
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 125
+      },
+      "encoding": {
+        "y": {
+          "field": "ProfileLabel",
+          "type": "nominal",
+          "title": null
+        },
+        "x": {
+          "field": "Share",
+          "type": "quantitative",
+          "axis": {
+            "format": "%"
+          },
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "title": "Share"
+        },
+        "color": {
+          "field": "Perspective",
+          "scale": {
+            "domain": [
+              "Profile entity share",
+              "Profile value share"
+            ],
+            "range": [
+              "#7197B5",
+              "#39C6B2"
+            ]
+          },
+          "legend": {
+            "title": null,
+            "labelExpr": "datum.label == \"Profile entity share\" ? \"Entity share\" : \"Monetary share\""
+          }
+        },
+        "tooltip": [
+          {
+            "field": "ProfileLabel"
+          },
+          {
+            "field": "Perspective"
+          },
+          {
+            "field": "Share",
+            "format": ".2%"
+          },
+          {
+            "field": "Profile support share",
+            "type": "quantitative",
+            "format": ".2%",
+            "title": "Archived support share"
+          }
+        ]
+      }
+    }
+  ],
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 14,
+    "top": 7,
+    "bottom": 6
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Profile entity share\"]) && isValid(datum[\"Profile value share\"])"
+    }
+  ]
+}

@@ -1,0 +1,3145 @@
+{
+  "status": "V61_STATIC_VALIDATED_DESKTOP_PENDING",
+  "files": {
+    ".gitignore": {
+      "bytes": 15,
+      "sha256": "82726cc9449a272364f3e70495ae818e181433acb6eae9d44a191a6232ff860a"
+    },
+    "READ_ME_FIRST.md": {
+      "bytes": 8159,
+      "sha256": "e0f756c65de00aa0d672f637cc86185781c9c50361c122c0873f738a05b1faa0"
+    },
+    "Sidebar_Design_Preview.png": {
+      "bytes": 201643,
+      "sha256": "73c56f8513bd27437c04001b0c2a91b07311b8f2ccccb64e8371e805a9c76958"
+    },
+    "TradeFragility.Report/.platform": {
+      "bytes": 299,
+      "sha256": "89fdd8c1377aedc9996db47afbc40f352871eacffcaf48ae934fc6f468162349"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_01.png": {
+      "bytes": 66076,
+      "sha256": "594ff6bfdc0a506974a330021b0e43bcb55dde7987b49964385f67667440151c"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_02.png": {
+      "bytes": 65299,
+      "sha256": "a99aabc0cbc7bc9d0de25f60be70865714cc2f9a5405b46267fdd781f399612e"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_03.png": {
+      "bytes": 66366,
+      "sha256": "63e22202e90b466f820716fff63c6ae1dc5431568e9cb691c98c4d0c903d5e1a"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_04.png": {
+      "bytes": 64307,
+      "sha256": "c669ac5ac85dd0987178170cba9f3311497cd8cf6a0cb55e982c98a7b64da1c3"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_05.png": {
+      "bytes": 64481,
+      "sha256": "c6bfa7307cb8ba51a56893c006cdaa98f1bfdec08251e80b7b07bd406168d5d7"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_06.png": {
+      "bytes": 65574,
+      "sha256": "98bee04312586ce7ffcee39af4cd98261fdcedc5c773981d930d1ec6cfb67b75"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_07.png": {
+      "bytes": 66028,
+      "sha256": "9a85d24c8712e5963ef26b8700243a6673b78f48002e21b2d7c8625792bd8294"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_08.png": {
+      "bytes": 65424,
+      "sha256": "e333a49b69935b4dce43cb7d23a1281830d631687970c1f86861e07ee6cc701f"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_0d1f25f01796c66c3a74.png": {
+      "bytes": 58786,
+      "sha256": "7be2ded52ea52f36be1c03671190f76f021f41fed4bd117f461f732f5b8122b7"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_1b64c64fb06591cec859.png": {
+      "bytes": 2170,
+      "sha256": "9ea40f0fb840bf213f4d14faf3fc7f0fa29c5b34d310f231ae0a904db518e148"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_29edf796c6e2e7c77c7b.png": {
+      "bytes": 64254,
+      "sha256": "da10f0cea67fb1359f417cbc7089d626056fe1d1eb273e2cfaf2ac8c5bbb2740"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_4c11e5f9fda8c1410a79.png": {
+      "bytes": 2504,
+      "sha256": "927a9a8a75200ddfe5269194dfa160c7ce787a5c0f914240c2cc2f4880766bb4"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_68931396c4af9c12e95c.png": {
+      "bytes": 2552,
+      "sha256": "11c7beca85dd05edfac9dc3667ba6fcfbe597ba6cfa849a42bb7743730025ce2"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_6abb6baa44940fa739c9.png": {
+      "bytes": 64882,
+      "sha256": "8e70754d2c3c26da72a95420a5b918ba136028bcf163a99fa4952861aa65c6f0"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_83230506efa48624031a.png": {
+      "bytes": 67241,
+      "sha256": "29ffaeb0ac5343e377d3a6d0f3c8222bee3fcf70d8a985233b5c8fe54cfb5db3"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_87b37c6311b9037b76f3.png": {
+      "bytes": 56906,
+      "sha256": "9921dc87cbfa675d4ba42a0b02046773e566394f62d7b51ae1c7ef85177a1d47"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_9f4d3bb6b74689689195.png": {
+      "bytes": 63985,
+      "sha256": "7da09f47800101c74a66553e3a844d52b0bc02c6f46db0e6a45fdca3c0efba76"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/Canvas_ce2b4c5fa0b5405cc086.png": {
+      "bytes": 63907,
+      "sha256": "fbf5b198d0b75d80156955321bf6d60027b7375bde0b95deb0609f6a3e2ff9a9"
+    },
+    "TradeFragility.Report/StaticResources/RegisteredResources/TradeFragilityTheme.json": {
+      "bytes": 320,
+      "sha256": "b1b0481181ca2c4f7cef8a33444e610d106c7421f63d3d1a59582c0db23d521e"
+    },
+    "TradeFragility.Report/StaticResources/SharedResources/BaseThemes/Fluent2-CY26SU11.json": {
+      "bytes": 99979,
+      "sha256": "3122312ec76734dcc02688f2899433dd41f95e01608654f20022c376caf1b241"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/page.json": {
+      "bytes": 7025,
+      "sha256": "d3347401699b3cce952f75f60563776467546c1c283e517f2ade319ac4eff60a"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/00e5fa808db45a59126c/visual.json": {
+      "bytes": 6914,
+      "sha256": "432a7386f3fff26265c396910d8b5544ac97b4f57caaf327ea9ff7c4780f2646"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/01dd9695f45024b4a805/visual.json": {
+      "bytes": 5533,
+      "sha256": "8857fd46c115130e566f75c53eb713b005182ad08b91bc0d5e43e00f41caad06"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/08caf1864ad0496bccbf/visual.json": {
+      "bytes": 4656,
+      "sha256": "469c38edede8d63d320f2ccc4b69a2979ecffa4bc4c6df58a39445622bafb470"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/0d6043c46ab4ca2f9f63/visual.json": {
+      "bytes": 6715,
+      "sha256": "4e4fd26201359e2ac0f0cf9df5cc07fca6748aeedc4e0abeedfc9c5a286f9067"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/1d4dfd8a69bf3efbae78/visual.json": {
+      "bytes": 4562,
+      "sha256": "33d021f440283fd6ee9119ad9a6641c74e29addbfdc9143ff30b371413f4292e"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/23ba8c56a9ba2e65b1ca/visual.json": {
+      "bytes": 6206,
+      "sha256": "ce4b5079ff4fb571d730d4a7547b6f937f387954a5d29b26aad7456b4f298223"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/249a2d9b1e397d98f9a1/visual.json": {
+      "bytes": 8910,
+      "sha256": "54c2abf37f4f681fa4e1890004c87f44205099812ac99d07e306299a6acc66ce"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/357742071386b52d02dc/visual.json": {
+      "bytes": 4571,
+      "sha256": "e73dbf09e26ea3e5bd69e7331c70d2614c5502b340f0ded2c54499850a6d5d27"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/5275f7d7c42ba025073b/visual.json": {
+      "bytes": 6909,
+      "sha256": "f3914fa719aff7f1cffed5f0c8e16e2dc89707c6a97ce6e7ec223564c1eeefbb"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/575bb34e4b71354d57e9/visual.json": {
+      "bytes": 4604,
+      "sha256": "6612065652de553716a92eea7b3dda08ef4c3fa5cf302920076949fcd56e7731"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/64e1545c5f7b1873d6e2/visual.json": {
+      "bytes": 6900,
+      "sha256": "f1e34265d48264b7edbf742e596be22436d47a9fc78f1caf1e2d0ec901249cac"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/6d472e18ae63cc7100ec/visual.json": {
+      "bytes": 6802,
+      "sha256": "1296e0b1a1bad974835e210831e1d19a1934c4a0ea87825141ec782922bee8a9"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/76b73fcea9cf9bbfca68/visual.json": {
+      "bytes": 4559,
+      "sha256": "e419e207fc5dab98966111f6566467aa4d421e68ab2a24457def351b1465f921"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/8c3724c34676aedfc698/visual.json": {
+      "bytes": 6901,
+      "sha256": "e09f4bcc1a16075eec3a370f61ff7835c424e7cd5a00e45230ab3258c276473d"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/9970c31747054e96d0b3/visual.json": {
+      "bytes": 5539,
+      "sha256": "4cf675cd0e838171cd13e38a20d0e59e1ca167974a3d061084a1ec82abeda575"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/9dfbd65643c69657e134/visual.json": {
+      "bytes": 5573,
+      "sha256": "1968c6c346b0ff28f43cfc3a0223163527f50f3c842c35804bfa648c058dd7f9"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/a15f2f8fffbcacd4a73f/visual.json": {
+      "bytes": 6910,
+      "sha256": "b6670d4f5c042216fe106da1e1cbf03fcf7320e0e983774ad54e77c5eb813e1c"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/a9ec46198834dd7fdd4a/visual.json": {
+      "bytes": 4565,
+      "sha256": "f6b31d6bf353a013606d0c075ca48afeebcfdee0b541e84f0900ac29f0793b56"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/b4466b9480b278f6718c/visual.json": {
+      "bytes": 8795,
+      "sha256": "486e6a7ca58400c25fc94d9f01d8fc325c9c2c56e1af0c776ef21df315d6be39"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/b929995fbb8db2be55a9/visual.json": {
+      "bytes": 6218,
+      "sha256": "13892b5927ee9771fa38136db27ef340e53b3c66e63a452e7ce8ec8b9efb1900"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/cc3f3bfd23bfac02df6f/visual.json": {
+      "bytes": 6907,
+      "sha256": "4448fa3ee42a70c55fc31fb2a61982dfd7bd6027785cbec53472bb16444fd4ac"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/d50657775eb2290c6d94/visual.json": {
+      "bytes": 6904,
+      "sha256": "daa8c062a9802d407df5825e73200c681848623aad4191886166ce16dbe869fa"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/ea4d4797418b1d824608/visual.json": {
+      "bytes": 6900,
+      "sha256": "c6fabe51fdefad4bf0d1074885992e42b2f6313a23b11ef3dd181dd5030ae989"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/efc388a295da83281b00/visual.json": {
+      "bytes": 6902,
+      "sha256": "89cfe7215fb6a89abd2cda91b15fdc98fe9591c71b103dd41c16e2668a6c478e"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/fba477c39ae190e347bb/visual.json": {
+      "bytes": 4568,
+      "sha256": "69d6d98e1a250617838f04cef1b10cfe14966fa1aa659020eac5ba955da9913e"
+    },
+    "TradeFragility.Report/definition/pages/0d1f25f01796c66c3a74/visuals/ff722b6c0ea728c80fac/visual.json": {
+      "bytes": 4561,
+      "sha256": "18c324cb1264bec6d2ca2ee01fe02a9b4b0da747c842a98e507756b9168aca27"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/page.json": {
+      "bytes": 4857,
+      "sha256": "9cb9c897f101b7559c13ff6a14a086a35f792493fff9f5ad7cc0c7c4adc38a70"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/visuals/38ca9736ea549c22854c/visual.json": {
+      "bytes": 4559,
+      "sha256": "fa7adf37d99e9baab3a6635a541a83ffcdddee9edc2682f924ce1a6127e4e6ce"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/visuals/6035b7e8b67b51ec4490/visual.json": {
+      "bytes": 4645,
+      "sha256": "29eda401957c13e324e5601fdda7a1235750a5c14c210f279bd03b28369334bf"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/visuals/622f2bcde9f6ad3f159b/visual.json": {
+      "bytes": 4555,
+      "sha256": "af4421b55e923516d3991b7034009dd170612d3db4b67a0fb67bd424b507125a"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/visuals/7ae54f8f31cf2ae208fd/visual.json": {
+      "bytes": 5500,
+      "sha256": "a996ac39623575917a8b7cbb476a7a7ae62d40a8716a1af75943cb00d4707bdf"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/visuals/7e85a35d1723e975f082/visual.json": {
+      "bytes": 5535,
+      "sha256": "e873dbcd2e87daa63456c0c1eac61915f26fc4e929c60d950415e3232529ba9d"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/visuals/a19b26124349e46ffe03/visual.json": {
+      "bytes": 5534,
+      "sha256": "c16e935bc7f124e96375683ed667a72bce8962703918d2774bbe575c99cb6b36"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/visuals/b619b91ffead798100a9/visual.json": {
+      "bytes": 5534,
+      "sha256": "661ea60e7ff6574875423f9a4076f9b293e30916cce0cc4a042dc31738e024dc"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/visuals/be51147cee11e9b1b7fb/visual.json": {
+      "bytes": 5532,
+      "sha256": "c307434a1ac2013aeb59a0a9307ff4e2f9a9f1cc2eb0739c930321a91586e506"
+    },
+    "TradeFragility.Report/definition/pages/1b64c64fb06591cec859/visuals/dda1b81795bb8bbe203e/visual.json": {
+      "bytes": 4558,
+      "sha256": "b17eaaa64f78d3209112188b93c5f7e482c530bc752ab95cdd6808d5b86a1cbd"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/page.json": {
+      "bytes": 17601,
+      "sha256": "0088d0fce38340965b9e24b1959644ccc3ee043250b898882543d261462f4246"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/06b2e219f9f80ecc71b6/visual.json": {
+      "bytes": 5538,
+      "sha256": "ef0b391df9f05b8e7e4a8e1659769dae1862a3458f5ae4e5a4836161894d33b9"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/0a9e61e526ccdb8a0103/visual.json": {
+      "bytes": 6900,
+      "sha256": "c9453373e85b66af8e4995b882f6a2e5a3e3fe5c2dd3c478f5944dc0f350d7b1"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/14c10e837fe47a325cb9/visual.json": {
+      "bytes": 4568,
+      "sha256": "683dbf33e6029cb629a34dec227f31adf2898ed8b2dadd72a6e3f7bb8437d099"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/1a30c7011b92f4bab20b/visual.json": {
+      "bytes": 10188,
+      "sha256": "de3be5a07b38a1fcc403644b4e644c0a852044241281b3197f208d79305165bf"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/3e3c3bc25b175826b284/visual.json": {
+      "bytes": 6904,
+      "sha256": "64fdae5710ea56e86c7bcfae8f00a1a3357f86cb2f4bc6e9ab1d89051c79e488"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/3f9272dc4d321b95d135/visual.json": {
+      "bytes": 6228,
+      "sha256": "a14e17f41d00552844d0a5ca8b46b7ecf4ae054e8612fe043fa18d4534eea536"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/4bda7918f99a95a95285/visual.json": {
+      "bytes": 5180,
+      "sha256": "4568445a7c128d58a4d1092754c368fc4927a5116090ecbcf034c2d90d4b9c10"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/557843a8f8dfc306e4f6/visual.json": {
+      "bytes": 5537,
+      "sha256": "a283f4af300a616dd7e0f3d03fc1a2ed51f7c5205ca57058bacfe27437c5742f"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/653985eb24a1845aec11/visual.json": {
+      "bytes": 4564,
+      "sha256": "5230faaa4791f19f35a655452778b4c582039cb3c0f2e5da878cd6c7a60f5f34"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/69d1d518f5b7015edf6a/visual.json": {
+      "bytes": 5540,
+      "sha256": "8e3af93680931885c83f1e06a54bd9985ddb3f0ca0db26ab7a5f1f71b3443458"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/6dac973dc331ec234cb2/visual.json": {
+      "bytes": 6909,
+      "sha256": "a2c6c8fee405bd582b416e5d7a4c3cf54dc0a4d348e0d2ebd82733a42c9e193a"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/9853bc5a70bba4ac2ac0/visual.json": {
+      "bytes": 12037,
+      "sha256": "c2f7fd148a6808d816364b691dc35c8cf32f8552624ab84b58e18801e8c50ea1"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/98617e7ac69c2a7e47f7/visual.json": {
+      "bytes": 4562,
+      "sha256": "12fa7ad5551091bd4f0d0722bc6f16e256553200cb7a83cd2a786735b0c9c6d8"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/9c841aaecec64810daf5/visual.json": {
+      "bytes": 5006,
+      "sha256": "15e99d85c42084573946285a2b55fafaeaa1ac74c6a80af0513c118f63bfc89a"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/a79c04aa04a834df15f8/visual.json": {
+      "bytes": 6910,
+      "sha256": "d41910d20d2653ad500a938308523e86ef9251aa57425e81b1422abbd1f46d84"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/aa2b51e323ee83b88298/visual.json": {
+      "bytes": 6902,
+      "sha256": "db42c3475856d211d5314bda98d7c89b10a1de011145c86fc2a732e2780a20fb"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/ad8f9c32a6a30959c2bb/visual.json": {
+      "bytes": 4584,
+      "sha256": "33076ae82c0fe65f41caa40142d033f98bffcbfdb9ee0d7db54e4a71a5eff319"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/b307fc6ec2abebdd8388/visual.json": {
+      "bytes": 4564,
+      "sha256": "d6dc7846ff143e16f8381c80ff52c9b7d21627a2610e1d1171cd93ee6622da8c"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/beaed4d59a2c64ae8b36/visual.json": {
+      "bytes": 4587,
+      "sha256": "010d23b4a05b03d3c644128f274c50064042f5ecdc0516f979a23bafdd07e34a"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/c19c9c5b4d0582bb6503/visual.json": {
+      "bytes": 5522,
+      "sha256": "93011b4d97b4488648f9d2e9a2fc58472808cd6f2c80db74ce792939623ac94b"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/c872bc2505e23a51d63a/visual.json": {
+      "bytes": 6715,
+      "sha256": "d074e9cdbdb109bde2beb826f3395b3d2817dcbb5d1f4fe24e8bc316b60b2bc6"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/d72737c9a06d4937d065/visual.json": {
+      "bytes": 6900,
+      "sha256": "808b6cb5e9fc7d5f65c4ecd3e3f62997917bb2fe1fb69516d0ac5940b42e380b"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/d73e311a500ca56c18b9/visual.json": {
+      "bytes": 6198,
+      "sha256": "c6c83547326dc67d981db028b2540731b8b290d597360234f97bdda07210b628"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/dcacc0e74e8c9f622c4e/visual.json": {
+      "bytes": 6898,
+      "sha256": "6cf1fbfc094f5987b1c9a1c7032a231fb133d840222d6269a0f1eedc9b128ef2"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/e373c81b62d93930d396/visual.json": {
+      "bytes": 6217,
+      "sha256": "c974d6feb3023cf5a87d1bf05c625d62abca138eb3727b1dccd641bf2dc9836d"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/e725f8ad61d8f81c2fd8/visual.json": {
+      "bytes": 10417,
+      "sha256": "8c74d0741df401076ddcbe3dde173a7d0773c502a26fe8dc3f0edb40b99a249e"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/fae38b654c33bbcf5675/visual.json": {
+      "bytes": 9285,
+      "sha256": "6a2b0331e571d799d1fb1479cd424bbe106c1871b1745bd1337f3d8c2beda426"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/fe50e9a657bc38d210d7/visual.json": {
+      "bytes": 6901,
+      "sha256": "a2bf2e6f9bf28417ee5fb40209bb9d385da187dbfc793b563ab79b74022989af"
+    },
+    "TradeFragility.Report/definition/pages/1db11d8fa60ecb6cca73/visuals/ffaa5d03331a57900122/visual.json": {
+      "bytes": 5553,
+      "sha256": "25f5d9f7746bb693bd8da77dc7fe7394d86617c3eb2d68ab80c513487c93eb7c"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/page.json": {
+      "bytes": 23531,
+      "sha256": "dd1120869aabb5ed9c72ca29a513914175a82f4455843678a395fb5befaaec33"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/001b2bfac128ccf4b012/visual.json": {
+      "bytes": 6210,
+      "sha256": "6c6a44a973569733ef1273ee715346c5f14112b46a2751f7df09b8b214842548"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/03fed3296a5b4ef5f027/visual.json": {
+      "bytes": 4562,
+      "sha256": "44a469c602773a066c99b08ac63968297d7412438fc4f60092229cc32019c401"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/0ea76b185fb311222255/visual.json": {
+      "bytes": 5526,
+      "sha256": "b4feb295bb04489578240fa3b97570de9b6c3a7bd869dca316fea1c2dccd5c0d"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/0f6cea1b09f285a0a183/visual.json": {
+      "bytes": 5008,
+      "sha256": "0ef6e819645267fc3dbedd6e9ae50ba35ff5f624de33f4a6b9d3a4eecd885e73"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/1226ad2423dfedbaa053/visual.json": {
+      "bytes": 5543,
+      "sha256": "51eb816c7b3a6c71a99baaf9cf7db32db20fcd5b39db73721c1fb1ba3d0eaee7"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/194990bde84d8844622e/visual.json": {
+      "bytes": 8073,
+      "sha256": "fc5ae9b1ab6d479dc915be296350cca04740f884d0eb1c99af86f9a3662feefd"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/1a68762c523c5062f7b1/visual.json": {
+      "bytes": 6923,
+      "sha256": "bde1e7b0875589002b522ee0944e70db7af07db26a8469045d3746e87f23d1c1"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/205c400abe11ac8e2410/visual.json": {
+      "bytes": 4564,
+      "sha256": "a04df6680ca43ef7a055109b80fcdaaedfdc919e969803ed84c90b83fcc5957a"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/22f177cf70f2ab5ce386/visual.json": {
+      "bytes": 8663,
+      "sha256": "2831a199357641da3bca21dd1bd0b5cce6744995cc4332a4418ef2ab2acc564d"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/2593fa10a6749e8af415/visual.json": {
+      "bytes": 5543,
+      "sha256": "358e879e493670ea00f477c779fd5df1bd58b69ba0177e86d3f4fcd0e997a8c1"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/25b52899868c0dc9b2db/visual.json": {
+      "bytes": 6902,
+      "sha256": "9f4aa1c735b0f45d48e164389c549ad45826b846e318dfd87638220f6e2e60c9"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/2a38cfe3aef762f4ddd1/visual.json": {
+      "bytes": 4559,
+      "sha256": "a385aa8616b8dc07f48fa0f1564acffb1d6a34764c807a18bb4d6366cf4216d3"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/407b66cd16291e92dbea/visual.json": {
+      "bytes": 6197,
+      "sha256": "cc29c65942c410d6eea73d619200b9b7a9a31a987fb880c88fa2bf9ee66ee06b"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/4f665804038bb8e2e61c/visual.json": {
+      "bytes": 6910,
+      "sha256": "33da24d1a13e131d76f07448a26335af3f9c86509d4ec936eeadeab7b904cceb"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/4ffe686ce86afa8a44bc/visual.json": {
+      "bytes": 6217,
+      "sha256": "a4823608139f7939b3f7dce5e3e20302ba21c3427905b98d31a5d02b1fd3be99"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/6071eed2901f3ebe42fa/visual.json": {
+      "bytes": 5529,
+      "sha256": "c4c1644bb68b9cbb620e62df710e3042b1d1eee84e6e989ba4e5e0062872b363"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/61da134ba3a61b7569b3/visual.json": {
+      "bytes": 6904,
+      "sha256": "e5bb648575ae34add20f9f39189ff79dbf6d060866b0ba0fc02ebe7c02b9375d"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/73e03cd0e9d6c70eccf8/visual.json": {
+      "bytes": 4563,
+      "sha256": "8abab77131244e247c0e8cb47da093fc76b7d1eb8c3e623d26738d1cc5123380"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/785422a5d2e27fdee706/visual.json": {
+      "bytes": 10155,
+      "sha256": "d7088583443c878b0a8d8439106a7966268bddd90fbc3ee4df0610ad9036663c"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/7c077d83a6ecb5b65cc6/visual.json": {
+      "bytes": 6901,
+      "sha256": "0eba44b2fce9f7c26416e8603dbd3166ebcc0713f021def55395cbb468d578ab"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/7d746cf6e3b7f1f41e25/visual.json": {
+      "bytes": 4564,
+      "sha256": "2bdccc9a89b98c25308f5ea2d0fad65ebef6419f4d64c2007c1a9a7e4aa9af99"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/8d7930bfa0cdd184f140/visual.json": {
+      "bytes": 6900,
+      "sha256": "27f1b7f5bc8a620a3992e6c5a65c1c374c242dbdf7468430333e46673a7c544a"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/90718dca2d178ce1940b/visual.json": {
+      "bytes": 6909,
+      "sha256": "6889eb17051cd8d05fd0e116bb3a92191a744506d24e12d6caefe481cfcdea94"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/9c0c69a5b78b7698ff1a/visual.json": {
+      "bytes": 5537,
+      "sha256": "22699fd9ea3d9da694215641f024f361b091da60d4d64de823d427a7c6d7c224"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/b1aabdb40e23f34b4715/visual.json": {
+      "bytes": 6898,
+      "sha256": "c0a10cb7270440ddcc4cc1c051833cad9062b362d6029f865dc96fdaf7a3cf3d"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/b1e51ea937f979389b95/visual.json": {
+      "bytes": 5537,
+      "sha256": "d1097a70373f8aac5d17fafa8b9dc4855845a773e26e2cf064d812cab18b3187"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/b452b8c02b2261f427c6/visual.json": {
+      "bytes": 4557,
+      "sha256": "942e1120ad20e9f3fd9ed2f5195989dbdb6d91e785d8a18843f524b8110b0eba"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/d620d31362afb91ab45e/visual.json": {
+      "bytes": 4562,
+      "sha256": "e7caac441f9ccbfbdbd572fe6b4cb715241fc70692b384cf2d61a2da51e7b25c"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/dfcb7720d856bac8f00c/visual.json": {
+      "bytes": 4562,
+      "sha256": "ef3f2dc37d419b185afc39b09885ad89063097b38a893f96b300b34ddedeb705"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/e01693bdfce4cff86a3d/visual.json": {
+      "bytes": 5169,
+      "sha256": "813129e64ad2bbac21ffdaed8f76e211ca3fbc2e9b56af9aceaa68076641a07e"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/e25ed4b0e59d8dfc4c5f/visual.json": {
+      "bytes": 9558,
+      "sha256": "e6b6928e7506da6b67091ac4ba52694c8edb68a626cd9c17e92b6893bfde2f4b"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/e2afb0f9e30b4a2ab5fb/visual.json": {
+      "bytes": 6198,
+      "sha256": "bca7882f2ab29dd8693fae38ea17e6ec8200213e78d0cf1a2b8f41f7015f2da9"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/e7a197f11fd3c8721a76/visual.json": {
+      "bytes": 5525,
+      "sha256": "d7dad4fd2e86c245a3dd97ac9911ddb89ccca85cdc7ed57f6bd22ae74047c8b6"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/e9cffe44fd6133d5611d/visual.json": {
+      "bytes": 6900,
+      "sha256": "0bf111314500a825432248c456a5ce20518f608c50349e0178b4cf72a1ffd2d8"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/fa31d90eb68043ff4b75/visual.json": {
+      "bytes": 4564,
+      "sha256": "629b19af68e60eea82b788c24c167c143b06fe76aee2771ab4856381f08e65ef"
+    },
+    "TradeFragility.Report/definition/pages/2471c7df2ab055ca2b91/visuals/fa73d04732b0c5454a70/visual.json": {
+      "bytes": 6715,
+      "sha256": "055bc265ca95d260a2455034007a9a060bef22f26396f0b9afdef83e28d6b687"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/page.json": {
+      "bytes": 9584,
+      "sha256": "155a18c75a470b973c04d6c065ecada409acf341bcc2f3502f1b4f58ab2ea24b"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/081210897a6f9f8c141a/visual.json": {
+      "bytes": 6914,
+      "sha256": "2be29adedf83b7029a0819c5f35de0b39137a9a18be9831e0ca66dbfa15f509a"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/1222ff57db90f7dba1d2/visual.json": {
+      "bytes": 4558,
+      "sha256": "18ab6a17d10ab65f14a46604e04b0bb3a83d88f47de3602c947b5ebb6aa65f5e"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/158f1bc394fd08f57434/visual.json": {
+      "bytes": 5547,
+      "sha256": "b20b5b14d423aa225d848322bab7c4ac419856d2bd2203a9f6da3ff906db06aa"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/23faa7b56939468f84cd/visual.json": {
+      "bytes": 6910,
+      "sha256": "24167739fab2bc44f0c6649c77be62980ed44fb34c41d20736d94f4c2bd081d4"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/24991d4858908d28091e/visual.json": {
+      "bytes": 6904,
+      "sha256": "58674a85af2ae183cb0c16f64df0502948d4006ed875285616c318c41e0379d4"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/2cb64ef9a64a3f834090/visual.json": {
+      "bytes": 6909,
+      "sha256": "42d5a8b081601143f6eb935e4b46d210222bc8b35b31996a81ac74baca6f8d5c"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/2de24a15eb76cd0ee200/visual.json": {
+      "bytes": 5544,
+      "sha256": "67d88992dc7119406c52641c4781ee961ea5eb112d288a7b97950b0acad55495"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/30006c3cb23a764936f4/visual.json": {
+      "bytes": 4563,
+      "sha256": "a239062a65f23dbc510f066e1bb1f905aac82f216f5564044f025541d8edca54"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/31b121cd6a678ef5d16d/visual.json": {
+      "bytes": 4631,
+      "sha256": "0370a206b23113251c18af9dc72cdfa05dcb9a218376cd554de77b457daea721"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/46000fc3b16d917fde0f/visual.json": {
+      "bytes": 5528,
+      "sha256": "14735c81866cec1db875a01cb7d943328d44a20f1b4205621d842ce15a2eedc3"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/5b467cd672ad38477b00/visual.json": {
+      "bytes": 5525,
+      "sha256": "f6bc360033279f9e0a143d3dc8a9f952db75ba5b6a8ae591f094a71399fd6f1b"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/698724ad9837e80c8712/visual.json": {
+      "bytes": 5531,
+      "sha256": "7c044ffbbf00fd3831806330daed2ca1d1109cb097e73d8efffd6c250fdf5c95"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/74136237abd8bc447e14/visual.json": {
+      "bytes": 6898,
+      "sha256": "cef82945119f8a3a25c23946bc2d66da830b0c77e1a6e7b6f821120a51c10270"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/74cf89abe983a64e4c1f/visual.json": {
+      "bytes": 4603,
+      "sha256": "525dcb002f349f921974996745905962582e0a712b69525e3a85625cef051850"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/7711b42eaba39d7782f2/visual.json": {
+      "bytes": 4696,
+      "sha256": "f3719ada5d40b26be685b960db5a86c8798c4508ef6570d32fd2a81e8dce2627"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/81cd3af2710b68d817d9/visual.json": {
+      "bytes": 4555,
+      "sha256": "e98f4158f99b33c422728060c64b76c479c6a61f69c3979e48923fb003574bc4"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/a036ba22c354fb7ffeb4/visual.json": {
+      "bytes": 4568,
+      "sha256": "9354d48691efec0fd89f610d0e7d5f6e3d9ea91fd7d4cfc8128871b463f2f56c"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/a77a5ea0369edfa52230/visual.json": {
+      "bytes": 5525,
+      "sha256": "7bb3ac90afd3afd985caf55d85f24e798e47a625b99ea628efc9865fd92d4c61"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/a9bec7db136d1d70fe79/visual.json": {
+      "bytes": 4562,
+      "sha256": "016bc61fe14df01ad690e4d73d7e75f4b2504202a679a56efd7bcba59547f955"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/aa33c70c8d5af8648145/visual.json": {
+      "bytes": 5513,
+      "sha256": "3909a5745f1734d45666670cfc317dc6098da85d26b02edb852fac29988ed40d"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/b6be7191857380d3649f/visual.json": {
+      "bytes": 6900,
+      "sha256": "82d135f993e83e4785d0c7a00410437a7d90dbed7592f90f22e59c1839f5fcea"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/c790439f3a2d4ae07ca7/visual.json": {
+      "bytes": 6900,
+      "sha256": "2714e3a035efe168364d6412f14e4444a78720ca10e8653765250802cc226233"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/d61ebb619115bbe63ccc/visual.json": {
+      "bytes": 6901,
+      "sha256": "0438fdb45e2480aec9e5103e16f629463e6e346ad0c969c1b4e262bcc1b771d2"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/dd699dc771105756734e/visual.json": {
+      "bytes": 4557,
+      "sha256": "a1da416917c0bd51fd049a2c58a4c04849c37b94b7403e0091b09ca582fe9ac9"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/fd8d258a59f379a25b5a/visual.json": {
+      "bytes": 10317,
+      "sha256": "2c202db03fbced32e9a4fdb32144a9ad662b1df9a99975b5a7daf6f81765c26f"
+    },
+    "TradeFragility.Report/definition/pages/29edf796c6e2e7c77c7b/visuals/ffd47a4074149a7d718e/visual.json": {
+      "bytes": 6902,
+      "sha256": "c1604b7c85e52e51606459c542b17d295b3ead6684c05a0ea3dd7333474c0829"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/page.json": {
+      "bytes": 12619,
+      "sha256": "d6840c5dfbafb67dc5210d56f25e05d9c740f1e5a9649b7184b6fc5f0556ca19"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/1cce839b10839820a3a3/visual.json": {
+      "bytes": 5540,
+      "sha256": "5669a12f06985d1e0c56680518338a79294fb4c683ebf1ee366cddbf148ceac7"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/1fdd2c5be44b0f0fc560/visual.json": {
+      "bytes": 9078,
+      "sha256": "aae27ad845a3f3c411d8acf262efc19986dc09f3991b0dea2268ac7ba3b08546"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/268fbda98124fe7de1b7/visual.json": {
+      "bytes": 6218,
+      "sha256": "c5303041694af3a534f0a813d2acc59a8a8964ba06fbef104bf50ecd7c1395fd"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/2ad0e1f065c96a004400/visual.json": {
+      "bytes": 6902,
+      "sha256": "15cbedc475f6e1dd0498fee2110d560fcd0f9b0060463a6d3bd9fa56a6b9a031"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/319a7168de00e620d7bb/visual.json": {
+      "bytes": 6910,
+      "sha256": "a35b517e3b654aea31d71b949bcb8952dd1246c0019f69822470d306e9ed1972"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/39a2d08fd804c57a8c1b/visual.json": {
+      "bytes": 8799,
+      "sha256": "99f6bdcb5014974f59c74d39f6d7f5779baa6b65c1ed1f3039a371241bf75d3e"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/419d36db95c6786bc8f5/visual.json": {
+      "bytes": 8508,
+      "sha256": "180185ce50ff642ac57af838e94ca3e1590945c6e5962df60fe2e378e4fbee6b"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/4f3e05c7bb07aec6efe6/visual.json": {
+      "bytes": 5573,
+      "sha256": "d43e9dc2f852833e97e980f03760a0b0f4fb584806dc390e20e1028900bd6a11"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/5582a7547c64a1492373/visual.json": {
+      "bytes": 5162,
+      "sha256": "fa225d735b2d41f42dcf0cbde0690f175bf56b04c4e75cd0c38c3f42e22cbe6a"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/8226c09e5b87be441221/visual.json": {
+      "bytes": 6715,
+      "sha256": "d169ab300eda34a81f01e2240208561b0d08b7449a55bb14e9e48adb937acdbe"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/8ce226277e29b8ba8779/visual.json": {
+      "bytes": 5447,
+      "sha256": "556637561fc69e903d9097d13cb2f270939f37ff0391a375aa03a9d92687ecc5"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/8d707944f524baa5d260/visual.json": {
+      "bytes": 4578,
+      "sha256": "7acea4a5a94f4d15ba42129735906f167ddca362d08ade4eff70b92f4e746a26"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/8df50d3436273f328fea/visual.json": {
+      "bytes": 8625,
+      "sha256": "0e0c553b8702a7f6f944075be49b575ea8aab7f39ddf4491d65ffb263c7e83e7"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/a3feaf2c3133f9e36f51/visual.json": {
+      "bytes": 6900,
+      "sha256": "d924def3c97d21aae87d863e1d2d499b456b1c041861750345dfa4b6d0eb4988"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/b41801878ce988572b02/visual.json": {
+      "bytes": 9136,
+      "sha256": "f50cc6e61b17204041717d2075c2c54f591359976e214e6ddd41d36a22f224ea"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/c2736e13959bdfdab5fd/visual.json": {
+      "bytes": 5011,
+      "sha256": "e2cf550dbe4dde95cdddda03e4dcfb499a64396a4ee90ff02d23ddf73211b3f0"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/c70f2d516fbac71bc41b/visual.json": {
+      "bytes": 4553,
+      "sha256": "21cb1cbeff570662cbadae4a49fa7785925654139141acb4507c8509b386f5a6"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/d40433813a4268562ffa/visual.json": {
+      "bytes": 4555,
+      "sha256": "a40d68c8504411f64fc8a8d948e4040c6bd497d66720f32827e34225ea2e360a"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/d669dbe23ba7152dd0b6/visual.json": {
+      "bytes": 6901,
+      "sha256": "f017bfa7d0d09a9d6608c1c8138ed4eab04f6d50e53ea59890131aaceed3185d"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/d8f5e7a499085b282485/visual.json": {
+      "bytes": 6909,
+      "sha256": "4614a369a62502258e45638b68c2fd7840e8f00976e4a4c089e28edd1bac6fe8"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/dd259609adb0f0ca70ce/visual.json": {
+      "bytes": 4569,
+      "sha256": "20c490e43f91ceb50f61f43be1f42d6d6a2e115f2ff91359367e5141508d405b"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/ec4a045fefe400fefd16/visual.json": {
+      "bytes": 6898,
+      "sha256": "b91d1057ec9973ec734186834a085d6f1b9e5e26a98ee610c20575fe4d495ddb"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/ee83808f03fb907403ee/visual.json": {
+      "bytes": 6900,
+      "sha256": "b808303b0c0a56d4649be9701249f459a63c7bf418674c51c53afff1356e12a9"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/f05c67266e8f5398a2bf/visual.json": {
+      "bytes": 6922,
+      "sha256": "a82140efb6ac5430678e96856b102cd0636cf58b07ad3f398ccce862402e3887"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/f0bc77d7d7a931e87770/visual.json": {
+      "bytes": 5534,
+      "sha256": "3f795ab50fef1c526d93d6da0005b64885f51859a4f03de6e319b8bc011ebf9d"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/f69ca5a3e5d1e7f824cb/visual.json": {
+      "bytes": 6206,
+      "sha256": "b88f1c8d98d5e64471f41c3bee910d6d5e1e2a501b32633d05ba9d58b0c633cd"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/fa0efa86e275a5dce3b2/visual.json": {
+      "bytes": 4561,
+      "sha256": "fe6c2d99b7ed634388cc199e8e3eb328b91c84382d5dac26341b0a107cee093b"
+    },
+    "TradeFragility.Report/definition/pages/32ba71c591744a1f2467/visuals/fab78d2db9c81e9c087a/visual.json": {
+      "bytes": 6904,
+      "sha256": "bb876f3535c029f4bafe129ecfb8449adfb0f72a8212c26205c93c4c338ef51f"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/page.json": {
+      "bytes": 6047,
+      "sha256": "b2e4f5e533684f0355bdfd16b35e172cd4d65a01d1d27951237facac49dab127"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/164b1996794b9519762b/visual.json": {
+      "bytes": 5533,
+      "sha256": "87ae71b2fdb912fadfbb7eef9f34181f63ba470580484e8f04670adfa2927211"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/23431835f59506dce531/visual.json": {
+      "bytes": 4664,
+      "sha256": "596d5d12ec2255d72435ccf86d0cd84ce58fdceb78f352be23d9ef9dacce006c"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/47857914ae56ce9641f0/visual.json": {
+      "bytes": 4556,
+      "sha256": "301c0df826d89cc0356209e4e7bb721360e0402507c471052d4899d8d871e1db"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/62c064d27fd57957eb93/visual.json": {
+      "bytes": 5540,
+      "sha256": "05d4e64e5ea26049df90153a3c83a0220802c7669ca0ba66e0aabf1d95dd1438"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/72e85cab7f89d752537c/visual.json": {
+      "bytes": 4555,
+      "sha256": "a007ef82fc45daaf61ba0b9d518afd57606a11c0c61b05a2fa40062723bf6830"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/a2a66fc334f7c8a375c6/visual.json": {
+      "bytes": 5541,
+      "sha256": "31b06aa4128eec7702522346e129510c5b0e254dc04c1f75766700b5797f7f68"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/b09606a321ef77e04982/visual.json": {
+      "bytes": 5568,
+      "sha256": "da72477816d2f9d463884dd45618cf4280aa0031d443098874d1500016c915e1"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/e2ef61bd62cd55c62e76/visual.json": {
+      "bytes": 5545,
+      "sha256": "0b542a3dada3030b9d961297a0e8a07fd35fa237319d4ea6e54239994851f0d4"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/e81521e728729bc2a800/visual.json": {
+      "bytes": 5544,
+      "sha256": "77de22cacb735385f1c5b01b83bd0f383296b03bec3c62593b6d24e95d3dcdfc"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/e9e1486f41ae7ca09ce7/visual.json": {
+      "bytes": 4564,
+      "sha256": "ee2e7f57099535fdaae842e14fe41646e19885f9fb7f7e9d8121478cceb8ff30"
+    },
+    "TradeFragility.Report/definition/pages/4c11e5f9fda8c1410a79/visuals/f4469d172a41d4937a35/visual.json": {
+      "bytes": 4555,
+      "sha256": "6ffe23857ae6ade26972454d4a0152f8b5a5bdd5050d065b1136811aa9699d8a"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/page.json": {
+      "bytes": 23543,
+      "sha256": "00a2c7d5ca7ce20d5fb0b68d548a5a7ed1e64b5d7eaea2a891e454e4c6c914cf"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/34a7d0dfb213d0db284d/visual.json": {
+      "bytes": 6217,
+      "sha256": "041a0df39dd46244c15af1da4ba4adecfdb3cd61537787e3d33cb65183fe8fa7"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/38905124112994f9506d/visual.json": {
+      "bytes": 4562,
+      "sha256": "a299c0e10e21bddb3a0f0715f402e5619a8dc6ae2ee1561aab57ade254a06b7b"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/3ab2c2b2652bdce1e66b/visual.json": {
+      "bytes": 6197,
+      "sha256": "7b84147f34ca8e0ea254be44cb40f3848b3a9cfa18f2b9428673e395528bb1ab"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/420c0d7a20873073cb39/visual.json": {
+      "bytes": 6909,
+      "sha256": "98165dd1fb3350217ebf999de9bc92d38f404efeaefaea42d9c1096181d27392"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/475a38460239afc9115d/visual.json": {
+      "bytes": 6201,
+      "sha256": "f38fff7bae9e08df6e1247b9bba89f8e6a6a46c6894592458860660fc2c8d4ca"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/4d3bbb25cdb99c7aa979/visual.json": {
+      "bytes": 9642,
+      "sha256": "c65ef7f62ac11768bf4d2ef25dfeb8723b2d2905254d3f85ab41292e73679b91"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/4ea1a666c2442fba08c1/visual.json": {
+      "bytes": 5498,
+      "sha256": "7a3c023cfbc4e607f13a2f426a556466e1f7f20eb731ddace2564f6e4af5dbb1"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/50e6201db4e4cbae390b/visual.json": {
+      "bytes": 6715,
+      "sha256": "e5c52b780199637cb8f0e59b5627e98f2f328924f676ad2823879870acd307ba"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/64d0660fac0447471135/visual.json": {
+      "bytes": 5540,
+      "sha256": "b60772294667f85325718a211fa5feb093251db24bed1ae2c8bbd1bd22a3a1c8"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/688e3af8ac663ee5ad6b/visual.json": {
+      "bytes": 4564,
+      "sha256": "b00edc3debb5962a9f0aff7105fdb5c07575b8572249f7dd19a9905b5d9ffbab"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/6ee8a2ef1cd48768cb50/visual.json": {
+      "bytes": 5152,
+      "sha256": "4b85539d48863f695e0567488c75db97d26aa1c512f76d0e56bff67e41ac804f"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/74f7bbce720cd10592db/visual.json": {
+      "bytes": 5498,
+      "sha256": "443bbdc6cd551bf7f4396470f88257952dc63dfc7ffcc23bbc49c25369ee11f3"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/76030df083ee02be00ab/visual.json": {
+      "bytes": 5505,
+      "sha256": "8a927611fa34a6b30d92515890bc3dad1237fcd9ed999230e2097cbf216c1b1f"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/7d677d0cee76e0f6a953/visual.json": {
+      "bytes": 5531,
+      "sha256": "6f82d4ff45685e2439b283daf3fc111a313cfa81dc8777c7b27d785be45f7888"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/8186d09ff8fbfc296b9a/visual.json": {
+      "bytes": 4569,
+      "sha256": "5f92fb0692e7a8b696bce308a10b4ae6ab1234cf3c79c281ac65bb19f609da31"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/897c16babc750168a6dd/visual.json": {
+      "bytes": 6198,
+      "sha256": "adc79efb760d78f93d37efa27b5ac8ce52f30892f859cf04a7e9d0faf2e9b421"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/8f1de7ca6650c76e8107/visual.json": {
+      "bytes": 10513,
+      "sha256": "e9fc7a076c2c751bfcb89ba246c602a403280dc0b9e7ed1f460d8c5a22d9bcae"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/9061c7a86d7b8341a837/visual.json": {
+      "bytes": 5005,
+      "sha256": "e8e22c0457226dc19b616357a0e9846a1d55dca212562f531a18eb9f2bc431f1"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/a2a45d6a87fef710fe82/visual.json": {
+      "bytes": 5540,
+      "sha256": "04c68b008d0de41bdc55af1604bde43189e0b17b633a20f3c46029067974f233"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/a9c15abef5e04957dbf1/visual.json": {
+      "bytes": 4558,
+      "sha256": "9414174b80b5712803d712efbeb1c738577335bd3fafd6f76cf632afdc242480"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/b49ce70fb14a135dbd39/visual.json": {
+      "bytes": 4564,
+      "sha256": "67d1fcd468cfe8e31bcc815895c170ebf7c1cc579449a890988784413f9ecee8"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/b849922198b5269f675b/visual.json": {
+      "bytes": 4565,
+      "sha256": "68255af47b21918cfe6922a39ade650b71cdbf126b91c615849861d8107082d5"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/c33d15aaae98909cb5a9/visual.json": {
+      "bytes": 4564,
+      "sha256": "b7078b4ee446c9335063d71d9577b9cc8340a943b6dba0752f03bece1587402d"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/c37156e9db1064c2997e/visual.json": {
+      "bytes": 4564,
+      "sha256": "22b799aee59bb4867d88147aad6a243bfc13145791979ae7117c084945ed0f94"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/c8c2fb044800085f1af2/visual.json": {
+      "bytes": 6900,
+      "sha256": "2ba6ccaad74e610c38bedaff004aaae5e7f3c74367b0993786c5bc670ccbd2be"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/ca7df0b3302e8b1c0585/visual.json": {
+      "bytes": 6904,
+      "sha256": "ed17e7ed51af846c3f884e2531541d354d1e11485a1c6a722ea62ba1b5ff5461"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/d25efcc784cd6eaf2374/visual.json": {
+      "bytes": 6900,
+      "sha256": "5e36238b9364b28ee5b9d343db86141985adf1e25d9a100f4441b0891e6d095a"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/d34c8541c898e2f0ea49/visual.json": {
+      "bytes": 6902,
+      "sha256": "4afca8f53ba045ecc38ccb58b4bade93b987233b96b6ad132da8b58d044c7525"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/d3c70c07dd94aa117bd8/visual.json": {
+      "bytes": 4568,
+      "sha256": "dee213f5e8e85ab50137677bcf0a6d950f409baf42917953257ff8ab93981f6a"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/dfeda884ad7912f33513/visual.json": {
+      "bytes": 5498,
+      "sha256": "3e38250271292c2436cb752d422382cf3083260094b45143d0293045652e593f"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/e2704a398a32249fb959/visual.json": {
+      "bytes": 6910,
+      "sha256": "8d3d682e0d08ad7b516aca5e68882888e92a8f4a1a63fd1bead46ea5ef93153f"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/e287ddad012b0b5e9316/visual.json": {
+      "bytes": 6898,
+      "sha256": "630efc75f3b0d7179d75446c8e71932b8a32b5dd9e0bf896b54fdca8635b5182"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/edddb0e7080977580be7/visual.json": {
+      "bytes": 6901,
+      "sha256": "d31473aeb8817f0a7fd11ea4205710e8cad38f862d73a5bd7b53235a13d664c9"
+    },
+    "TradeFragility.Report/definition/pages/5b7c46c44be36a54317b/visuals/f3a6f6b5ff0d570a589e/visual.json": {
+      "bytes": 9642,
+      "sha256": "a2aaab186777cc0dc42fc9679916f5a287eb7a2d0347d0a0f735e91c2101bbb7"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/page.json": {
+      "bytes": 2500,
+      "sha256": "039850309eb79cff09ee5f2fd3965fc873a84b2e7b1f5685daca2ce004b8b391"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/09358e09cc28f25ca4aa/visual.json": {
+      "bytes": 5522,
+      "sha256": "8437e8b0c9903117d13df5b9e4e4e8e0b8e44d4c5c87264d1cf56448fbcf67bc"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/3d9aa50a6f22b0d9e208/visual.json": {
+      "bytes": 4596,
+      "sha256": "2cf93c8c5c938ddded6644564ae3fbfd6ffee8f99a8e47578f9746e56ecf3352"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/44292384e2c00598588b/visual.json": {
+      "bytes": 4555,
+      "sha256": "28e42e662afd1afda4e97949d9684a3048b9b749e752bc22ba168a5a65c44bbb"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/49606b0c1c9d960faabb/visual.json": {
+      "bytes": 4559,
+      "sha256": "b47e8054c4efdde3699c218bf5e935e10e04fd743a69acf7b0328eb201a7f338"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/6e8c075ae8867485cdc4/visual.json": {
+      "bytes": 5509,
+      "sha256": "0ae17eb542f56fef7e7737239e6ccab8a7f6846c16eed66292daa7bda2d5fcd0"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/72691442a42b6de0897a/visual.json": {
+      "bytes": 5545,
+      "sha256": "c1330b974ec749b81992aab540c988afee14544e93ef4f24bbde288f2e47d9f8"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/8bbddff5f988ced541a9/visual.json": {
+      "bytes": 5529,
+      "sha256": "ba2c0801290c1af697c4f008f75b2c98f31b5d326f436ad0e227f232f9c52f63"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/9c6b0a3e447e87fe21f2/visual.json": {
+      "bytes": 5523,
+      "sha256": "d574f635a8ad5356761f341574c0cda7162ad15a8d47fb72852b108130a67404"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/9c83e76e8c36e966bdb5/visual.json": {
+      "bytes": 4555,
+      "sha256": "99c63b4578857cbe598a619eb8f2ecdcffd1807021e14341792028f3fea2144a"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/a5110658a7005a9003f5/visual.json": {
+      "bytes": 5543,
+      "sha256": "dbc10dbf9dcf166256daa04518425ca855ee060f3e35605385b3efd3242d006d"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/af8f48e5740fd4175001/visual.json": {
+      "bytes": 4552,
+      "sha256": "6a82198f419967bf47fd2771a76fa37007592d746241725b7b47d5a5d67f1f92"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/ba19155ebc102d785dcc/visual.json": {
+      "bytes": 5522,
+      "sha256": "1879b01f9c26e65b942464c4bfdfe2a44231e4662a254b1729bd2cd02d47b26e"
+    },
+    "TradeFragility.Report/definition/pages/68931396c4af9c12e95c/visuals/c149ed41e72333811f2d/visual.json": {
+      "bytes": 4561,
+      "sha256": "fe920b1aa7e180c3192deafbec0a92cc161bafe7d42cc4cb6ed7ff2e0f90c707"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/page.json": {
+      "bytes": 10575,
+      "sha256": "52c2119417e500d3d0bb216b2a797f4c605ead45ddd648386866893d283fea27"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/0d326a5ec06930168d37/visual.json": {
+      "bytes": 5536,
+      "sha256": "846791d8dfdd50bceb23e56a4a91256363c66ccee7ee88ac55ef8dd6190a35dd"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/12777dde7b5ea9952e3a/visual.json": {
+      "bytes": 6902,
+      "sha256": "47ec9f6960bff94d0e3fa13ed44df9e3fb844e4d60f331cb5601cda57d9787d0"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/1ee86f8e4b762f560b4b/visual.json": {
+      "bytes": 6910,
+      "sha256": "0302c8b983e5c57b615d1d97c478245a9293dbddcae2ac37655d2634d3de967f"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/27587a36b50207754871/visual.json": {
+      "bytes": 5545,
+      "sha256": "ac868d3e39e02c00af8e605bf104b7388c64ad196fe4bde567d2cd96354d9362"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/283e4b9a12bef9987c9c/visual.json": {
+      "bytes": 5543,
+      "sha256": "6ab2f783992a4e333fa0c447b707470f89e288d272c897f8cbaddc5475ccec96"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/3f1920fe1e05f9e9d068/visual.json": {
+      "bytes": 4558,
+      "sha256": "259edb2441d06253a0dbad6d10d9dcadcbd54c1e9fe18dac3bbdc06e9813c9c4"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/5cdac0229314f606244d/visual.json": {
+      "bytes": 4566,
+      "sha256": "f96d8ac86411e37531c15eb4f7828b324240f3b5a8cf6503dfdacaa2320a2c97"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/62c8249f4aef5f463029/visual.json": {
+      "bytes": 5545,
+      "sha256": "24ac41a7db7676a7a5bfe71350483e58fcbb2cdc7379dc83e8b9f6a678677e92"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/6804e7e70e6797c025c6/visual.json": {
+      "bytes": 5537,
+      "sha256": "41e8db20da636bbced7252bfa3f9b8028c21334139cc00275a11418944923582"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/6ebc60d447c52a47b553/visual.json": {
+      "bytes": 6198,
+      "sha256": "70f230db54486e86b6f4b2e12b2b71ee19f7f7bd2fa838b1f6864415825ac409"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/703766308ac79a65fa33/visual.json": {
+      "bytes": 6715,
+      "sha256": "fa559611e648a2772df646f0340884a5f898a0d5a29e494e8ee880c8f31c1b0a"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/71a6021693f7e38b1317/visual.json": {
+      "bytes": 6901,
+      "sha256": "ab84a754625dc08e0280c1dd130e5eb4601c0a1b94836e993a69e1b70a70257b"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/78506012eb4f9d5eb3b6/visual.json": {
+      "bytes": 4567,
+      "sha256": "bdad6bce76cf2b07834d26c589ad3090eae7e01e7ebf9b31b1552f86da17b05f"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/8263c2b5b4034be0f856/visual.json": {
+      "bytes": 5139,
+      "sha256": "00cfc6625543bcb2c49066b6d02970ffdacca847a4363eb7a76a26fd93aa0e86"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/86e85cccc15dc155f553/visual.json": {
+      "bytes": 4561,
+      "sha256": "6b6f8cc481624b38c0d80150777c60cee4907525034dd5ed0cf1392aeb83b231"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/875d1ac22d37b360a7ea/visual.json": {
+      "bytes": 6904,
+      "sha256": "a76229b1cd95e1c94b3628eda5de1b31a3864a3256892e67c4e12d1a24a9526b"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/8faf899cb1744fc2fc33/visual.json": {
+      "bytes": 4558,
+      "sha256": "4d26b258d1ce32f77df0367932b34f31a6dc22785056dcc77a8181da848ed366"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/93700b79105f79fbe2f0/visual.json": {
+      "bytes": 6900,
+      "sha256": "a03691f14a6cac4b7ac5250e72ced51e718f6c64d9c316e2bd08bcafef341cf9"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/96bff0a57dcdec420e2a/visual.json": {
+      "bytes": 9316,
+      "sha256": "009fb29570e2288da833474bb4e1668bc3662bde8816d9d82899f01ab63813d5"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/9a51628de485d4513f98/visual.json": {
+      "bytes": 4601,
+      "sha256": "dc3721e73b1b5b6a73a4bc8ec17b230aa644b6cc0035d86da6b9573885e159a3"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/a3908ad844bf42a04e2a/visual.json": {
+      "bytes": 6907,
+      "sha256": "ec45e96e885a55ce0fdaf052a68cb665c2a84bcbae1c2c9c65b97ed9cb68efd4"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/a912c368c9e69b496de6/visual.json": {
+      "bytes": 4583,
+      "sha256": "ba9cfc099b66bc39b25938fd07f2147ed7b216c2967d70b0758324595777650f"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/b93b955b46531d64e6c0/visual.json": {
+      "bytes": 6226,
+      "sha256": "a193de171c368c45adba1f7e7be68d3bb10b97406a4f4726deef5f8d8b521e56"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/b958a9b2f261d0c2f73e/visual.json": {
+      "bytes": 4585,
+      "sha256": "be1ed988ad02157c6a783967f78b2d4bedc01d87406a97e48a0500d549224334"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/c7ee143f7dc1170293b8/visual.json": {
+      "bytes": 9285,
+      "sha256": "b4cc916af238cdd4850f25f5f41eb44a6a1906d342cfb381f8a1b02324ccd855"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/c84fdf288d4ea6365953/visual.json": {
+      "bytes": 6909,
+      "sha256": "c7b506b57101ac9c675d91d664ff8c803d492f3807302546a24c3ba4ceb682ee"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/e038ff61dc9b90d1d8cb/visual.json": {
+      "bytes": 6900,
+      "sha256": "df5a4fb3605e839a150d6a365a760c0669892ed72c2bbcd2347637daf041b281"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/e0f621f22c8ab68295e0/visual.json": {
+      "bytes": 4563,
+      "sha256": "413438d0ec8643a0dbe967e5cf8689f62bd8e35f1a2d386dcc368e004b430f9d"
+    },
+    "TradeFragility.Report/definition/pages/6abb6baa44940fa739c9/visuals/f5194061587f278802a2/visual.json": {
+      "bytes": 6908,
+      "sha256": "e28198f7cbc5781bc269d24ae37066f459055f3c7fe1a166046b24f1ab14b7a6"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/page.json": {
+      "bytes": 56713,
+      "sha256": "ae6f545bf7ead7ede75d9bf6a5c2b9b5055add4c92091ffee42b7e70884e93a3"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/0525d232efaa00df650e/visual.json": {
+      "bytes": 4598,
+      "sha256": "c19b288d537135b5d6a60c2bbddc954cb93736805ef6c33e05f04b7a58c3062f"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/072fb7065aee91a17dfe/visual.json": {
+      "bytes": 4563,
+      "sha256": "45654ec06f34cc5098b68471f1e3bce620660eb9ebdeae147aac2ddf4c2f6b79"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/0a1b1814c9ac3c81a61f/visual.json": {
+      "bytes": 10002,
+      "sha256": "ed53d47e54933ace9742f016790c51260ad3fe9b06d35822d0cdf0baaeb6d1bf"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/0bfcbebb66b740faa31f/visual.json": {
+      "bytes": 4559,
+      "sha256": "a42a145a0dd4ae95fd9a0b74782492ea75c9a1172f71bebbe86eec4404faea88"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/15fc0f6ca87d2b33d052/visual.json": {
+      "bytes": 6197,
+      "sha256": "2b9edd66317706cec86a18a1a304714702c09ad828ce21800d9082e03795b96a"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/1672ea7c7338da100f79/visual.json": {
+      "bytes": 5507,
+      "sha256": "f42c4e418d0481274a558b4b2019eb496a878d6cc7c10ac4a3576447d8122807"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/1aac25af2f7bcc0b73d3/visual.json": {
+      "bytes": 5525,
+      "sha256": "20a46f19414be2048a30cd21e1bac60476ac31fc5d8c73fc1b16edece902ad49"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/1dc633234bf52b9342a9/visual.json": {
+      "bytes": 9988,
+      "sha256": "e3b3a745d95c1af81b669a46c8e5f0ae631090bc8ffe1ce8e2ef5be8462a8f50"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/213ed38726d083ec9aeb/visual.json": {
+      "bytes": 5546,
+      "sha256": "aaf9909b005db33b3b6fa420ec6f96338162e8254ae66f669238ef3591f345b5"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/23f3909a3b4a00960846/visual.json": {
+      "bytes": 5501,
+      "sha256": "7753a0146c883e4b4d80c6ff228ee0890179df25875908298acf8069992a9cd4"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/2d5eca8a23936a33013d/visual.json": {
+      "bytes": 4551,
+      "sha256": "1421670383e8e275ff811d9129a9e2a1a71323c6ec79e16c2961843171404283"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/3f6aeab3e6f770324550/visual.json": {
+      "bytes": 6198,
+      "sha256": "f38aa2f0df7ab562712a8a0329ca7037a9461657e9b55168a052a4276dbac0c8"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/4cf04d6ba242bd582b5b/visual.json": {
+      "bytes": 5501,
+      "sha256": "75525c0b32d69d7dc72c3fba10c018fcc7d9b2917c6cb9f55b52087f8fc2c2bb"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/525486e78459ad8a5348/visual.json": {
+      "bytes": 5547,
+      "sha256": "8489bbf1b24b072b750eeee9f84cb654a38d93223d32fbbcc3d8988b031718a0"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/52bdb42c9e3aa2ecb3f2/visual.json": {
+      "bytes": 6900,
+      "sha256": "734d665f83b758749143103c0e2cbd24306aef8489f18fa2b9f7197157415924"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/56d98975afaccf971201/visual.json": {
+      "bytes": 5525,
+      "sha256": "6c8a736bc3c98f871e6e2c130bf76433a5ca3dc1f6ae9c6821ecda6e213c48d6"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/5add717cf14dc457768b/visual.json": {
+      "bytes": 4562,
+      "sha256": "cc59f2886c9ad5da9769adcbdc817f8fef0f20b81c5c0e48566e31e66471dde8"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/5d0fe4445dd9f6cd56fd/visual.json": {
+      "bytes": 5507,
+      "sha256": "e2603adc15f1de6db353a4bdd464a41e2e643780c5040d75b8d7030899966882"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/67d0948dbe5ff5169b30/visual.json": {
+      "bytes": 5516,
+      "sha256": "255f9347014b145e44dd2f63e9b6b8c0ff8c8d9b8df584f7211edf4eaeef0ff7"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/6c27aba63c74ecad6c82/visual.json": {
+      "bytes": 6900,
+      "sha256": "0455d4293b9d66f624c9a68f5820234d461e5f6dcb948e79f1a86e6530ec2d13"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/6f9f9c8019717d80a9f2/visual.json": {
+      "bytes": 5532,
+      "sha256": "01805db4c38930a49458399529614e640e4d6b4c24d0a1e8811837b143471a98"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/730ce8c42a565923300c/visual.json": {
+      "bytes": 6902,
+      "sha256": "2063246f55c43dd9434440e5785da0ddaf23b63842b4ad3a7054ed6c0004ade7"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/754ef4433285b3dc95c7/visual.json": {
+      "bytes": 5531,
+      "sha256": "237f890ea4dda98bc17336e6fb4e430928ff8daaa1507212afe1b747f1ecdf8b"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/774d8c20177210094c57/visual.json": {
+      "bytes": 6217,
+      "sha256": "852b4b0b37fc7ca76d81d6c479d3b989dc474b75fc66ea8f3460f97296effe9e"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/8114b40c2b3b5857fe65/visual.json": {
+      "bytes": 4558,
+      "sha256": "550007d99fb71fbaa734d117a0548245487ce53f2ec729fd5cff4c42bbde59c4"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/855dc4891589f8f972a9/visual.json": {
+      "bytes": 5526,
+      "sha256": "85bcecb996f57e868f159cceb89e4c526a1663b0fe611be8053e4585e4614938"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/9116ef7c100ad5d5a0d5/visual.json": {
+      "bytes": 6907,
+      "sha256": "c129f87c4a564e0b35a7bdca65c4c51df76aff8f48b53949186b7e930d588e81"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/97893255f3b3b00451a7/visual.json": {
+      "bytes": 4556,
+      "sha256": "883cbabd7aa7f8d564e6e08560dbe43b8a275d33cb10ecaf15dbd6a6eb340ae8"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/9a10f266c75acd1c0625/visual.json": {
+      "bytes": 4562,
+      "sha256": "eef327c7b0b430c0f514ac989cddc6a98ed5432363330bb93fcee6514c4a9dc1"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/9a9380527d4a7da6d435/visual.json": {
+      "bytes": 5525,
+      "sha256": "7ee574879b70b306f302f6fc0517c266bebf85516576e0c95d687ad22b2f0a08"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/9cdf2fe390353e9dbe18/visual.json": {
+      "bytes": 5538,
+      "sha256": "d66965c84f1c25818b12eadfa9a4527d9eedfa27a0d03f7f747a96c510fa8993"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/ab8daed94e92fd033a1b/visual.json": {
+      "bytes": 4551,
+      "sha256": "28975773f6c293844accee8126a1c0cbb3f76e23034ea14c06a1021413b30ea7"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/ac14ca25af2fb1587970/visual.json": {
+      "bytes": 4555,
+      "sha256": "b83a70be720ff83a0c186c937d8813e45df12849d772ad7a8f8811587cf7e611"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/ae20eb8c5ba8f70c7ebf/visual.json": {
+      "bytes": 4558,
+      "sha256": "da089ea3b25b6e22fc959e7ead51036faea25bd89a4b2e9bc55e29b95aaf8d28"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/b97c43112ebc26992f18/visual.json": {
+      "bytes": 6904,
+      "sha256": "44cb5c52cfdeaf051a30798f972b85b8b5ec41caeab96e6cfee3266e128cf813"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/bb0c3e1c061bc2eadb71/visual.json": {
+      "bytes": 6909,
+      "sha256": "3f5eb8d2a503f75ae9dc12d6e66896d5260a734d7b6ae2f7ac12076c56a5534b"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/bb344907823d44e0570a/visual.json": {
+      "bytes": 4565,
+      "sha256": "873502f804db965314d0b85944752b45c3dd9c5d9b526402ada7fee206250da0"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/bb4508f021ee543b9236/visual.json": {
+      "bytes": 6918,
+      "sha256": "87cd2bf69f4a4d4629acd86967dfaae3a40b3ac1deb3cfe4cf32aa5d49ecd57f"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/bb651d8227737bc16aba/visual.json": {
+      "bytes": 6715,
+      "sha256": "0d563acd3072e703cb7ac9ebcda665d65d9e70754e52637e9f34d3660fbe8766"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/be8e6df8cfdb24e7c9cf/visual.json": {
+      "bytes": 4557,
+      "sha256": "cf81c49cce82a3bebd1bcfbf7f867f6cafd3b7f78615f2874582aa5439a768fb"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/bf341dd91f5b1311ec08/visual.json": {
+      "bytes": 4647,
+      "sha256": "10287367210dfc8aad85674211207478900088e3671640c6f6644df1a6f69d6c"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/c93b2403625bb7f168aa/visual.json": {
+      "bytes": 4561,
+      "sha256": "805e13d9a151cc88a2309be484d5c5d0700c539c60ff4cecfd38fcafc09f1228"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/d5a8d9283808da09a787/visual.json": {
+      "bytes": 4557,
+      "sha256": "41a5d3702fb0f932201fc46964e48e8921be6c7d62f97f74b0b86c1d69ae0406"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/dd0a9681d24f1614d229/visual.json": {
+      "bytes": 5517,
+      "sha256": "6d72e8732b42a55c35b37af75e4d2dff4c2fb7823a13ddc7559ccea82d824345"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/dedd737af71a96b92885/visual.json": {
+      "bytes": 6910,
+      "sha256": "d8343d07ce3911b3e3687ee7a1f7e5de7fa39d63d7c63f1699f87572ffa3a995"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/df6f849d2779bd1473cd/visual.json": {
+      "bytes": 6201,
+      "sha256": "ed5a32316342c5ec997f9fe4b3f85c4e48fcac31267d386dc89b06635fa5ab93"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/e6eae08c0c1162a61d3d/visual.json": {
+      "bytes": 5528,
+      "sha256": "8721b03c751ae9f548d040c13210788de2004460bc86a7183a465bc11014e133"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/e839b443af9281275173/visual.json": {
+      "bytes": 4563,
+      "sha256": "895931349698c8b9935e75168564a6e3e08394bc842dda94ab1feab246dedeb9"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/e9195fd3f1bdd3b009dc/visual.json": {
+      "bytes": 4561,
+      "sha256": "21f98663e2035d33d3cb5b8b8a8b3bd5e6c16c74460b97e472079f6dbf43dd5f"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/f199c2e16d237ca1d69d/visual.json": {
+      "bytes": 4580,
+      "sha256": "b12638e529b5ac481410cbe39cc7d0205be9c067f953e2b9ac58dcd203e4d3f2"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/f6c822568f54fa838d82/visual.json": {
+      "bytes": 4558,
+      "sha256": "6eac3c26665d72d3c76dd468fd9b6e7600947b0a528a764c31b130348e2fd65e"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/f7e7c19434a50fc63fca/visual.json": {
+      "bytes": 6901,
+      "sha256": "3849ae01afe1d973f81c299fe674a6151798089f8f9d0c98acf9b6c49d53addf"
+    },
+    "TradeFragility.Report/definition/pages/83230506efa48624031a/visuals/fff6066c742caefedb12/visual.json": {
+      "bytes": 4636,
+      "sha256": "d79acae3d96bd5349ae1d65b7a0ee677f60d5410a3566921d145a73a152a2317"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/page.json": {
+      "bytes": 14513,
+      "sha256": "177c038b7e432f97b165be224bd2cbb8c138b4efd48179090e58fdcf34c11fc2"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/01f271bcc9df6da34b03/visual.json": {
+      "bytes": 5247,
+      "sha256": "6a91058aa3e3cc0b00ee11651206935da7cccc55f266c531380280c76a83b1b1"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/028317fe1a77a2893515/visual.json": {
+      "bytes": 5521,
+      "sha256": "21525bcec959732e91db86c93de98e99a380a6e13ba7b6fb02a7b2c2b8194fb4"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/082b4fd113a2f8030b13/visual.json": {
+      "bytes": 9024,
+      "sha256": "04a1ecd2f0d9e2421003745d309794622088435aee0dafbef4d4f3933e734c7a"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/093f7560f7d88a731a25/visual.json": {
+      "bytes": 5511,
+      "sha256": "8a8c903a27dcc17bf8c84b68b10e423ebb2d96d760990b6a4a6a2e377275ce2f"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/0ea581edecb56f484d7d/visual.json": {
+      "bytes": 5514,
+      "sha256": "e488b21236f6987c1416d6078680788aaab1968267ffd6ea1dcc2ffc4ea8c376"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/0f3b4c373a080ef382a2/visual.json": {
+      "bytes": 5012,
+      "sha256": "f8cefa17f4ae45a5f9fd2f1abb7010ac8438af1f12d94de6c236cc9baeeced84"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/243a0612842c3a798501/visual.json": {
+      "bytes": 4565,
+      "sha256": "903257e279298b5a6227d968f5c266ed596c09850232b3e584032dba76930b0a"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/36b5598ef785220bfb71/visual.json": {
+      "bytes": 4559,
+      "sha256": "4b78e2828b147f26d371cd7245a181aa9138e2824d51a4cac0c40e6960adf82e"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/3e1adf8fa8592da52c8b/visual.json": {
+      "bytes": 5503,
+      "sha256": "f875d97f58a64db81c07c125e8f2303ac845dac75899229b180ef8f98e673192"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/3f19b4aa5c80a51f56f1/visual.json": {
+      "bytes": 4555,
+      "sha256": "f190669cc222d8091585cd4618030e51888aafca2cc1d8eef9366446ab936ab0"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/41dfe7daef280a277815/visual.json": {
+      "bytes": 6898,
+      "sha256": "c7fba57c9f16a83342c95066ad1ef0bf2f908ca59c35d080a9f6f547b6c38fd4"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/48313e19a27be657ac43/visual.json": {
+      "bytes": 5511,
+      "sha256": "155731b0eec17adcef03ba5fcf3e99b0984f5d6bb665154373060dabfd62a159"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/4d6fcb99e76141e60afb/visual.json": {
+      "bytes": 4579,
+      "sha256": "7c8e4b055b45078e62ce7878e8afce50d14b159c793814a00a785529263cb4ce"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/519af092c2d2325f3add/visual.json": {
+      "bytes": 8523,
+      "sha256": "d6de2ddd05abf843cb09b252dbd26234f19ef2f95e5f8d2e9c6ef1cb0a7670d7"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/578fb782ce3e26ab1d79/visual.json": {
+      "bytes": 6769,
+      "sha256": "38cb86ccf6c5f38d56e56a38981ee07181c06cd0b1f9792d387ef45bc860b945"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/5b5703cd3a3a663fe821/visual.json": {
+      "bytes": 8907,
+      "sha256": "e4b3d32976578f57a5e5fcbca8786857db4cc9f009fab778bf42ef160f66eddc"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/5d9c75966897ebba5a6a/visual.json": {
+      "bytes": 6900,
+      "sha256": "d00923144eb9ef42c153846fb5a8c83b5d89bcb446998a75459545c22e37fd5b"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/6355ef4b09a6a294b9c9/visual.json": {
+      "bytes": 6902,
+      "sha256": "86d2098ddd3d97b7bc1f8a6508651386a14868daa53ab8ceda012316d285ba7a"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/808576fbf26e10c4a999/visual.json": {
+      "bytes": 8907,
+      "sha256": "50c0c89635648fd2a081bfa63ea84194cf8a1751b6ccd232f8f74b0445f86665"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/80d3f808aaadf2ad4fb1/visual.json": {
+      "bytes": 6901,
+      "sha256": "765826d2833fca1942a9ec98f10a02fe23e1fab5b69cf75edf80e89ad510987e"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/81d846968dd2fdfdcf10/visual.json": {
+      "bytes": 6198,
+      "sha256": "2df0dd27e7632c2639f876f4f2f54186944cb7971a478bfe7149ab2353fd8531"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/93aad2c63935d8f6fe16/visual.json": {
+      "bytes": 6909,
+      "sha256": "da91da0a6699c74d0521724d6670511ff1e3f5ef644af88d94272bf2313865ab"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/9a6074f4c41f8de47e45/visual.json": {
+      "bytes": 4562,
+      "sha256": "728463e54b9c7ad2cfda2d1262b458e7526510a298375200c6967c40f23f2b69"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/9fac8ed91ee3609c4ce4/visual.json": {
+      "bytes": 5505,
+      "sha256": "2f0f1739cdf64664a70337d5637b736962922765828eb9d8d387cb17f2cd200e"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/a9093ff70e4154bb05b6/visual.json": {
+      "bytes": 5515,
+      "sha256": "4356a74e410bee73b0bad165605d6dcd0af767cac2cf0e8afa4596e7df00e4ce"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/ab661a8e16712ff2ffd9/visual.json": {
+      "bytes": 6900,
+      "sha256": "10ea361f25f517c92fbf57dc9a97354058ef1f411faf89c87146c91cc1c52252"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/ab99841040c51782b30d/visual.json": {
+      "bytes": 5016,
+      "sha256": "9a412ea7986b4585ccba5d3b437308d5849b90df58ed7a49a34e9e36b5ece63b"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/b0ee94afedcc25ab21d8/visual.json": {
+      "bytes": 5520,
+      "sha256": "8a6b311a638f128fec1bc41a8e550218216de837fac6e2fbbc17ccb85814d94d"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/b1deb9bbcb4788cc3752/visual.json": {
+      "bytes": 6207,
+      "sha256": "80d9836fa21e00b82790c48ba090abd2ffce6ecf29df7b608b157892de481cde"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/c0b6b36875d3523c214a/visual.json": {
+      "bytes": 6910,
+      "sha256": "51474e4e6a67e029cdecbaeb750d34c674bda43f3523aa6fd11c27a5dfca0bd9"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/c9d0c9dab088ffc951c9/visual.json": {
+      "bytes": 9219,
+      "sha256": "92561d7fef3854de24b850bd02154ca8fc10c9fbcaddce1064f93edb7a8f14dc"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/d061235f9738e30ebf16/visual.json": {
+      "bytes": 4559,
+      "sha256": "0f4db3b3b7b59b71da79ec8046142cbf9580b514656e2f6152889c4209571296"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/d06576e64dae9a2defb6/visual.json": {
+      "bytes": 4576,
+      "sha256": "f640a9dd17da0488425e75640cb0c48687a56a031ed21228a75d267a5c1a1e17"
+    },
+    "TradeFragility.Report/definition/pages/85191ff5767e030e5697/visuals/f026f76f0ff65028a698/visual.json": {
+      "bytes": 6904,
+      "sha256": "9a9f5953e2fe6d01b3fd3c646fe544109e7468afc69bc68f369c5e435c239461"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/page.json": {
+      "bytes": 7028,
+      "sha256": "acd76bf496ec19823f9ee57974042fa4950a34fb7908c6a87dc1baa395859626"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/027d5bd6991a0d71a3db/visual.json": {
+      "bytes": 6901,
+      "sha256": "8ebcc1493550c1bc229e145033b5c33001614356e52875b4bf3f2d98bd22d36b"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/04b2b7a4255be3d4466c/visual.json": {
+      "bytes": 6909,
+      "sha256": "278a07e8eab4b7e4a423c6496161ea8722ecd06af23bc986486db305fa9b9325"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/180b23e82f0a75a29baf/visual.json": {
+      "bytes": 6900,
+      "sha256": "50bb156a1ef6285ae3457a223449a39d77cdf4166fd04a337bd55d485a13dacd"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/276aa9abea67eceddcef/visual.json": {
+      "bytes": 4570,
+      "sha256": "186c46f7dd87c54d1dfa40f9dcb65c7e15b58e65a64ad2638d4528b2fc68d09e"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/28d1d6a93ec1f0e1567f/visual.json": {
+      "bytes": 6715,
+      "sha256": "0ae1225bbd38e600781cfaa8fdff091caa9a222c01f34b9907e2fc30aae3d81e"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/2b77f688cad5ae939cff/visual.json": {
+      "bytes": 6904,
+      "sha256": "cc4a10bc29841bbe8b5ecacea27ea854e3c9cb981e249267ab0c53c50481e947"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/3cf17e018a06608035ec/visual.json": {
+      "bytes": 4645,
+      "sha256": "dc406dd4921d1a8cd40412d7c09e401e8d12b989d34bb3abf45c642a954a05c7"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/3d96dc1abc4887c84e90/visual.json": {
+      "bytes": 6218,
+      "sha256": "870f25febdc778e531869b77226a679160fb6e3c4319cc080a7075cbccb6e14b"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/42b42b796f24636ec0fc/visual.json": {
+      "bytes": 6900,
+      "sha256": "3a638c0a3b64bceba1e202f63188151fa5ae202108199f82267fb998800d888e"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/457a008365c75557b7eb/visual.json": {
+      "bytes": 6113,
+      "sha256": "3e0c70eca557913eb83ca096c7405805a8cb21a3fbeea745841f2550ef2d84b3"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/5bc1bebcb9b8ad5cc3a8/visual.json": {
+      "bytes": 6912,
+      "sha256": "b5ec91f2456d166dabaa83231c66de6b435f3ff62f58a7e8f3d9fdffe02fb667"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/5f487758b926ef02a004/visual.json": {
+      "bytes": 4566,
+      "sha256": "b025dcf9dfe8f739b80557cbfba4e095d318a6d0dcd3f68fd78258b9ca7a898d"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/69a3a309a9c21c1d6394/visual.json": {
+      "bytes": 6228,
+      "sha256": "767dfd6f1921608ef75ae004fae64056bfd3661775e2c58ed52ddbc3f58e5e9d"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/7998cd190380aefb963e/visual.json": {
+      "bytes": 8538,
+      "sha256": "60b27d52160fda2c65a3d986ec8e539ee3207cfe753db9648268bc2b4fe5351e"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/808758f6dc3707fb2028/visual.json": {
+      "bytes": 4566,
+      "sha256": "b6f441cfd99693f036517db297f4e1821282a0c37814f3774f4534f6d5e0cd90"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/949d4450f7122ea2723b/visual.json": {
+      "bytes": 5554,
+      "sha256": "18196715993a3b7d5b3674a6dbfb333489a2d404cc7112cb0bc5aa83f8bc9bf3"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/9a866a3ad5b546c7c80e/visual.json": {
+      "bytes": 5554,
+      "sha256": "a6739ea8cfaca95fa95aa7b8f28512981ed996aca6ce4d92f3bdce253b324833"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/9beaf7abd8f05c35ac20/visual.json": {
+      "bytes": 5555,
+      "sha256": "25b2a6c028ba05bd2a4cac9649f13f5aa68dc902b0f3e47a5214eefeca1286e7"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/a074b6d084f1bc4473fb/visual.json": {
+      "bytes": 5554,
+      "sha256": "add8ec4ce870e4f271487ce3cdf8e5e158cea3977766eb036d510fd49115af01"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/a4243b33db86b214883c/visual.json": {
+      "bytes": 4609,
+      "sha256": "5b11dc736895d8e0412b336b71acf02e59bf61b64ae0b70a80cbe6147d87fdf9"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/b3ebc2a6fa9058a92639/visual.json": {
+      "bytes": 6902,
+      "sha256": "3013f033bdeb4dce1add09425f2bec4b771e604bfa574059b6626b23068e9cc2"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/bdff741cc336358c75a7/visual.json": {
+      "bytes": 6907,
+      "sha256": "2a6d44580f493e15796ea03638147e13c3cddd8b6d05a53260134237897a5848"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/c03aa733ddcddba52653/visual.json": {
+      "bytes": 4566,
+      "sha256": "729ff8017090d7222dd62df4a3cbf26b505656c2bda4aa6868ce2fd19af20236"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/c3c18f9b9b493f9e36f7/visual.json": {
+      "bytes": 4585,
+      "sha256": "6d8b75a72faa4c10b983a14907c81dc5718e5b62f1f7c8303cefe0b76abd14a4"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/c6e8cc0b2279912f05f7/visual.json": {
+      "bytes": 6910,
+      "sha256": "6af5ac94df07f33a0ab45a7181670dabc6ea527b81ef87cb1c441df3c6812817"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/e78e55c86b386b5d3e49/visual.json": {
+      "bytes": 5110,
+      "sha256": "597f322ffc91753201ba9cfcb8ad413e48890ac4017fa590a4cf19d18b1e07fd"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/eb43daa8904285dc7919/visual.json": {
+      "bytes": 4567,
+      "sha256": "b11c4a2b1cfa5221ec17812ec5c6e539dc9e4be128f76e0f4b7ea7819dbfe876"
+    },
+    "TradeFragility.Report/definition/pages/87b37c6311b9037b76f3/visuals/fc2fbe38844de635e93f/visual.json": {
+      "bytes": 4564,
+      "sha256": "d099188bd2ce829627c3fe55126dd23e6cd990da93f64d25b152e968466b146c"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/page.json": {
+      "bytes": 12627,
+      "sha256": "fe1115e1542d56f3a833e38c2913915cbe04e34293193b46a05a612fa25c2efc"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/0efff5f7f13bbf7bad69/visual.json": {
+      "bytes": 4575,
+      "sha256": "55470ed80ce18bdd9240570dc4c0d1c16e3f66721fdaf2957f0e6e7d8b65058b"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/1300191b099f7587d359/visual.json": {
+      "bytes": 4600,
+      "sha256": "928cff637a0d986fa2043152509e61c75ba86741572b1ba220fcab78dd4c1996"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/1c081a5fcc62f2ef3dae/visual.json": {
+      "bytes": 6902,
+      "sha256": "1a69f7247af563f2f68c1a91202a3398ee2c0c9bd646db65a5513ebe70007197"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/1f570eca250690c595b7/visual.json": {
+      "bytes": 9041,
+      "sha256": "370547a47e794353928ccec47c520c35e2a22ab7d9db4b1ae2f985ad551b06be"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/276b1e70e867906bfe8a/visual.json": {
+      "bytes": 5518,
+      "sha256": "69b8cbcab3e3e4c7e86991612eac7b8070cfc302c6b4d026d3dde19cd1d8b49b"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/2863d20b54269368d973/visual.json": {
+      "bytes": 6910,
+      "sha256": "128d9c42353252cb8cbb2352cf35fa12c07c33238d287f94018e9ca2663ebc73"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/2ccc0777d37000b52ac9/visual.json": {
+      "bytes": 6900,
+      "sha256": "0b0e3caf12eefcd0667f8dc4cc5d607e9a13022915651660c550d20568e1868c"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/2d5e4f445608a8d82b06/visual.json": {
+      "bytes": 9012,
+      "sha256": "52bf7d330d64cf89c481e3225bcb6516ef0f9fcda863e5c7bba70afd54f40b60"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/2e43a5107fc7da21e7e2/visual.json": {
+      "bytes": 6909,
+      "sha256": "3992ebd1d9b1c96479f5c607383abfd333eebdb4033a3ab30b075703156854c7"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/59291bfae113c44d0f7d/visual.json": {
+      "bytes": 5175,
+      "sha256": "ef0be7badd14eb2b654c387d0391ae52868124bae2d0df5dee22296a9cf84b74"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/5a648792b788193a6222/visual.json": {
+      "bytes": 5521,
+      "sha256": "77acdb1275e4ff4667197dfa900205df9154eb13f4dcd38fe10a1a10bdfa45d9"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/5ac408630e2cd6b770b0/visual.json": {
+      "bytes": 6900,
+      "sha256": "a35d84593f89c8f5b36a935b7397ad7730d17dd3a0864b1e34ca332864d3d59c"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/70d40910e1bd1fb24770/visual.json": {
+      "bytes": 6931,
+      "sha256": "010e2901c83592734ec101eeea6f49834b68bfba914a9ba63a357a10ae55855b"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/80d5bf0ef3cd9d39db49/visual.json": {
+      "bytes": 4568,
+      "sha256": "b7deda67c9c79b25f5665211568bfdec9f3ca02107459ac4670ed703a25b1019"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/84d3aecef887440e33ca/visual.json": {
+      "bytes": 6715,
+      "sha256": "d615b6c3415ba8317767a65713a1e574258ec4793e838d8b5f8a8c4e1b378ff5"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/8558c9978baf0c56d2ab/visual.json": {
+      "bytes": 6904,
+      "sha256": "9f942ad764136c9b7ae754100c2bcfff1f9775a09a48bbb0392231c640578ef0"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/8e4e5ad2ebcb188df16c/visual.json": {
+      "bytes": 6198,
+      "sha256": "517b4bc61e06a143654689abcee63231f388e1fe34696ce922549749281cbd56"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/94421306aea945ef0910/visual.json": {
+      "bytes": 10190,
+      "sha256": "fd2635adadae9da20745b55c0fd00588ca7874d84e0f9f5c3460ee0d27e21f25"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/a6b94b6efa0a85c99754/visual.json": {
+      "bytes": 5004,
+      "sha256": "df937c001a31b5ff2e4f607672ad3e262090575b367381c6e30ac2051eda04f5"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/af383cc1f2955d351b5c/visual.json": {
+      "bytes": 4562,
+      "sha256": "e86aecd6d955cca4508864adec8f6b2822876f6cc16bb5d2f7f8740a491fae7b"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/c0c161298601f5cce9e5/visual.json": {
+      "bytes": 6209,
+      "sha256": "9eadceec1add1701f159c5e4910fcc58ca56ecdfa4f5aea5cc7987d1f1023522"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/c14eb1875bc6cdf13527/visual.json": {
+      "bytes": 6901,
+      "sha256": "e5b0532d151e4052e19b7a1b76737dd807188cab221ea643b8144d16de2af62a"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/c29e693bd2f12b067b99/visual.json": {
+      "bytes": 4559,
+      "sha256": "ce56ee3a3ec4426a058a31d01e79379e9775f5ffa9cd3fc503f75c5ed8059986"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/d544563be9e99dc6f8a9/visual.json": {
+      "bytes": 6213,
+      "sha256": "60b1a0ba082330845f628e11873d31e51b3d1bef12d4b511390ec291f1013ffe"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/e1d32c571306a8ab2e05/visual.json": {
+      "bytes": 5515,
+      "sha256": "551562a3f1b20e9ddc61d05aead86388158da1f421de8d13c40f6532ed08013b"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/ebf271b9501b17fdaf7f/visual.json": {
+      "bytes": 9688,
+      "sha256": "6cbdbf24d533f9b448d5b7c645b32eb56954ee2925bf5389222623a659752b0e"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/f94920c296bed09e04b0/visual.json": {
+      "bytes": 4572,
+      "sha256": "0961182a9329a0da7f19e497be217ddcd0e834801cfffc9ed899848ab45e48b7"
+    },
+    "TradeFragility.Report/definition/pages/94fbe63b504be001c2ab/visuals/fb6a4aacd0261965c317/visual.json": {
+      "bytes": 6898,
+      "sha256": "e1eb88fe4cc79dd0cd5f21712d0ef721f947e85059a8a5c3c29023cf7db1976f"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/page.json": {
+      "bytes": 11476,
+      "sha256": "ea2fa1144a4592b1a428ed8f16d08e44d0f30260b7d85db2f7b4d7e3597af8b0"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/01adb0fd7697d99a35b7/visual.json": {
+      "bytes": 5547,
+      "sha256": "cd31706e045d1417f6fb9e36f5f77585a02fe65c1732707c63359ad118ce114b"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/0c78502740fbd33b5062/visual.json": {
+      "bytes": 6900,
+      "sha256": "f8334fccc1070cf68f2826db82ebe677e500a84f8e6550164ee0b9682a818c7b"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/19d19583c285f125a19a/visual.json": {
+      "bytes": 9783,
+      "sha256": "c64309bf9b45e157d2b80bc9f21f757ffccf98364cee7e31b1626529b53a4f33"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/2576722ab3457445fec7/visual.json": {
+      "bytes": 6900,
+      "sha256": "6272239256e5f527ec91d996b0ca459a999769d8b7618003ad11e2ff422a2a35"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/26521e5e57ab5b4e276f/visual.json": {
+      "bytes": 9773,
+      "sha256": "d2223def2794f4c484d2f6559e462c96a7be1d23a069226d9058864318724ec2"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/2b65287270727d984366/visual.json": {
+      "bytes": 4602,
+      "sha256": "c30887a23f37958ecce3fb1e6dc6f34116ad5cd76de8e344f8a19886f6a5eaf0"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/3db5a6213ba0802ed761/visual.json": {
+      "bytes": 4564,
+      "sha256": "ff57641c8d172068a582d9dc957a3d2b3cc96e8844cc9dd5a5b53d55366225ab"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/45838b6620297b1ad9fe/visual.json": {
+      "bytes": 6914,
+      "sha256": "019eefafc4251d4438fd004979f52c6c07bccd4d1f2fa4c73be5ad466ab89ee3"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/4f6d03b3714ca285c7f1/visual.json": {
+      "bytes": 6909,
+      "sha256": "8247d04e9f731235ee2fff0162585d9ac8464b82b32f86a71602fd482ea08634"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/5186d816541e5d99cb6a/visual.json": {
+      "bytes": 6910,
+      "sha256": "662478f6f830da68fe55419795246e61642289e95e12634a824eb74307975bc8"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/53a082b91813e12a2b31/visual.json": {
+      "bytes": 5545,
+      "sha256": "c33647c768e9bfd899944bc570ff4f12943b4d67dfcf96eb2e7f5fe987046787"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/62ac843eeb28ebd28edc/visual.json": {
+      "bytes": 6898,
+      "sha256": "101dc14e5df2d1504572904c0d960753f81f6551fa22acb3f1bde5deb99c0cbb"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/6f9ef92fa1a755031ad6/visual.json": {
+      "bytes": 4625,
+      "sha256": "88525e1b5fb6489d34df961b4bc1cdadbc6b5fbe0434eac982e1e1db8023a4e0"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/89363452515ef020a7f5/visual.json": {
+      "bytes": 5569,
+      "sha256": "d3e0c97bedb3660983429117768a28c60f19638ec89a718a233edb33d56cc042"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/898dbf6faeaaff0e8eae/visual.json": {
+      "bytes": 5547,
+      "sha256": "00ded46288532f21e894ac61ff083f19f4410d5a43e32950c0efc74c15a12d9b"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/8ad792d1a2923c3c145f/visual.json": {
+      "bytes": 4566,
+      "sha256": "c0f20f3a8ae493243c14580caa2095732d3652b6ae0d4c0956a7071ec20faaff"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/9321cd16064e6abc6b5d/visual.json": {
+      "bytes": 6902,
+      "sha256": "66d0a521604ae042d315614bc569f013b8456af983b2f5135e488d3b0bcd1a7c"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/93e0d91d80038511bc6a/visual.json": {
+      "bytes": 6904,
+      "sha256": "ca56109a7be39da4c2e98b1cfbb94d2bfbaefbdc8134102c548692f6e667f6b9"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/963dca1fad2842ec25e2/visual.json": {
+      "bytes": 5538,
+      "sha256": "57f22f5e1e08b05adf1eb2e6e7284eabd61b76701034b7f8c2e5adc4a9158be3"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/b2560cd69a4d41d5537a/visual.json": {
+      "bytes": 4558,
+      "sha256": "dfe5905f3c22ce4626622e67732a272cc8934010bcbbef0ff38afbab992823dc"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/c195f0e482e11cb3dae4/visual.json": {
+      "bytes": 5544,
+      "sha256": "735bc3adb05c02377469a8125e10a7d24a62c60d6af497ae4c382066cdb9c235"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/e4b0e50d02a304ce11fa/visual.json": {
+      "bytes": 4567,
+      "sha256": "6d3035b898ecdf6db3d1dbe9230f68c3fbdd4b5471cab5f65c07723bc093c0d9"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/e7bc5e50736e1cb38f7d/visual.json": {
+      "bytes": 6901,
+      "sha256": "6eff71e7cb13469e7486b2b79b370e31f88e9eba2d689bfe5e225459fb2552ba"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/e81e49af7776ab29dcf6/visual.json": {
+      "bytes": 4558,
+      "sha256": "073e5871598e443e2ecc4a5870bea6d67133ef87bc178b04a3999ca7dcde2717"
+    },
+    "TradeFragility.Report/definition/pages/9f4d3bb6b74689689195/visuals/f6a3a1912bee6851c06d/visual.json": {
+      "bytes": 8967,
+      "sha256": "8678b98897adc214882a6a7441f1aacfab98ba710a6bb76ff0aae995fc9b6c0e"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/page.json": {
+      "bytes": 9570,
+      "sha256": "611dd861c3fd83f3b8924073687d67caf9561423211fed1bb5bd7fd0d6adf4b2"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/066c40df6705a2daef0b/visual.json": {
+      "bytes": 4559,
+      "sha256": "0e5ad7b83f8377b02e185edc2a8a2ad1f2b5d9aa1eebdfbcf0e3a8e1f779cfbc"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/0a04761ad2b4fb225135/visual.json": {
+      "bytes": 6909,
+      "sha256": "fed767b56e521065145ce79d898345626b588cddeb735f83304afc2a057ca156"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/0d3319dcb4e7b33edfe6/visual.json": {
+      "bytes": 5505,
+      "sha256": "9eda67341abe9418ebe21738dd13ceb6f8281a73d2099976557e8d9f622c24c0"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/0e373083d75c1c756341/visual.json": {
+      "bytes": 5537,
+      "sha256": "9686d663de022edff92dd6f09f9366d7627ba27b593d3640a0b4523ed81a01de"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/1a46199199caf51f760a/visual.json": {
+      "bytes": 4573,
+      "sha256": "42584f19c61d8c31af4d6883474589be089745f24925ee7696535a1aeec2b3db"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/1b3d254553cb8e3b06bc/visual.json": {
+      "bytes": 6900,
+      "sha256": "6738f8c8ce6611e8a8178a626a68533c101d6bb8780b1a504f0c7a735cd3cb8d"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/26924979f5da3d827cf7/visual.json": {
+      "bytes": 4566,
+      "sha256": "f63b172347a40420235e7dbac070e11b9a037bc6ab93b5a585d0d2ef0404d849"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/276b78d52ff22bd625c1/visual.json": {
+      "bytes": 4601,
+      "sha256": "454932837fc159018528477056b40c592c1b1655191d16845cfe160080163d6d"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/2a9aae11fe75bc9c3938/visual.json": {
+      "bytes": 5537,
+      "sha256": "34e0a3dd33a8b2aa9d1e0dc2f0550047b9573aae973ff7eefab67dfc925ccc8d"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/39fdf8961614be2b2886/visual.json": {
+      "bytes": 5529,
+      "sha256": "7cd348e063626e171f49abf9a1055165ad43cb0740b4d517faa87b69f6f9dd87"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/5a5cbcb3de707a4e178b/visual.json": {
+      "bytes": 6914,
+      "sha256": "b2642e1093ee15a21193ef77f3e66b67c9addc601dbb0a0de2bedfa22ac4aeaa"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/682df0c81cbb2cbc439b/visual.json": {
+      "bytes": 4646,
+      "sha256": "68d7331f8b66029ba0ab366dc72c82b210d3d7aee4239695e5af68dc41e11326"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/7552d7c5752b11fe8c80/visual.json": {
+      "bytes": 5537,
+      "sha256": "0c5c6b15dbb079b84734a605850afbc2f9b0460d5fea4c6c01971a39bd7bfab5"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/7744a3b3067f19373685/visual.json": {
+      "bytes": 4571,
+      "sha256": "1e722a16c6d02514fe57e9ed138c8b944bc0d7f5eae8409164c6875338b78769"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/8429029b133a3cb728a0/visual.json": {
+      "bytes": 5538,
+      "sha256": "129d607ccb4a3b9c14a22ecaae2cc2668bac28f512a74430a3bda883290e914b"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/86caa070be943de507c6/visual.json": {
+      "bytes": 5529,
+      "sha256": "067d7936e2609094996ed47d61f5d5138ac1477e3e60ea966e09dd9a4b18d85e"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/9692d4621d2bc58bb30e/visual.json": {
+      "bytes": 6898,
+      "sha256": "d30f3629dbc3b4f8ee2de8c8070bb505e267123cc722e58754b1a672b54ace97"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/a3708ff78350b046642d/visual.json": {
+      "bytes": 9786,
+      "sha256": "f2f6d48f36fdc72cad6c4d9909ae3da2b2c868028f620b2801bdafbc8c0d6593"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/c9bffe2c7891fb3a3adf/visual.json": {
+      "bytes": 6910,
+      "sha256": "45cfb1f034751420a02716c559133057acf3255de0290594a5b61885d8a690a6"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/e1cb34cd00ab506a7fb0/visual.json": {
+      "bytes": 6902,
+      "sha256": "7b9ff8f7244e6b935a8f00b97b0ca41ef07c5df08c50a037f062b589d1435ed9"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/edc0cb1a8b1a584469f5/visual.json": {
+      "bytes": 6904,
+      "sha256": "6c911d5bc428e2a68d27db01bfc128a6e9572668fa6dfe6431972251ecd30fb4"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/faafd79eee02a15a87cb/visual.json": {
+      "bytes": 6900,
+      "sha256": "67e3cdc9946dfeeaeecedd1f77067f14d7d9f21abc675b06c512c5cdded3e102"
+    },
+    "TradeFragility.Report/definition/pages/ce2b4c5fa0b5405cc086/visuals/fcadd395d8aa88057901/visual.json": {
+      "bytes": 6901,
+      "sha256": "f2a1442924403b9c80407253af3222b6362f89868e8bea8c9bb4bfca1de92815"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/page.json": {
+      "bytes": 20460,
+      "sha256": "daf558fd54dc34969f86c48a08c86cd0ffe71c103dded4eacef5160be251267b"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/01495631a96cc084ac54/visual.json": {
+      "bytes": 5527,
+      "sha256": "070b8892ee94212f1fbd8948bdeff04290c2d79def5581ef9e24b648741e2ce3"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/073ff085a3a55110c26b/visual.json": {
+      "bytes": 6219,
+      "sha256": "e1aa1791106d45080a0c0c930f06331dbf48f9b57b297a626c89f2b5a9f2acad"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/0a02980ccd3a2170d6e4/visual.json": {
+      "bytes": 9830,
+      "sha256": "d73bed3cb1597c918d0733443ac4fd74e5d565d4a4387dc7dd2c0dc28adb732e"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/118dcae67ba508cd64b8/visual.json": {
+      "bytes": 6901,
+      "sha256": "f5091ceaf4ba1ece144fa3287bbaea6344b6d798beddb99f669c2965ef989148"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/12bdd088b0f1fadd09fe/visual.json": {
+      "bytes": 4564,
+      "sha256": "f6f3ac606df6359282271a69d8ff7535ad1673f175781baaeec952ef67ca2754"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/2635a71b9b1fe469d27a/visual.json": {
+      "bytes": 6910,
+      "sha256": "2dced83a0efe4a261a66781830a5fa37d713ac1510531cdb73fa8badaa8416e7"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/2e2eef50b296bd6aecc3/visual.json": {
+      "bytes": 4573,
+      "sha256": "32436ad377976fcad5dfd134377924859fa073bf02abd31113102968fbf5cb8c"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/3115ce6e40a2d1d836b3/visual.json": {
+      "bytes": 5190,
+      "sha256": "231d9f3af81a0c46ca09f0898a3a248e640e3c85939902d9219dc7f3ac9fe514"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/3289189b9e69cc17fd87/visual.json": {
+      "bytes": 5537,
+      "sha256": "6fc6af2516907ec0398182183ea90792593b5aaf36e3d62ce620534245d2c20f"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/372e370311f68c5669ca/visual.json": {
+      "bytes": 9226,
+      "sha256": "72e35fcd1215194235461afded408595f506201a616c5e208e95bd9f8de81651"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/41725109a4e78d2be5c4/visual.json": {
+      "bytes": 4564,
+      "sha256": "e4c86432a6f53528b54bdd6f90f4f077292b4fcc749becf0b098ce2abcba0f79"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/41887f0cdef7b13a1a23/visual.json": {
+      "bytes": 6902,
+      "sha256": "09b0e1059fb7309844cdcace21123c89fda560c15cf866ba667ff83290647302"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/4aa68ff4268fb0f416e2/visual.json": {
+      "bytes": 6918,
+      "sha256": "c24a648a4df141cff7454c61561096a3ec6f6e3cdc11be1843c6e249c487aac8"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/5bc84e8f4a7cab67ce91/visual.json": {
+      "bytes": 5527,
+      "sha256": "04e85b3f7a9f85368bee0fa6be7d4c7e8575e7cae8977025b97bac36ec2749c8"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/5c7ad784907ee1e6a679/visual.json": {
+      "bytes": 6228,
+      "sha256": "2249b4bcd89115b93fc43558b910c723a5551ccc0a3eccd059514c8921d153a6"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/67fe15128c92b2ab94de/visual.json": {
+      "bytes": 6217,
+      "sha256": "210bfdf69b0c872a98943acd7a511e25d2bbde722677c031f6463db8d8df79e8"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/68a1577a2bb069fc9202/visual.json": {
+      "bytes": 6218,
+      "sha256": "af1c449aee4ca59223c04a484960090dd1721b05fdc40c71528d3b85ce11eb8d"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/7816532644174280dbe1/visual.json": {
+      "bytes": 4572,
+      "sha256": "8ebb2cd33aea19d76cbe15047699349e2fe2fd5b71cbe6ada6fd46985491dc55"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/7e294a3acd65e2c1dbb2/visual.json": {
+      "bytes": 6898,
+      "sha256": "63ed54fd6290bba70a12119651eb25c50fc49baff804bbd978eb5a831ab51213"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/850ebd84b743f3d546de/visual.json": {
+      "bytes": 6909,
+      "sha256": "c11aaf30bcf3cc0dad70ea8f521ebcb416a242501d0831e6bce07a341380a218"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/8c712e162b34aebc42de/visual.json": {
+      "bytes": 10080,
+      "sha256": "9b95171092f490be7e89a70423053516bf1ab5d80e9e7fdb48598fd6503d4e5e"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/8fa5cdc885187690ade7/visual.json": {
+      "bytes": 5549,
+      "sha256": "93bd2a85e38eb0511f2eb73904921afbe2fde238dc9d2d51c12b1a9c1647f10d"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/988e2922b3bd79a7b609/visual.json": {
+      "bytes": 6900,
+      "sha256": "32af1f56e283e98efaed7ba6b2b007f2a23bf08155b207247588fbfeb3647795"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/9894065be0d1f663cce3/visual.json": {
+      "bytes": 6715,
+      "sha256": "4f520b7bde5afc362bbf99ab0f67bf53bedb0055457829ea316011311308dc9e"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/aadf74a99e9f1c33cfe5/visual.json": {
+      "bytes": 5025,
+      "sha256": "5daf91c6bc15a424c2c90367018d40dd6ee4ecdcf35e82dd629b71d8838f082a"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/c01f610198b7f22acb58/visual.json": {
+      "bytes": 5531,
+      "sha256": "8c1fb7cdcbe72e32805e9e222aa444040333ab10a3c7f366d20ee57593961b6b"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/c160d90df32847e560ab/visual.json": {
+      "bytes": 4565,
+      "sha256": "d131b28f18485258d882047bc488330bce8c384741720916e0223b49051517d4"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/c2706defc5175d3132df/visual.json": {
+      "bytes": 5013,
+      "sha256": "0ed60b0d777de422b24cc2c11b68fd2db50714be23943fdae2cf02b339f48fbc"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/cae73c364033256e3c73/visual.json": {
+      "bytes": 8965,
+      "sha256": "681feb0164c8bcb0a03ed932bccf51f5ebfdc6c225ec1a18fff9218d8d3ff3a5"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/d02e5f784732ce06391e/visual.json": {
+      "bytes": 4571,
+      "sha256": "db0dc9a4187d4195b0e903211d5456dafc086c1290553dd5b9ce3670116169cf"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/d892c05b4238465de3ed/visual.json": {
+      "bytes": 4565,
+      "sha256": "a31ae61625121f7c9de476a2058210035cb92ad40959aeb26232627f43adb036"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/ed7dc68f5b1808764184/visual.json": {
+      "bytes": 6904,
+      "sha256": "eb3a94bd9f7033b5c9bed001c9e1e4fa8f424d0ed6d7535941b386427209f9b3"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/ee775268c0c8f4c4e35b/visual.json": {
+      "bytes": 4585,
+      "sha256": "32e126608e19426be5fdde5dec26dc9277b11e21836948a37ba534a56de95f15"
+    },
+    "TradeFragility.Report/definition/pages/e717b957e1bba1249fd4/visuals/fdac09565912b2b5b0b2/visual.json": {
+      "bytes": 6900,
+      "sha256": "cd4be3901c94238bef4d89b0a45a2a7373ac87f998d605454c386f6640f63f86"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/page.json": {
+      "bytes": 17603,
+      "sha256": "f12401f2d4760df149b10048713b43adea3d3b6e48a9e044a8f371ee75bc21b6"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/0510c85a7114d228b454/visual.json": {
+      "bytes": 4560,
+      "sha256": "5266458c45ce7a3d1e3777d90305b043520d58248b3b9feae2720adf1616e200"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/09d0a03b548426f50c6a/visual.json": {
+      "bytes": 6016,
+      "sha256": "bd7d410383df6d160187da136d4dc118bd9b63b6e503aec66e162210bc5f394e"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/0b0a692d5b0167254464/visual.json": {
+      "bytes": 4585,
+      "sha256": "75c8de14df911963c42a1e918660cdb83833bf6b081deb7c35769d943d0dbb3b"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/106152ee729295f7eed8/visual.json": {
+      "bytes": 6898,
+      "sha256": "5c06ef0cd898c6d1ceec13c1968698fab493e0e17178862f2fcc4ae692b4aede"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/1082fa04d2bea8586c0e/visual.json": {
+      "bytes": 5515,
+      "sha256": "390039257bbcede25fd26cdd9788526438baf9cb92ca7d1cd44d10fc237b74f7"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/1163113e10c18e9e931b/visual.json": {
+      "bytes": 9665,
+      "sha256": "64c5289aef96aef3e9358ba47af74728d2939c162643523050bc181f2acb38d0"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/12a75f5b4add6b1dc8b5/visual.json": {
+      "bytes": 5020,
+      "sha256": "cd634771003bd1c02428bab1c67474f939a62ddf83f91f90b858d647575502a6"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/25670435b40c07b6fcf0/visual.json": {
+      "bytes": 6910,
+      "sha256": "d9156185e66769162899ce0958a3e4e2cc2a0a39c30dc6a4fd2ae890cb7527f3"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/35048fe0313a69009d22/visual.json": {
+      "bytes": 5540,
+      "sha256": "9224b7f6257d42b9ccbe296149610abe799305bc0863868317e6ec59215f25a5"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/3bfcfc8df44fd289cdb9/visual.json": {
+      "bytes": 6217,
+      "sha256": "c50b6abd52aee35984436c1cb4e15ce529c9a3756e636e78f25be91b0bfb6073"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/3e03b8b12600193799ed/visual.json": {
+      "bytes": 4561,
+      "sha256": "fa11286bbcb445a2cedf5bd98b656906cd0ca04d998f203f9bb34f95f24b5cc4"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/4d6532a734e7e7596d56/visual.json": {
+      "bytes": 6900,
+      "sha256": "7ffc6e9d6c47571e4330f90e7e46acdf3f990aa51a6531009cf64b7c5e525065"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/59d09199b04b1e15e82c/visual.json": {
+      "bytes": 5521,
+      "sha256": "4a1e2c539e86260e98c951d2c90a256a53dc4c5ccd4e1764133b195719e140e1"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/6487c59d11c23d9e73f2/visual.json": {
+      "bytes": 4564,
+      "sha256": "f2e6fcf742a687ee6db052cad9327601de6833c03b867f2b2d0693c726875f7c"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/7803f600db982ccf2d34/visual.json": {
+      "bytes": 4572,
+      "sha256": "819c8db278f191521dcb298eb78f9b16614f4fa9099584712f0d5b88f87e07bb"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/795a90137b6a218ef150/visual.json": {
+      "bytes": 6904,
+      "sha256": "a296d82ba9f6cf997517ecde9e90f16c58b56a57fe43f9e465a3d370df7c5665"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/7d89c1dab2c91b007b77/visual.json": {
+      "bytes": 9794,
+      "sha256": "863f90510d576883314b39bcb8e6b5706828478593a2a6552e1d0b2826052ddd"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/82ea16594778ea5cb15d/visual.json": {
+      "bytes": 6909,
+      "sha256": "2e733d59581031f2a2f9c13d4a7ba344b2e6704d9d0008766ff7183cba7c2de7"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/8e683f0a63466b6f43c7/visual.json": {
+      "bytes": 4561,
+      "sha256": "31e379dab33a26eab38fafbebe6150ea6c4cb146547ca41b6b67b0319770e151"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/8ea9ada1a98283497f1a/visual.json": {
+      "bytes": 5543,
+      "sha256": "14507a0889b038b5805a32895779405fdd707f55f8926d7e7266e331f552bb78"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/8f384bd4cdbb7019ab6a/visual.json": {
+      "bytes": 5163,
+      "sha256": "2b38412f3c7266b450ea210139b3d32ee25b8c2c37d9d2fbc38222574337a8f6"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/9aed4a5ecfd5bb9cacdb/visual.json": {
+      "bytes": 10374,
+      "sha256": "57e49d0d0de357edce3ef6b7e3d1b910ad96b132087306f333046cbc84c52e03"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/a05e4de6837ab9e67ec6/visual.json": {
+      "bytes": 6901,
+      "sha256": "2a8cb35bc9cdeee06082a8e7c8f2e1ae81584d8a8e7140ae3ac164313c43f9e7"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/b83b9552637dd5c8508f/visual.json": {
+      "bytes": 5512,
+      "sha256": "0c941ca996d2f14517df01c2578c7772d87fc4ba6e7d0835cce6de667b0e8914"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/c39c9f2e70b6b500d0c9/visual.json": {
+      "bytes": 6900,
+      "sha256": "bafdb8629e06b211a3f3765898007436ac4d7166eab436acb316d24ebaef62ff"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/c5b86f607e68214521fe/visual.json": {
+      "bytes": 6215,
+      "sha256": "8e519d914fe6915062ff5e31d9b59d6740afa915edb393dfc32f060f2aa6f45d"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/ca8284edafd31d14cf37/visual.json": {
+      "bytes": 6902,
+      "sha256": "4f88e35c382b3d30a9eefffeab602514bdbd9ca39f6643139cf7dfd5347f1f20"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/cf76162907340325deb4/visual.json": {
+      "bytes": 4568,
+      "sha256": "6fa56df257330e57b8fd59ca5e453e86545bca864dbfb97fb6cb986d28f10da5"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/e8190e9315214d9b44ed/visual.json": {
+      "bytes": 6198,
+      "sha256": "270feddb0e3c98f2651caf6c342ecde8923ed77c84474d65dbda4bca3a3741c3"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/e91ab81eec4ed67853c6/visual.json": {
+      "bytes": 6715,
+      "sha256": "737de7a910e510eccdfd6dd658f2b8637bbb22443c40a8595b4354d18f861c89"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/f6396c67b3d5862a2f04/visual.json": {
+      "bytes": 5530,
+      "sha256": "a1177411270f44a0aa63b90440d2087dda508b20ef7d419cb1ae2a34160eb513"
+    },
+    "TradeFragility.Report/definition/pages/eadc296a10176b0569d0/visuals/fe85a6b6d93489158a83/visual.json": {
+      "bytes": 4564,
+      "sha256": "e8eadc5248a04c8420fd58e61059e66288bce90dacacc7b2dc06030dd69a7fd1"
+    },
+    "TradeFragility.Report/definition/pages/pages.json": {
+      "bytes": 695,
+      "sha256": "ab583ce81eed08dcfb7b40f3cd1337279f54c933af69a5b3c3d2a2b4127c82f6"
+    },
+    "TradeFragility.Report/definition/report.json": {
+      "bytes": 4174,
+      "sha256": "556d43375e348cfa3f05e633944df6f1b2bd4966937e92682c7e92c5fc6b773a"
+    },
+    "TradeFragility.Report/definition/version.json": {
+      "bytes": 152,
+      "sha256": "c8bdd966a85f1eaab4312d2096b6d7b508243e4d7bc5a4d25af3cfcb1056a4e7"
+    },
+    "TradeFragility.Report/definition.pbir": {
+      "bytes": 121,
+      "sha256": "1e2068939f0eea2854d4151dc094cdf17167d6828950f17be11dd301759f2535"
+    },
+    "TradeFragility.SemanticModel/.platform": {
+      "bytes": 306,
+      "sha256": "b830c22f1c7825170395d9a504c7ed6e5ec3cf4789c91602eaa2c79619050764"
+    },
+    "TradeFragility.SemanticModel/definition/database.tmdl": {
+      "bytes": 39,
+      "sha256": "822c914b643bca32bb20abd8a762df8204a1b9ef02acc2bc7348727f6699cb96"
+    },
+    "TradeFragility.SemanticModel/definition/expressions.tmdl": {
+      "bytes": 211,
+      "sha256": "8a8999b6f32fc3ef0abd37d04647c95203a5612c978221dde5f72be005bda0a3"
+    },
+    "TradeFragility.SemanticModel/definition/model.tmdl": {
+      "bytes": 1573,
+      "sha256": "8981df7b9626c6c1627f6e3e374bd168538c2da1fb438301bc94808079f86e44"
+    },
+    "TradeFragility.SemanticModel/definition/relationships.tmdl": {
+      "bytes": 615,
+      "sha256": "fa204146703d4d1b38e7f8910a780199d23475fad49b893e2917344ff75eaac6"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Annual.tmdl": {
+      "bytes": 8340,
+      "sha256": "3d97a863a7027dd5a2a8ef1f445c4c3891b7039d8ad436a386d6f786690dbb1e"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Chapter.tmdl": {
+      "bytes": 2918,
+      "sha256": "dafbf212417e2f56865fe2a104358f93deb207f7f628ec9f463e5dd6bf5db676"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ClaimControls.tmdl": {
+      "bytes": 1546,
+      "sha256": "18d95f5785fa90fe40e5f449809c0c7d63051de3444f04fe730cbf37f197c731"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Concentration.tmdl": {
+      "bytes": 27516,
+      "sha256": "6b09ee734a85165870ad1ae47d7187034e812660c77aa38eaffb734d66ab1503"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Decomposition.tmdl": {
+      "bytes": 5677,
+      "sha256": "47faacc48a7c3abb7fce46ea96f4a9e47b22534bd788ba3ec089edc1dafcbdb8"
+    },
+    "TradeFragility.SemanticModel/definition/tables/DecompositionComponents.tmdl": {
+      "bytes": 1838,
+      "sha256": "283e904f37e130c4d4890609e2c6717896fb75cc8a11d626b16fdc420600a4ff"
+    },
+    "TradeFragility.SemanticModel/definition/tables/DimChapter.tmdl": {
+      "bytes": 763,
+      "sha256": "41d0dd8273114c78518921f084da2684f3216d55595bfe123d050befd79ab73f"
+    },
+    "TradeFragility.SemanticModel/definition/tables/DimYear.tmdl": {
+      "bytes": 594,
+      "sha256": "4c7ebea81e93ddb7a6bec0e7926ea514eb11d8af5e5f55502ef58c626faaaf0d"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Direction.tmdl": {
+      "bytes": 615,
+      "sha256": "c3901aae5d93852d7004fb91073215e20d7681a9e18d8291aa2e799729df3511"
+    },
+    "TradeFragility.SemanticModel/definition/tables/EconOutcome.tmdl": {
+      "bytes": 615,
+      "sha256": "8fa43023eaec493ba9561391276deefd5ac26920021bc4a5549e9b995a09cabd"
+    },
+    "TradeFragility.SemanticModel/definition/tables/EconProfiles.tmdl": {
+      "bytes": 6659,
+      "sha256": "93f323ccfde6c005faddc23af8916b521836c5b3ed920138986f18c32a4e9845"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Economic.tmdl": {
+      "bytes": 7775,
+      "sha256": "418788dad1427e3ad15dd73de7c0d26eecbaee75b01aada3bb4505c50166ac32"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ExposureDecisions.tmdl": {
+      "bytes": 1563,
+      "sha256": "ef1e5ae3775781e543d469658a6eebea4e49168ec7519f42f7015a1ebaef6347"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ExposureMix.tmdl": {
+      "bytes": 6477,
+      "sha256": "0854eb5b50f7fdfe14223cb9957a0bd0806e7436b351eea1e2757fdb2ea4e3a1"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Focal.tmdl": {
+      "bytes": 748,
+      "sha256": "6f1d4332ff3a2375f6ce5c9782d059e366fb47ede6efc3a4059ce18004ddd386"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ForecastAggregate.tmdl": {
+      "bytes": 10785,
+      "sha256": "d6260b0b7c54c30aeef5092403781907966def23342559ee6538d1fed130ed8b"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ForecastAnnual.tmdl": {
+      "bytes": 3639,
+      "sha256": "f8462bb32977cbbbe6e899a1452e4656d64c5efe40893b7aff33615b0ae32b87"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ForecastDecisions.tmdl": {
+      "bytes": 5810,
+      "sha256": "e303ce59b9f124b09de20597e75248958c7b38df8ba02c64f98ca355c35f9476"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ForecastProtocol.tmdl": {
+      "bytes": 633,
+      "sha256": "f64ed980c6a42fbcea7a5f434d950ac4037aa485088172ff6c4e64048e8cb091"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ForecastSensitivity.tmdl": {
+      "bytes": 7803,
+      "sha256": "6107b14382854ac1c0ca3c33ba2ed2850bb27a40be140366bb06dee782feb539"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ForecastTarget.tmdl": {
+      "bytes": 621,
+      "sha256": "ee5f8ac39e04aad9b661c3a2583001375dad287a6699d4a366ee6376e45e2fdc"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ForecastWeight.tmdl": {
+      "bytes": 621,
+      "sha256": "48204de12543d4c24d881f4f69df06e0f25c209cb8b81d0cbbf702c3468049cb"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Geo.tmdl": {
+      "bytes": 4506,
+      "sha256": "e8a8fa08686e2fa056c8de2e6a60afade786322fe2e56acbc88839c80c364bd3"
+    },
+    "TradeFragility.SemanticModel/definition/tables/GrainChoice.tmdl": {
+      "bytes": 609,
+      "sha256": "d2093ce4ea3dcbe5f3060f228a746a7cf7a034ecd5a32b69a1ba68a8cf773cc3"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Pair.tmdl": {
+      "bytes": 13257,
+      "sha256": "5fa3119404e0ec3fa443bd42a0ad946fdadb5412aa4d5c2e7f850acfcde3c491"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Partner.tmdl": {
+      "bytes": 754,
+      "sha256": "8a62d9aab1141e1d7268da565e6d3caa7d4977b1ff8e701e3b3d22356f5dccb7"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ProductChoice.tmdl": {
+      "bytes": 615,
+      "sha256": "0a766edc27e9d29cfa2774af1de899572ce09a96926f266150c22c39dea94062"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ProductExposure.tmdl": {
+      "bytes": 8366,
+      "sha256": "0cf9da423bb17bf98aec709084ab31ffa4dadb3561babb66d556ef19a4db4d42"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ProductNames.tmdl": {
+      "bytes": 2410,
+      "sha256": "cf03d7cd3c79933436355cc7042bfb0deab8fefff14090c05d28c8e0aa5a4b3e"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ProfileChoice.tmdl": {
+      "bytes": 630,
+      "sha256": "fcb0f9c20c7633b49803dde34fc378d7c0be902fa27380c66a8e43059c386dd5"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Qualifications.tmdl": {
+      "bytes": 3724,
+      "sha256": "3b7afefdd39ff2934266b7c697f396686df22e37cc02566a42f35a3050bedf9d"
+    },
+    "TradeFragility.SemanticModel/definition/tables/ScopeChoice.tmdl": {
+      "bytes": 609,
+      "sha256": "9abc11382bead7c50e4291b6a06aea606c0b73575878c00df06d57437f2595fb"
+    },
+    "TradeFragility.SemanticModel/definition/tables/SkillLens.tmdl": {
+      "bytes": 688,
+      "sha256": "e5c26a7c47804b1a876576915fd01c7ddcf44e3b2daee686810b6db78783da4c"
+    },
+    "TradeFragility.SemanticModel/definition/tables/Structural.tmdl": {
+      "bytes": 7867,
+      "sha256": "698a8c78b27aeb2cda99d72276742586aa038f6240b3339776e1858738db1372"
+    },
+    "TradeFragility.SemanticModel/definition.pbism": {
+      "bytes": 43,
+      "sha256": "ed99ec078efd2ff27fc1c65cc97902138d7d3c438acdb7770ae37dc71c7f06c8"
+    },
+    "TradeFragility.pbip": {
+      "bytes": 174,
+      "sha256": "41bafba618874cfd7fd91ee531234499273582e5eb1857bd362ef321f6eb32a7"
+    },
+    "dashboard_data/Annual.csv": {
+      "bytes": 2008,
+      "sha256": "d2c736ee53fe0670099845a4435a017230960045aa395f7211fab6fc4d4abef9"
+    },
+    "dashboard_data/Chapter.csv": {
+      "bytes": 153591,
+      "sha256": "2ad314cbe29e7e00f12f70bdb8285845070b07eb9233f83ce6128115bf1e1432"
+    },
+    "dashboard_data/ClaimControls.csv": {
+      "bytes": 20365,
+      "sha256": "c6d20a71ccc5b83d063efd44467783a7b922e99ade6eb7088f34e11a7cca110e"
+    },
+    "dashboard_data/Concentration.csv": {
+      "bytes": 6081512,
+      "sha256": "19ecf5bc581ff3533d54001f2fabd262f1eb509f0aac40a4f5ebaa395f5b5858"
+    },
+    "dashboard_data/Decomposition.csv": {
+      "bytes": 7475,
+      "sha256": "3d8f384ba1554318b2aad1d7898f5c7c60dee0dd0f33c2585ec631b5ba3cc590"
+    },
+    "dashboard_data/DecompositionComponents.csv": {
+      "bytes": 11338,
+      "sha256": "fc84c5544e9530f1d8c9bb20bde215bfd24cda7723adf2820f91c63247b08920"
+    },
+    "dashboard_data/DimChapter.csv": {
+      "bytes": 2863,
+      "sha256": "0982245a8a30f5945d1a4f5187cfc6618fb333290eed8c6674f9ab1bac5b5335"
+    },
+    "dashboard_data/DimYear.csv": {
+      "bytes": 155,
+      "sha256": "6f2c5168e8f999481ee789549c7e54745f70b00bc062589c5467333de4f71d53"
+    },
+    "dashboard_data/Direction.csv": {
+      "bytes": 24,
+      "sha256": "c411a048e591fa3edb4608caa1fe4ef30595dcf98309f7716d0a6d6a017c7eda"
+    },
+    "dashboard_data/EconOutcome.csv": {
+      "bytes": 105,
+      "sha256": "fc147a103c9d8cb5ab0ef03bfb6fb9bf84fcef6d99ee51d1d6d2c2e601dcdd40"
+    },
+    "dashboard_data/EconProfiles.csv": {
+      "bytes": 1021544,
+      "sha256": "3ac3f0e08c26796d78c22605fe1013566f2b5563335b5494f1f3df1a8f068f73"
+    },
+    "dashboard_data/Economic.csv": {
+      "bytes": 16779,
+      "sha256": "8fb105e9e3a3eb096a00c30837ce6e86d75b050c4361a84716ab714306e11545"
+    },
+    "dashboard_data/ExposureDecisions.csv": {
+      "bytes": 520,
+      "sha256": "01ce6cb1380fbd604b4f7a28b91fbc3fe6a81e2f56958900852b90da1b6bb327"
+    },
+    "dashboard_data/ExposureMix.csv": {
+      "bytes": 18996,
+      "sha256": "d3f65f350df16e0e460bf33358e500d6300d52f947f225ae887311f49b84396e"
+    },
+    "dashboard_data/Focal.csv": {
+      "bytes": 4902,
+      "sha256": "bd6f7f70b480e3098778939a63c4b6049b265c446659821f872c9bab6a1a04b2"
+    },
+    "dashboard_data/ForecastAggregate.csv": {
+      "bytes": 22299,
+      "sha256": "46eb06bb8ea1769b5b43bf6bba6a56934b1ffb5487746b82e9db08885adae9e1"
+    },
+    "dashboard_data/ForecastAnnual.csv": {
+      "bytes": 135619,
+      "sha256": "c27e3cc9b44436fb11c48cdc293a8b9111674e2daee893924045a9916566ffd9"
+    },
+    "dashboard_data/ForecastDecisions.csv": {
+      "bytes": 19463,
+      "sha256": "05a97d73172e80caa865f4906b111fec70b253d3f4877506bea825e913014e9e"
+    },
+    "dashboard_data/ForecastProtocol.csv": {
+      "bytes": 72,
+      "sha256": "991a22663b48f214e57066f65f6eed00953d661bbc286a9ce8f315de959736d7"
+    },
+    "dashboard_data/ForecastSensitivity.csv": {
+      "bytes": 641245,
+      "sha256": "fcc628845776e72eaa00c303e3062f698ae824716c0cb76cdec5edad39e54069"
+    },
+    "dashboard_data/ForecastTarget.csv": {
+      "bytes": 33,
+      "sha256": "65ec4aab3c5328c14defb3c85a2b6c01ee8ba6a607859c53024d4afce72f396c"
+    },
+    "dashboard_data/ForecastWeight.csv": {
+      "bytes": 33,
+      "sha256": "93ac552b5007fe7ec2690c5e377b38c1118786a7f7b9e8d6ef6d8e150beabc0c"
+    },
+    "dashboard_data/Geo.csv": {
+      "bytes": 1026221,
+      "sha256": "016feee936f6a597a5bfc19c86a58ddb6784d34c7a6c9bf37c467ce9e5409a9f"
+    },
+    "dashboard_data/GrainChoice.csv": {
+      "bytes": 24,
+      "sha256": "1a3282b869b8521cd2d6c408e0afc3ac4b0442dec49802fb726c12f1a39e0063"
+    },
+    "dashboard_data/Pair.csv": {
+      "bytes": 24433734,
+      "sha256": "11de5f02016e0fd6d6d43a8a787592f24b081a479e5984bd96e8f6ac1a996dba"
+    },
+    "dashboard_data/Partner.csv": {
+      "bytes": 4902,
+      "sha256": "bd6f7f70b480e3098778939a63c4b6049b265c446659821f872c9bab6a1a04b2"
+    },
+    "dashboard_data/ProductChoice.csv": {
+      "bytes": 290088,
+      "sha256": "7ccf5039d40bfb11dac4b92c32d3fa7793b3eb12c7ec0b00bbdc95462151d936"
+    },
+    "dashboard_data/ProductExposure.csv": {
+      "bytes": 24721714,
+      "sha256": "e1fc79a5d9956ed6cd0e6e6f671df7b4aead44ac51fe54daf202e60d5b12d08c"
+    },
+    "dashboard_data/ProductNames.csv": {
+      "bytes": 1049304,
+      "sha256": "9651fe375f08a73e9cfcb2a357063390a653c490a2ffff1b8c486695fea1eb6c"
+    },
+    "dashboard_data/ProfileChoice.csv": {
+      "bytes": 50,
+      "sha256": "06f9dbf001f3c9f01d85082d970e4af7c70f4b9b15c58ad653984964ef26c9c0"
+    },
+    "dashboard_data/Qualifications.csv": {
+      "bytes": 4983,
+      "sha256": "2aeacec20ee7b5e5ba6a074fd6ec70c0b34b1922a862507e3a9db0240e00ae93"
+    },
+    "dashboard_data/ScopeChoice.csv": {
+      "bytes": 78,
+      "sha256": "9231887a49c707600fdea0038194894010133795d1021be3b0689bfa60a8b6b9"
+    },
+    "dashboard_data/SkillLens.csv": {
+      "bytes": 122,
+      "sha256": "a5947fad9a7b3d30ea412bcc0aa1cb52fa99676e2e279bf6344a0774cd1997bd"
+    },
+    "dashboard_data/Structural.csv": {
+      "bytes": 120737,
+      "sha256": "8d3af7901ed1aad2752e83032fbc62bf4ad9bcb07719cb7bcf046caf86fac60a"
+    },
+    "design_assets/bars.png": {
+      "bytes": 285,
+      "sha256": "af85220ff3069f2fa39ee4de259c5bc169571d5505ea63b46e95f4a6460c4183"
+    },
+    "design_assets/bars.svg": {
+      "bytes": 252,
+      "sha256": "b427b87a56733e3585dfdca14301736dfdfb2645ee4fc7daaa41374c3a0b1930"
+    },
+    "design_assets/book.png": {
+      "bytes": 505,
+      "sha256": "55a235fefeec951fba2647086c6ad22e4121699116576bd1c28f36e31bd11a12"
+    },
+    "design_assets/book.svg": {
+      "bytes": 234,
+      "sha256": "95a8abceca3dc64651099cf6b2ca0bd8af2740663b15f66be60f1bd34f7f47b2"
+    },
+    "design_assets/clock.png": {
+      "bytes": 668,
+      "sha256": "a597a6bc465c310e4a78b5dfe88e57dacc7f8e90f36708f0d76d1eb7fe3c0221"
+    },
+    "design_assets/clock.svg": {
+      "bytes": 250,
+      "sha256": "7362ebe3e4c685b9d5bd6314d545ee3720253b29ac20850afeb625d60f59c51a"
+    },
+    "design_assets/compare.png": {
+      "bytes": 275,
+      "sha256": "901cc517c5cc8337ac0120d261a815231ac2c2cbfc3ed161362a6f635b9dfb8b"
+    },
+    "design_assets/compare.svg": {
+      "bytes": 251,
+      "sha256": "a3d6e1bbe7f345282311357b2c98ee84a9dbd914e2213f73cfa2cfc145b4abc9"
+    },
+    "design_assets/database.png": {
+      "bytes": 610,
+      "sha256": "b7f3e6a27d27bf84a4f771f8d5b73b8adbf6b7065b8b4be239599be830cf523e"
+    },
+    "design_assets/database.svg": {
+      "bytes": 291,
+      "sha256": "f8f20ca6b038d2b917f113c04d245d8898e113fc7e83a0a23e5ea2606519eb74"
+    },
+    "design_assets/design_tokens.json": {
+      "bytes": 274,
+      "sha256": "f383fce61bf116adbfe2add81b2dd6d7a01e846dcd6592fe7d899a62161fb181"
+    },
+    "design_assets/flow.png": {
+      "bytes": 388,
+      "sha256": "2d25f965c959dbc34ed2ef192b1c9b6210e65ee770a382897a9e90ff5c4dc4bc"
+    },
+    "design_assets/flow.svg": {
+      "bytes": 221,
+      "sha256": "216f3bd112bd1c24bb7d7b862afe2359ff1030c40909239628ea7c4da6ccf2b6"
+    },
+    "design_assets/globe.png": {
+      "bytes": 721,
+      "sha256": "31a4ec854cb83ee0d5add4ffbeed30f69a073de981ac05d8f6e12677cc728afd"
+    },
+    "design_assets/globe.svg": {
+      "bytes": 293,
+      "sha256": "cffba960b7f9c6975fc2f2d4d85b6a7739195844c486ccb22dcc00570e9abfc7"
+    },
+    "design_assets/layers.png": {
+      "bytes": 672,
+      "sha256": "e6bed8d7e0b6b26952b976a84dcf28b19904ee85247319da15cfc8f7644bc618"
+    },
+    "design_assets/layers.svg": {
+      "bytes": 267,
+      "sha256": "f9a4efda8faa5299dd3ab3dbfe3a9c5762892af25272e5614525bd14d42f886d"
+    },
+    "design_assets/network.png": {
+      "bytes": 641,
+      "sha256": "2a1baec68b698cf82e0d898abcad0e04d81e183554863876c9cd50d7a6e41e6f"
+    },
+    "design_assets/network.svg": {
+      "bytes": 253,
+      "sha256": "721bb8f537e84130bfb2821440a77903de8a4b17324790f483d596e9cbe51630"
+    },
+    "design_assets/shield.png": {
+      "bytes": 755,
+      "sha256": "e16c2828608026a65447b528355ef19fe46ed412825e16e0eb6e789ff96ad46b"
+    },
+    "design_assets/shield.svg": {
+      "bytes": 243,
+      "sha256": "89faee815d931d4301558713696df29cbd7a5e23367652f5801aa13ba8833806"
+    },
+    "design_assets/target.png": {
+      "bytes": 808,
+      "sha256": "9011fface03eef683018821e00985d9a5a37a60756e0fd13e5ea88e2470afd22"
+    },
+    "design_assets/target.svg": {
+      "bytes": 296,
+      "sha256": "dc4d900bebcde5cc2dfa54416e6655b1e1a922bc75a380ae9f84b0eed6d2ed51"
+    },
+    "design_assets/trend.png": {
+      "bytes": 557,
+      "sha256": "7935e54b2d99981fed9490ac5c04aa15b9e858df554b0c807e6b7f1134ce81a9"
+    },
+    "design_assets/trend.svg": {
+      "bytes": 229,
+      "sha256": "e38575e299bafe3f77a6397b63eb48f4b2e0d7fd4c54782b48194ce67756f0f0"
+    },
+    "generator/build_complete.py": {
+      "bytes": 54330,
+      "sha256": "f561e3357eb851f458d44bbf5339ee16d65e4119746ca3c97555d6f696fd30fd"
+    },
+    "generator/build_complete_v2.py": {
+      "bytes": 38035,
+      "sha256": "225cea1fbfd1670ac1950e8e539016f2c77aa68ceaacc39e99541c8d6a78d85b"
+    },
+    "generator/build_complete_v3.py": {
+      "bytes": 23115,
+      "sha256": "0e77adfd523f143ec707f1c5eae529d6ceceb2980e6b8bc671bef7ab0d08893c"
+    },
+    "generator/build_complete_v4.py": {
+      "bytes": 37480,
+      "sha256": "9141643d7b8d1908dfe892b69d6daa09e976cdedae06d755968ba184e99061c9"
+    },
+    "generator/build_complete_v5.py": {
+      "bytes": 52533,
+      "sha256": "7be265a02e4e3378dd210f1a77a25490f56289a40339459b13a5782e88450f18"
+    },
+    "generator/build_trade_pbi.py": {
+      "bytes": 51440,
+      "sha256": "2b531dcfa94addfbac8c0def4af65564dd2a0df6e0f72128f91a84377edc7e5d"
+    },
+    "generator/build_v6.py": {
+      "bytes": 28542,
+      "sha256": "8140628ac570e14103719df8460a3a60fade4541f1ed33db5cf93fc0261b60bd"
+    },
+    "generator/build_v61.py": {
+      "bytes": 20056,
+      "sha256": "e09e802e81166eab1a7bf1884ce530129755cc8128adaf2e19903db96565613c"
+    },
+    "generator/package_r3.py": {
+      "bytes": 1693,
+      "sha256": "26ed3104e438f33381097ddbf7497c06999ef8ce0a6c8299cc769776d5e2a29e"
+    },
+    "optional_deneb/README.md": {
+      "bytes": 2952,
+      "sha256": "6e970bb1ff37015ff3d0a3a686d87a15c3d0878a7d8de96b91671031c5196ba5"
+    },
+    "optional_deneb/accounting_waterfall.vl.json": {
+      "bytes": 2264,
+      "sha256": "f1a0c87451146f6ec68ffcfd27326084f11397334d48963eabe031ef3b0733aa"
+    },
+    "optional_deneb/benchmark_highlight.vl.json": {
+      "bytes": 2533,
+      "sha256": "3bf75e879898139e14a2f4be5530dbed3d3123472c3a45d8c8dfbbb42d04c10a"
+    },
+    "optional_deneb/bilateral_radial.vega.json": {
+      "bytes": 4233,
+      "sha256": "12ce765b0cee7db20da916496b61ec585fc501c45775247cc228814f94fc3f99"
+    },
+    "optional_deneb/concentration_equality.vl.json": {
+      "bytes": 2606,
+      "sha256": "7e5153080c813f2c91812dc3280c1d7ffb40b034db91f3ab8168df0170e39e2c"
+    },
+    "optional_deneb/forecast_diverging.vl.json": {
+      "bytes": 1429,
+      "sha256": "174b8fcbfe1e8b9de40be6d05afba7431a5f3215d946b29752f56f68c4e67bae"
+    },
+    "optional_deneb/pilot_registry.json": {
+      "bytes": 1337,
+      "sha256": "6929f207e12b6b1f8a8610a9d5a4f77f33e6c055848882748b3f5ab1d89e2826"
+    },
+    "optional_deneb/pilot_visuals/22f177cf70f2ab5ce386.json": {
+      "bytes": 8663,
+      "sha256": "d5c9a2d6759c458c19ea5bfaaa9d0166aa9a78d5b8128e18816e53d8b69ef7d1"
+    },
+    "optional_deneb/pilot_visuals/7998cd190380aefb963e.json": {
+      "bytes": 6987,
+      "sha256": "3828b9164ebae2620ebd3d18c2c53d7bff3ef1c90aba097e0d8fd487e32d3468"
+    },
+    "optional_deneb/pilot_visuals/cae73c364033256e3c73.json": {
+      "bytes": 7646,
+      "sha256": "33a1633d212e9847c8465cca3fc905ae10619a49690eb3b6eeef214d2424254a"
+    },
+    "optional_deneb/pilot_visuals/e725f8ad61d8f81c2fd8.json": {
+      "bytes": 7574,
+      "sha256": "9e7c2b06da3eaa4062038e4a954a41c00571e86fddd994e871cbd1112d16b385"
+    },
+    "optional_deneb/pilot_visuals/f3a6f6b5ff0d570a589e.json": {
+      "bytes": 8486,
+      "sha256": "7bb9444b81a1c1b03f254305f810cb1a2d5f83aef94a6d8d9482561b934074b6"
+    },
+    "optional_deneb/pilot_visuals/fae38b654c33bbcf5675.json": {
+      "bytes": 7931,
+      "sha256": "ea6d36891c579dd980cab81a78b88fa8196d714888168e5b2074ad69959f7c42"
+    },
+    "optional_deneb/prepare_deneb_pilot.py": {
+      "bytes": 3693,
+      "sha256": "f1533859d59623de15c8b12177057b4b02de01bad1072bdb1fcebfc20a0ce2ea"
+    },
+    "optional_deneb/structural_dumbbell.vl.json": {
+      "bytes": 2361,
+      "sha256": "f720ee8ae48ebf64f54cb6c06e891668a5e9f90f3bb119ff11f7c3f6f11f9a03"
+    },
+    "v61_fallback/1db11d8fa60ecb6cca73/9853bc5a70bba4ac2ac0/visual.json": {
+      "bytes": 12025,
+      "sha256": "5509bd9ed37e7724e2ba74998f66ac30014cd1bca6e52551e09eb6707b1db8a1"
+    },
+    "v61_fallback/1db11d8fa60ecb6cca73/e725f8ad61d8f81c2fd8/visual.json": {
+      "bytes": 8284,
+      "sha256": "4126ee0602762c0016c22c05f101353b856d0538a7b1adbb6e7fd0cab54462bc"
+    },
+    "v61_fallback/1db11d8fa60ecb6cca73/fae38b654c33bbcf5675/visual.json": {
+      "bytes": 9147,
+      "sha256": "060d8d32761ffce070b25f7153b7024086d42c2dcf22e22e7420f193ae804a84"
+    },
+    "v61_fallback/2471c7df2ab055ca2b91/194990bde84d8844622e/visual.json": {
+      "bytes": 7592,
+      "sha256": "a6904bfe356e248435f0cbe2123527c8fbc00ddc592401314780341f2132a2e4"
+    },
+    "v61_fallback/2471c7df2ab055ca2b91/22f177cf70f2ab5ce386/visual.json": {
+      "bytes": 15731,
+      "sha256": "30f4f4f3fadc74c465ed6c3e6e446320c36ce7391d1de3c4f5cef9cb136bc705"
+    },
+    "v61_fallback/2471c7df2ab055ca2b91/785422a5d2e27fdee706/visual.json": {
+      "bytes": 9324,
+      "sha256": "ccbda65d5d7b1f76a82c4d83116ea9c9f89774e019475738f7a5c49230aaa3bf"
+    },
+    "v61_fallback/32ba71c591744a1f2467/1fdd2c5be44b0f0fc560/visual.json": {
+      "bytes": 8829,
+      "sha256": "5540e588a022fbe1385bcee2365f74ae7dc45feb81f7462e715d3e154196b746"
+    },
+    "v61_fallback/32ba71c591744a1f2467/39a2d08fd804c57a8c1b/visual.json": {
+      "bytes": 9300,
+      "sha256": "0ee3240a9fb6a24eaa7791cb50cee51ad416054c62cea1f9986b1dae517a1e91"
+    },
+    "v61_fallback/32ba71c591744a1f2467/419d36db95c6786bc8f5/visual.json": {
+      "bytes": 8375,
+      "sha256": "56b2123a613f7566f512be93a562a2f39d06db69ad712eafc07ccdd78382ac66"
+    },
+    "v61_fallback/32ba71c591744a1f2467/8ce226277e29b8ba8779/visual.json": {
+      "bytes": 5407,
+      "sha256": "116238bfd7193a581adfa7a583811b6df53159149489b6983a6d4d5cb4e45529"
+    },
+    "v61_fallback/32ba71c591744a1f2467/b41801878ce988572b02/visual.json": {
+      "bytes": 8887,
+      "sha256": "58f0f3038e81fd108f8e89c7f503ec3b1de025df2420d32193f9ffc00651a298"
+    },
+    "v61_fallback/32ba71c591744a1f2467/c70f2d516fbac71bc41b/visual.json": {
+      "bytes": 4562,
+      "sha256": "a1879a65d8cbf0c7fce3d4e3b9bf2df3d7daa23b1652ecb48d10ff2414ac0736"
+    },
+    "v61_fallback/32ba71c591744a1f2467/d40433813a4268562ffa/visual.json": {
+      "bytes": 4564,
+      "sha256": "eac1bbbdcc97235800da4227deea962dcfd94e607829b048e2ccf582e3c8cdc3"
+    },
+    "v61_fallback/5b7c46c44be36a54317b/8f1de7ca6650c76e8107/visual.json": {
+      "bytes": 9577,
+      "sha256": "309093dc5d64e9b56efaec2546beb972ff3056c9c037923314ea79dda6ce402b"
+    },
+    "v61_fallback/85191ff5767e030e5697/082b4fd113a2f8030b13/visual.json": {
+      "bytes": 8559,
+      "sha256": "c895db8e1e1d6cbc88faec94af9748bc5e941bfad57819209a3edf2c50cb902b"
+    },
+    "v61_fallback/85191ff5767e030e5697/519af092c2d2325f3add/visual.json": {
+      "bytes": 8416,
+      "sha256": "54596e78acc49c10c13bb12a9383dad7d1b4f7922621864dfc9eb7ebff86055f"
+    },
+    "v61_fallback/85191ff5767e030e5697/5b5703cd3a3a663fe821/visual.json": {
+      "bytes": 9923,
+      "sha256": "106df391ffc18af3bf15d686376de98fe725f26101050885e5659a88b288aa80"
+    },
+    "v61_fallback/85191ff5767e030e5697/808576fbf26e10c4a999/visual.json": {
+      "bytes": 9923,
+      "sha256": "5a39a0437ace1a1e928e2a3ee415dd4a47008d216dc817a1a3fc82f0fedb4d86"
+    },
+    "v61_fallback/94fbe63b504be001c2ab/2d5e4f445608a8d82b06/visual.json": {
+      "bytes": 8271,
+      "sha256": "43a9080d41870a90e0c91328ddef41ccbd1af87ab2334d25238f092ae610b9ff"
+    },
+    "v61_fallback/e717b957e1bba1249fd4/0a02980ccd3a2170d6e4/visual.json": {
+      "bytes": 8611,
+      "sha256": "1e9ba8d03372fcad75d5f16accde80945c6708ea851968a47b65796ff0925bc0"
+    },
+    "v61_fallback/e717b957e1bba1249fd4/372e370311f68c5669ca/visual.json": {
+      "bytes": 9226,
+      "sha256": "fdad77ecd8a67b32a11b389cbaefe18a786161e1c63b7c52b4abb741f405b8b0"
+    },
+    "v61_fallback/e717b957e1bba1249fd4/8c712e162b34aebc42de/visual.json": {
+      "bytes": 9831,
+      "sha256": "14953bcade02cce8d1e02d24a8c099a260184ad5cddcb1cfbba2adeb7dfdc935"
+    },
+    "v61_fallback/e717b957e1bba1249fd4/cae73c364033256e3c73/visual.json": {
+      "bytes": 8949,
+      "sha256": "b243d715f495f676990c9dd465b24f82073bfc3253749941e28935f5619f0a51"
+    },
+    "v61_fallback/eadc296a10176b0569d0/09d0a03b548426f50c6a/visual.json": {
+      "bytes": 6003,
+      "sha256": "9e907c20139932eae55f71a64f2f14042f4cbcce340bb7e7b9fd97e880cc2abd"
+    },
+    "v61_fallback/eadc296a10176b0569d0/7d89c1dab2c91b007b77/visual.json": {
+      "bytes": 9794,
+      "sha256": "98c8424754f6c3156c148d96227e516300a421d2bcf5476ecb14416f889640e2"
+    },
+    "v61_fallback/eadc296a10176b0569d0/9aed4a5ecfd5bb9cacdb/visual.json": {
+      "bytes": 10117,
+      "sha256": "92631ef849b802bdbb50638896524dc538dea117b2e89fc1192af9f5d5d42fa7"
+    },
+    "v6_native_fallback/1db11d8fa60ecb6cca73/e725f8ad61d8f81c2fd8/visual.json": {
+      "bytes": 8670,
+      "sha256": "72fb1f1f0166fc5df684d665e321adce1154e3ac35dbeeb11506893a12a4192e"
+    },
+    "v6_native_fallback/1db11d8fa60ecb6cca73/fae38b654c33bbcf5675/visual.json": {
+      "bytes": 9940,
+      "sha256": "4e0234ac14922134a0640a4850adba75d1c9b2bc6acb4a098e3e248c11a73d3b"
+    },
+    "v6_native_fallback/2471c7df2ab055ca2b91/22f177cf70f2ab5ce386/visual.json": {
+      "bytes": 10964,
+      "sha256": "4ada28ed11051cef254990cc307df9661b9ed24dd9cc3ebe6a308b2d7c1af8e4"
+    },
+    "v6_native_fallback/2471c7df2ab055ca2b91/785422a5d2e27fdee706/visual.json": {
+      "bytes": 10143,
+      "sha256": "558404d6eb277c55bb5cecf70f129151b80ffb0fbd0804eb045bcd553d20bb07"
+    },
+    "v6_native_fallback/32ba71c591744a1f2467/419d36db95c6786bc8f5/visual.json": {
+      "bytes": 9281,
+      "sha256": "99224186bd6d9c09de027a80252c2a4d6da42b6c0ddc5004c64fc9ee4eafc88b"
+    },
+    "v6_native_fallback/32ba71c591744a1f2467/8df50d3436273f328fea/visual.json": {
+      "bytes": 8595,
+      "sha256": "60068421df579fafa95b1d3c71799cf07e1d1c916b01a900c3e358afa3ab7e33"
+    },
+    "v6_native_fallback/85191ff5767e030e5697/519af092c2d2325f3add/visual.json": {
+      "bytes": 10579,
+      "sha256": "5dc53f2bf50a5d08dd523a99e121a4d7db18d49f238e410a71cf980a3e8828ab"
+    },
+    "v6_native_fallback/94fbe63b504be001c2ab/2d5e4f445608a8d82b06/visual.json": {
+      "bytes": 11051,
+      "sha256": "2782d586bc6c2f9e73c3418fe7fe0671b073aca01bc9d43f25da528224d0a5f2"
+    },
+    "v6_native_fallback/e717b957e1bba1249fd4/0a02980ccd3a2170d6e4/visual.json": {
+      "bytes": 9390,
+      "sha256": "46bc945632ef42cc8dcec38d02cb94898aa0ead135257a696df7e4765406edc9"
+    },
+    "v6_native_fallback/e717b957e1bba1249fd4/372e370311f68c5669ca/visual.json": {
+      "bytes": 10107,
+      "sha256": "119424620284d6fce2e6855b57cce0ff800a793b18a61c9bf8e2601bf79996ad"
+    },
+    "v6_native_fallback/e717b957e1bba1249fd4/cae73c364033256e3c73/visual.json": {
+      "bytes": 9129,
+      "sha256": "0d858e85e4194070ff9e5728e757f932eb87f5c9c15bf6e17212606f61fbbe0d"
+    },
+    "v6_native_fallback/eadc296a10176b0569d0/7d89c1dab2c91b007b77/visual.json": {
+      "bytes": 10188,
+      "sha256": "492d3241c9af23aba5bcfbe7a97950acf36aa2460f84bb98a95849b5c39b1e79"
+    },
+    "v6_native_fallback/eadc296a10176b0569d0/9aed4a5ecfd5bb9cacdb/visual.json": {
+      "bytes": 9273,
+      "sha256": "e129160c854d8859359beb2afa924972b147d30eb6ef9891f5897c7777b2efe5"
+    },
+    "v6_specs/01_082b4fd113a2f8030b13.json": {
+      "bytes": 3759,
+      "sha256": "88a1cb420c89380181f5b6314a919e699bb97a21d570f7e5f364d33ac10ecb59"
+    },
+    "v6_specs/01_519af092c2d2325f3add.json": {
+      "bytes": 2897,
+      "sha256": "915f65d0c692d3e603fad2d7cc1d73ae9d33a73c664b7b5466a7529e5a85ce29"
+    },
+    "v6_specs/01_5b5703cd3a3a663fe821.json": {
+      "bytes": 2756,
+      "sha256": "cd7ace3c6115767f7477f2a76da34147c7fd9f276e2ccd9885864c0b31878d06"
+    },
+    "v6_specs/01_808576fbf26e10c4a999.json": {
+      "bytes": 2756,
+      "sha256": "10532aa662d66d7e71a2d065962aeb073e90d0a0fdeb95c9e77f3468f93770a4"
+    },
+    "v6_specs/02_8f1de7ca6650c76e8107.json": {
+      "bytes": 5378,
+      "sha256": "3fa14c124daa57c67badfdc926c3e2906854cbcb752e0eed47b9591513997a60"
+    },
+    "v6_specs/03_194990bde84d8844622e.json": {
+      "bytes": 2782,
+      "sha256": "279184aeb23a10391da442a59c9bf3ba2c32e8e9f73fab4358e437f7f09b0c20"
+    },
+    "v6_specs/03_22f177cf70f2ab5ce386.json": {
+      "bytes": 2606,
+      "sha256": "7e5153080c813f2c91812dc3280c1d7ffb40b034db91f3ab8168df0170e39e2c"
+    },
+    "v6_specs/04_2d5e4f445608a8d82b06.json": {
+      "bytes": 3431,
+      "sha256": "198b7d9933039b94456385342fb6f2f06a7a75192c9d8240671e79439fd01dfa"
+    },
+    "v6_specs/05_7d89c1dab2c91b007b77.json": {
+      "bytes": 5191,
+      "sha256": "41059e9ce37c43c5dc38fdb95b0ec72918f9fc66392114919da3710f2bc65ec9"
+    },
+    "v6_specs/05_9aed4a5ecfd5bb9cacdb.json": {
+      "bytes": 2891,
+      "sha256": "18d19be51d412510b7c691d21fa1ba8f8e870fd5953c9fcc02ad4f6068f5f519"
+    },
+    "v6_specs/06_e725f8ad61d8f81c2fd8.json": {
+      "bytes": 6584,
+      "sha256": "d4083deea3ba1211bf3458a3de5bd6ca8d3dc3441b911d4c3d04647a2216d7b2"
+    },
+    "v6_specs/06_fae38b654c33bbcf5675.json": {
+      "bytes": 3415,
+      "sha256": "af35ac17249d2e5fa7cd0da1f30891ead05431b404a8b3c3bae44374d9a9084d"
+    },
+    "v6_specs/07_0a02980ccd3a2170d6e4.json": {
+      "bytes": 4732,
+      "sha256": "37f40c6a39fbdb3a47e7f7d8162a39d799aeb430d0dc9f65966a0ae31802e4e8"
+    },
+    "v6_specs/07_372e370311f68c5669ca.json": {
+      "bytes": 4278,
+      "sha256": "6a2b489d2b2d7016d168d2e54c104dd04a3ec676f7be78082bd4ca913a398685"
+    },
+    "v6_specs/07_cae73c364033256e3c73.json": {
+      "bytes": 3501,
+      "sha256": "cd7ca22a7e298ddbcf03e581700ff1693eaec3990ce06ee6735bbd3ffbf30590"
+    },
+    "v6_specs/08_39a2d08fd804c57a8c1b.json": {
+      "bytes": 2703,
+      "sha256": "61780c6f77df57fcba92b876a3e115062be2e3d10699819f4173a2145051f5d4"
+    },
+    "v6_specs/08_419d36db95c6786bc8f5.json": {
+      "bytes": 2819,
+      "sha256": "0610ada49928934d397d4c0bb53105744b104acf19973d083c513eee23fd91d2"
+    },
+    "v6_specs/08_8df50d3436273f328fea.json": {
+      "bytes": 3805,
+      "sha256": "6d8e3a4b33cda7125ced28eba5a42459f0c41ef4757aea6e5d716d910e552a06"
+    },
+    "validation/Desktop_Acceptance.dax": {
+      "bytes": 2987,
+      "sha256": "9537f1879ae816bc26a192faa4a5975e762ce3b3a95b5a49b2d8819d533ac57a"
+    },
+    "validation/Full_Desktop_Acceptance.dax": {
+      "bytes": 3203,
+      "sha256": "4717619d81531281c74a669c103d83f9837bf24c4d87956173adf9d363cfb65e"
+    },
+    "validation/Native_Bilateral_Tooltip_Fallback.json": {
+      "bytes": 9033,
+      "sha256": "787e58dd0e4ec1a004d7a5599c9399bf6a85560229fd188e64d1cb352cc0e566"
+    },
+    "validation/Native_Concentration_Tooltip_Fallback.json": {
+      "bytes": 10353,
+      "sha256": "22b7446d098d00a2d036c17be92519f00a115ee4d0e55b0de72530d72e913e16"
+    },
+    "validation/Native_Product_Tooltip_Fallback.json": {
+      "bytes": 9602,
+      "sha256": "bfd21dd7c8b0e297c0238a6b10ac80a840ed605acb92dad8018497c2bb45be84"
+    },
+    "validation/V2_Desktop_Acceptance.dax": {
+      "bytes": 2499,
+      "sha256": "df144a2c12e1a74e45a4a6af6a7df1b2f796fcaeadd96ec64b20835dce591c29"
+    },
+    "validation/V3_Desktop_Acceptance.dax": {
+      "bytes": 2882,
+      "sha256": "4002c2b9ef725d3c1add75e1dd4e3c3e6684ae4af8a3da3bf77a677bfbae9202"
+    },
+    "validation/V4_Desktop_Acceptance.dax": {
+      "bytes": 2297,
+      "sha256": "f3908d036cce85f290feaa8d1bf7a9f8fb1d30cdc25e14772068527c0c04b8bd"
+    },
+    "validation/V5_Desktop_Acceptance.dax": {
+      "bytes": 3066,
+      "sha256": "dc15a1d999e84716a56568708996b71031ec72718f45be00e9b7fe48ac22cdc0"
+    },
+    "validation/V5_READ_ME_ARCHIVED.md": {
+      "bytes": 8835,
+      "sha256": "566b996d55abf6217e34ba56338085a771385a71d274a3b3d88859ad35f54f0b"
+    },
+    "validation/V61_PROVENANCE.md": {
+      "bytes": 363,
+      "sha256": "d6df73dcc165d071178f621ce53f18a0dee627a1b353d84cae3d76f795b1c538"
+    },
+    "validation/V6_Desktop_Acceptance.dax": {
+      "bytes": 1605,
+      "sha256": "2f79a5a5b2f2a8ad94e8f8ebb254ca41ae5bf49046dd966cd51d626838d305bd"
+    },
+    "validation/V6_READ_ME_ARCHIVED.md": {
+      "bytes": 8493,
+      "sha256": "06a6b655e1720e971f4026ac904b79eb39fc9fe131f3a3157d88091029117600"
+    },
+    "validation/audit_complete.py": {
+      "bytes": 10812,
+      "sha256": "d9f11de8bbdb9a8cb23b258ff397b79b446308ce4d2e6c516c9554c4611ae3f9"
+    },
+    "validation/audit_r2.py": {
+      "bytes": 4376,
+      "sha256": "dbf9e75619865b264e4675e1e42d78d4240d6e563f4ba4965deeb1b14582d36b"
+    },
+    "validation/audit_r3.py": {
+      "bytes": 8629,
+      "sha256": "a5c51d94aafc9910dc3928723b69e87808524a83c4d55e08bbacff8e87d91e22"
+    },
+    "validation/audit_v2.py": {
+      "bytes": 9992,
+      "sha256": "807035cc072b007c97f31d397423f50abe9feb9b504c5ec98e3a1b9945cb0eae"
+    },
+    "validation/audit_v3.py": {
+      "bytes": 11959,
+      "sha256": "4b6254a2d93becb1a0709fa4e471c77e2d563bc1182de0342b6720c823056790"
+    },
+    "validation/audit_v4.py": {
+      "bytes": 12380,
+      "sha256": "3d4ed3854d5dfa542fd3313671efef4af379158bc10c683ffbbc4dc1b623de7f"
+    },
+    "validation/audit_v5.py": {
+      "bytes": 18932,
+      "sha256": "06cb76f88c49d395dd51f2ee0c2986534c3933a40a062383ee520b77ecc809b6"
+    },
+    "validation/audit_v6.py": {
+      "bytes": 11632,
+      "sha256": "44c339e3f3624d960295030dd994b408e8bf5efe00085bfe0bc4edfd35617d40"
+    },
+    "validation/audit_v61.py": {
+      "bytes": 10200,
+      "sha256": "6092001a95f902a9bddabd66591d1af700a6ef12a10cc0733f7a28333bb46917"
+    },
+    "validation/expected_values.json": {
+      "bytes": 99111,
+      "sha256": "9c144140de2850a3572ffc320edfd45cbe549c1e7929460ca862a1a5c63d7b1f"
+    },
+    "validation/full_desktop_reference.json": {
+      "bytes": 9326,
+      "sha256": "6706be11960be8e5f6230cfd063dcbd94ce5dfe7fa19256438bd13a307a151a8"
+    },
+    "validation/full_independent_audit.json": {
+      "bytes": 86135,
+      "sha256": "29809bea0f3fe54ea060761bae6214608029302d476530a9b070bd0564d41e13"
+    },
+    "validation/full_metric_dictionary.json": {
+      "bytes": 34175,
+      "sha256": "97865a224ac67d74c6a4a5a6e51296c3889cd62080b5abf368be7a6523ce90b0"
+    },
+    "validation/full_source_register.json": {
+      "bytes": 13016,
+      "sha256": "92b6df6b1970431b172178312fa4f95c942a31daaffcb724d30c2ca2620e48d0"
+    },
+    "validation/full_validation.json": {
+      "bytes": 498299,
+      "sha256": "3d7ac1812d0246f622048fd2c72af7ee1a3aeb89c4018050c9ef2bfccacf752b"
+    },
+    "validation/independent_readback.json": {
+      "bytes": 3740,
+      "sha256": "fa366210f6286c11fd1fd0ec8b253846db81b6af089b6f5e6b993d5cc43f6f71"
+    },
+    "validation/metric_dictionary.json": {
+      "bytes": 13803,
+      "sha256": "07e03449f607ae33feed0ea523da16749ce9b7afdf883788962e80ef99442a3f"
+    },
+    "validation/r3_structure_reference.json": {
+      "bytes": 8176,
+      "sha256": "7015895f717f8ff08f9baee1898576945effff5a468088bc4ce2b99c98227481"
+    },
+    "validation/r3_validation.json": {
+      "bytes": 57463,
+      "sha256": "5bdd98bc2e74c4a2735e047c0fff1f734ee66b555cfd2190043bd65da32085b6"
+    },
+    "validation/source_register.json": {
+      "bytes": 10603,
+      "sha256": "f0be6cb44d6984f8b7988d528a3f1e2f72c8b2d53195ee9fb491f37c895089db"
+    },
+    "validation/static_validation.json": {
+      "bytes": 70798,
+      "sha256": "1f92b1ba8dc46733da0886268a38bb62ad901d420f0883a5504b9d42b5cf89c5"
+    },
+    "validation/v2_correction_register.json": {
+      "bytes": 3022,
+      "sha256": "8bf7248c45aa9d0392398569ff0ba2ba13c2137693e670b7e82adf08bc81bc0a"
+    },
+    "validation/v2_desktop_reference.json": {
+      "bytes": 14735,
+      "sha256": "9b657591804f1cb4110aadc0be99be0f52c651d494cdfab6010229bb9fd38563"
+    },
+    "validation/v2_independent_audit.json": {
+      "bytes": 72700,
+      "sha256": "04819599591c7f1fd56abd590b019199e692e883a6dfa2c0d77bb5a0e83cf678"
+    },
+    "validation/v2_metric_dictionary.json": {
+      "bytes": 14191,
+      "sha256": "5f9d8b65615eed28839927797d85c81dc3304c71fddc67e625c1955f2b88f308"
+    },
+    "validation/v2_original_candidate_audit_rerun.json": {
+      "bytes": 86135,
+      "sha256": "29809bea0f3fe54ea060761bae6214608029302d476530a9b070bd0564d41e13"
+    },
+    "validation/v2_source_register.json": {
+      "bytes": 1886,
+      "sha256": "f22c87ada2665fabe3979367569e22d1505c778cfc8529f471bc56c799d72a76"
+    },
+    "validation/v2_static_validation.json": {
+      "bytes": 503289,
+      "sha256": "3e3f2970dbe70b4a085f101943d9b245e42cfdaf10c4dbf3a1e240f1397c0c8a"
+    },
+    "validation/v3_changes.json": {
+      "bytes": 5441,
+      "sha256": "16aeff6c895daef5729ba9437d47f63b057eba50f14e54572608f624ed3221c8"
+    },
+    "validation/v3_desktop_reference.json": {
+      "bytes": 39756,
+      "sha256": "9ffa5b118a7314fb117ce0150f4dd59d9402155fe2564f711a1d24768b76cfdb"
+    },
+    "validation/v3_independent_validation.json": {
+      "bytes": 503290,
+      "sha256": "f9fbcd0e10f95a7ed7078a533129b5011d1b0258790ba00e538ddd916a397d11"
+    },
+    "validation/v4_changes.json": {
+      "bytes": 19366,
+      "sha256": "aeb7a9535d628bb3ccc4a09e0a69286b74490b96e588c46e519314fbf207b03d"
+    },
+    "validation/v4_desktop_reference.json": {
+      "bytes": 9710,
+      "sha256": "2ecf2734a5c85163c6159d2b0bb09cf322dfec626e7f7ef8b420389ae3a51a9c"
+    },
+    "validation/v4_independent_validation.json": {
+      "bytes": 819598,
+      "sha256": "dccb33b19cec223ecef72af077a5d3270eab4be7f335b861b3b9072ac3d7ae5f"
+    },
+    "validation/v5_authorized_query_changes.json": {
+      "bytes": 22599,
+      "sha256": "e87abba88bbeb0f4881a76780874f2c977b94de27aa77823ba67c4d2dc39a92f"
+    },
+    "validation/v5_changes.json": {
+      "bytes": 34638,
+      "sha256": "780749ff8e7ce116861a230dce18650c33b6847ffd93ad74ea07932dc210cfe8"
+    },
+    "validation/v5_correction_register.json": {
+      "bytes": 2869,
+      "sha256": "6a968cc849e5cf39dcf5b061a3f1a5bc043ac9aec05b398d6527bab11e0bf882"
+    },
+    "validation/v5_deneb_pilot_static.json": {
+      "bytes": 261,
+      "sha256": "06ff6374fc099adfe67308321d4db15d1aa8430f434932622e99240220e44d0a"
+    },
+    "validation/v5_desktop_reference.json": {
+      "bytes": 50001,
+      "sha256": "66edfd1d333213d3fca3dd65fb05fe3c50318aca116cf40b70734858c18e594d"
+    },
+    "validation/v5_independent_validation.json": {
+      "bytes": 1160175,
+      "sha256": "d9bab37895e0933f83efdc0f23a570a7a8d33b25badd230549e0879c5029ad25"
+    },
+    "validation/v61_change_register.json": {
+      "bytes": 3478,
+      "sha256": "d8f4d4aaa62225472b14394e35708bfe43330eef217d4185948b21806a076ee9"
+    },
+    "validation/v61_static_validation.json": {
+      "bytes": 310134,
+      "sha256": "82372ed752e8850bc8b838957bd1644efee7bcabe90f1af4b54b97bf09dab0a7"
+    },
+    "validation/v61_v6_manifest.json": {
+      "bytes": 152183,
+      "sha256": "54780284d88ec41e18e8dc448ed3137358c80311fb9af265f4e40f837392510d"
+    },
+    "validation/v6_change_register.json": {
+      "bytes": 7737,
+      "sha256": "de693e3e589cb28e2fe1d57f8e460aff74b5940501e55d95c0ec5cd4746149dc"
+    },
+    "validation/v6_static_validation.json": {
+      "bytes": 394765,
+      "sha256": "d6a545abaa55bf958033ce387fcfcaa5d6569617c9f13675123b5a6b44e2e2f4"
+    },
+    "validation/v6_v5_manifest.json": {
+      "bytes": 145517,
+      "sha256": "a88d48e8fbe5aea624e3bcce5240a55b84060cb1c35189ebdbc97672c9e120f8"
+    },
+    "verify_package.py": {
+      "bytes": 399,
+      "sha256": "10ee507aa9ddeead3c6a180111476f42fc52ab951818d5c1886118b4da03e174"
+    }
+  }
+}

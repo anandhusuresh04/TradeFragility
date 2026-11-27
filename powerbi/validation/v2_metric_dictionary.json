@@ -1,0 +1,217 @@
+{
+  "new_measures": [
+    {
+      "table": "Concentration",
+      "name": "Scatter aggregate HHI",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))",
+      "format": "0.000"
+    },
+    {
+      "table": "Concentration",
+      "name": "Scatter product HHI",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))",
+      "format": "0.000"
+    },
+    {
+      "table": "Concentration",
+      "name": "Scatter portfolio USD B",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Native]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc)/1000000)",
+      "format": "$#,##0.00\"B\""
+    },
+    {
+      "table": "Concentration",
+      "name": "Scatter gap",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))",
+      "format": "0.000"
+    },
+    {
+      "table": "Concentration",
+      "name": "Scatter observed partners",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Partners]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))",
+      "format": "0"
+    },
+    {
+      "table": "Concentration",
+      "name": "Scatter effective partners",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(dr) && NOT ISBLANK(sc) && HASONEVALUE(Concentration[Code]),CALCULATE(SELECTEDVALUE(Concentration[Effective]),Concentration[Year]=yr,Concentration[Role]=dr,Concentration[Scope]=sc))",
+      "format": "0.0"
+    },
+    {
+      "table": "Concentration",
+      "name": "Concentration context",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR sc=IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\") VAR focalLabel=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Label]),\"China [156]\") RETURN IF(ISBLANK(yr)||ISBLANK(dr)||ISBLANK(sc)||ISBLANK(focalLabel),\"Select a single year, role, scope and focal entity\",focalLabel & \" | \" & dr & \" | \" & FORMAT(yr,\"0\") & \" | \" & sc)",
+      "format": null
+    },
+    {
+      "table": "Pair",
+      "name": "Explorer selected insight",
+      "dax": "VAR v=[Explorer value] VAR sh=[Explorer share] VAR partnerName=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Label],\"Selected counterparts\"),\"All counterparts\") RETURN IF(ISBLANK(v),\"No recorded flow or select one focal, year and role\",partnerName & \": $\" & FORMAT(v,\"#,##0.00\") & \"B | \" & FORMAT(sh,\"0.00%\") & \" of complete focal portfolio\")",
+      "format": null
+    },
+    {
+      "table": "ExposureMix",
+      "name": "Majority headline",
+      "dax": "VAR yr=[Selected Year] VAR gr=IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),\"product\") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(gr),CALCULATE(SUM(ExposureMix[Share]),ExposureMix[Year]=yr,ExposureMix[Grain]=gr,ExposureMix[Category] IN {\"Importer only\",\"Exporter only\",\"Mutual majority\"}))",
+      "format": "0.00%"
+    },
+    {
+      "table": "ExposureMix",
+      "name": "Mutual headline",
+      "dax": "VAR yr=[Selected Year] VAR gr=IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),\"product\") RETURN IF(NOT ISBLANK(yr) && NOT ISBLANK(gr),CALCULATE(SUM(ExposureMix[Share]),ExposureMix[Year]=yr,ExposureMix[Grain]=gr,ExposureMix[Category] = \"Mutual majority\"))",
+      "format": "0.00%"
+    },
+    {
+      "table": "ExposureMix",
+      "name": "Exposure context",
+      "dax": "VAR yr=[Selected Year] VAR gr=IF(ISFILTERED(GrainChoice[Grain]),SELECTEDVALUE(GrainChoice[Grain]),\"product\") RETURN IF(ISBLANK(yr)||ISBLANK(gr),\"Select one year and grain\",FORMAT(yr,\"0\") & \" | \" & gr & \" endpoint grain\")",
+      "format": null
+    },
+    {
+      "table": "ProductNames",
+      "name": "Full product description",
+      "dax": "IF(NOT ISBLANK([Product majority value]),SELECTEDVALUE(ProductNames[Description]))",
+      "format": null
+    },
+    {
+      "table": "Economic",
+      "name": "Reference matched entities",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc),CALCULATE(SELECTEDVALUE(Economic[Entities]),Economic[Year]=yr,Economic[Role]=dr,Economic[Outcome]=oc))",
+      "format": "0"
+    },
+    {
+      "table": "Economic",
+      "name": "Reference entity coverage",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc),CALCULATE(SELECTEDVALUE(Economic[EntityCoverage]),Economic[Year]=yr,Economic[Role]=dr,Economic[Outcome]=oc))",
+      "format": "0.0%"
+    },
+    {
+      "table": "EconProfiles",
+      "name": "Profile log GDP",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SELECTEDVALUE(EconProfiles[GDPLog]),EconProfiles[Year]=yr,EconProfiles[Role]=dr))",
+      "format": "0.00"
+    },
+    {
+      "table": "EconProfiles",
+      "name": "Profile nominal GDP B",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SELECTEDVALUE(EconProfiles[GDP])/1000000000,EconProfiles[Year]=yr,EconProfiles[Role]=dr))",
+      "format": "$#,##0.00\"B\""
+    },
+    {
+      "table": "EconProfiles",
+      "name": "Profile portfolio B",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SELECTEDVALUE(EconProfiles[Native])/1000000,EconProfiles[Year]=yr,EconProfiles[Role]=dr))",
+      "format": "$#,##0.00\"B\""
+    },
+    {
+      "table": "EconProfiles",
+      "name": "Profile selected outcome",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SWITCH(oc,\"Aggregate HHI\",SELECTEDVALUE(EconProfiles[HHI]),\"Observed partners\",SELECTEDVALUE(EconProfiles[Partners]),\"Effective partners\",SELECTEDVALUE(EconProfiles[Effective]),\"Product markets\",SELECTEDVALUE(EconProfiles[Markets]),\"Effective / observed partners\",SELECTEDVALUE(EconProfiles[Ratio])),EconProfiles[Year]=yr,EconProfiles[Role]=dr))",
+      "format": "0.000"
+    },
+    {
+      "table": "EconProfiles",
+      "name": "Profile mapping",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SELECTEDVALUE(EconProfiles[Mapping]),EconProfiles[Year]=yr,EconProfiles[Role]=dr))",
+      "format": null
+    },
+    {
+      "table": "Economic",
+      "name": "Economic context",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),\"Aggregate HHI\") RETURN IF(ISBLANK(yr)||ISBLANK(dr)||ISBLANK(oc),\"Select one year, role and measure\",FORMAT(yr,\"0\") & \" | \" & dr & \" | \" & oc)",
+      "format": null
+    },
+    {
+      "table": "Structural",
+      "name": "Structural context",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR po=IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),\"full\") RETURN IF(ISBLANK(yr)||ISBLANK(dr)||ISBLANK(po),\"Select one year, role and population\",FORMAT(yr,\"0\") & \" | \" & dr & \" | \" & po)",
+      "format": null
+    },
+    {
+      "table": "Decomposition",
+      "name": "Earlier bridge change",
+      "dax": "VAR dr=LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo])&&NOT ISBLANK(dr),CALCULATE(SELECTEDVALUE(Decomposition[EarlierBridge]),Decomposition[Role]=dr))",
+      "format": "0.0000"
+    },
+    {
+      "table": "Decomposition",
+      "name": "Later bridge change",
+      "dax": "VAR dr=LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo])&&NOT ISBLANK(dr),CALCULATE(SELECTEDVALUE(Decomposition[LaterBridge]),Decomposition[Role]=dr))",
+      "format": "0.0000"
+    },
+    {
+      "table": "DecompositionComponents",
+      "name": "Selected accounting component",
+      "dax": "VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&HASONEVALUE(DecompositionComponents[Component]),CALCULATE(SELECTEDVALUE(DecompositionComponents[Change]),DecompositionComponents[YearTo]=yr,DecompositionComponents[Role]=dr))",
+      "format": "0.00000"
+    },
+    {
+      "table": "ForecastSensitivity",
+      "name": "Sensitivity skill color",
+      "dax": "IF(NOT ISBLANK([Sensitivity M3 skill vs M2]),IF([Sensitivity M3 skill vs M2]<0,\"#C97B79\",\"#39C6B2\"))",
+      "format": null
+    },
+    {
+      "table": "ForecastAggregate",
+      "name": "Forecast context",
+      "dax": "VAR dr=LOWER([Selected Direction]) VAR tg=IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),\"Product HHI\") VAR pr=IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),\"test_fixed\") VAR wt=IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),\"Equal entity\") RETURN IF(ISBLANK(dr)||ISBLANK(tg)||ISBLANK(pr)||ISBLANK(wt),\"Select one target, role, protocol and weight\",tg & \" | \" & dr & \" | \" & pr & \" | \" & wt)",
+      "format": null
+    },
+    {
+      "table": "Qualifications",
+      "name": "Selected restriction full",
+      "dax": "IF(HASONEVALUE(Qualifications[ID]),SELECTEDVALUE(Qualifications[Restriction]),\"Select a qualification ID above to read its complete text.\")",
+      "format": null
+    },
+    {
+      "table": "ExposureMix",
+      "name": "Exposure class color",
+      "dax": "IF(NOT ISBLANK([Endpoint monetary share]),SWITCH(SELECTEDVALUE(ExposureMix[Category]),\"Unobserved in selected leaders\",\"#8995A4\",\"Neither (observed subset)\",\"#526579\",\"Mutual majority\",\"#E7BB73\",\"Importer only\",\"#39C6B2\",\"Exporter only\",\"#7197B5\",\"#7197B5\"))",
+      "format": null
+    },
+    {
+      "table": "Qualifications",
+      "name": "Reader selected only",
+      "dax": "IF(COUNTROWS(ALLSELECTED(Qualifications[ID]))=1,[Selected restriction full])",
+      "format": null
+    }
+  ],
+  "new_tables": {
+    "ProductNames": {
+      "rows": 5018,
+      "grain": [
+        "Label"
+      ],
+      "scope": "Full accepted HS92 descriptions; display excerpts or editorial aliases; original labels retained",
+      "sha256": "9651fe375f08a73e9cfcb2a357063390a653c490a2ffff1b8c486695fea1eb6c"
+    },
+    "EconProfiles": {
+      "rows": 6054,
+      "grain": [
+        "Year",
+        "Role",
+        "Code"
+      ],
+      "scope": "N04 EQ01 joint GDP-population accepted membership; descriptive entity profiles; mappings qualified",
+      "sha256": "3ac3f0e08c26796d78c22605fe1013566f2b5563335b5494f1f3df1a8f068f73"
+    },
+    "DecompositionComponents": {
+      "rows": 232,
+      "grain": [
+        "YearTo",
+        "Role",
+        "Component"
+      ],
+      "scope": "Exact accepted EQ03 component rows, reshaped only; full change is the sum of four signed components",
+      "sha256": "fc84c5544e9530f1d8c9bb20bde215bfd24cda7723adf2820f91c63247b08920"
+    }
+  },
+  "filter_contract": {
+    "P02": "Click partner bar filters relationship history and selected detail; focal and denominator measures unchanged.",
+    "P03": "Scatter only uses year, role, scope; focal does not filter scatter.",
+    "P04": "Exposure headline uses year and grain, not product; product names exact keyed dictionary.",
+    "P05": "Scatter only accepted EQ01 joint support; no chart selections change archived correlations.",
+    "P06": "EQ01 population only applies to EQ01 visuals; role affects EQ03; selected year affects only the component chart and selected EQ01 profiles.",
+    "P07": "Archived evaluations and decisions unchanged; selection is presentation only.",
+    "P08": "Selected qualification reader uses a single ID; no filtering of scientific decision registries."
+  }
+}

@@ -1,0 +1,33 @@
+// Run each EVALUATE block separately in Desktop DAX Query View after successful refresh.
+// Compare full precision to validation/v4_desktop_reference.json (numeric tolerance 1e-9 for HHI/skill).
+// A: defaults China / USA, 2024 export, full scope. B must not filter A.
+EVALUATE
+ROW("A name",[Lab A label],"B name",[Lab B label],"A USD B",[Lab A trade USD B],"B USD B",[Lab B trade USD B],"A aggregate",[Lab A aggregate HHI],"B aggregate",[Lab B aggregate HHI],"A product",[Lab A product HHI],"B product",[Lab B product HHI],"A gap",[Lab A gap],"B gap",[Lab B gap],"Gap A minus B",[Lab gap difference])
+
+// Changing B to China should leave A unchanged and make the difference zero.
+EVALUATE
+CALCULATETABLE(ROW("A USD B",[Lab A trade USD B],"B USD B",[Lab B trade USD B],"Gap difference",[Lab gap difference]),TREATAS({"China [156]"},Partner[Label]))
+
+// Invalid multi-focal selection must suppress A and the difference, not pool HHI values.
+EVALUATE
+CALCULATETABLE(ROW("A blank",ISBLANK([Lab A aggregate HHI]),"Difference blank",ISBLANK([Lab gap difference])),TREATAS({"China [156]","USA [842]"},Focal[Label]))
+
+// Global crude petroleum dossier, 2024 (not country-product).
+EVALUATE
+ROW("Description",[Dossier description],"Trade USD B",[Dossier trade value],"Majority USD B",[Dossier majority value],"Majority share",[Dossier majority share],"Relationships",[Dossier relationships])
+
+// Product HHI fixed retrospective test, four different perspectives.
+EVALUATE
+SUMMARIZECOLUMNS(SkillLens[Lens],SkillLens[Ordinal],"Skill",[Lens signed skill],"Lower error",[Lens lower error],"Higher error",[Lens higher error])
+ORDER BY SkillLens[Ordinal]
+
+// Bilateral context: selected relationship, not physical route.
+EVALUATE
+CALCULATETABLE(ROW("Selected value",[Explorer value],"Full focal share",[Explorer share],"Both directions",[Two way relationship insight],"History",[Relationship history summary]),TREATAS({"USA [842]"},Partner[Label]))
+
+// Concentration hover: explicit label; no entity should yield blank numeric values.
+EVALUATE
+CALCULATETABLE(ROW("Entity",[Hover entity title],"Aggregate",[Hover aggregate HHI],"Product",[Hover product HHI],"Value",[Hover trade value]),TREATAS({"China [156]"},Concentration[Label]))
+
+EVALUATE
+ROW("No hover should return blank",ISBLANK([Hover aggregate HHI]))

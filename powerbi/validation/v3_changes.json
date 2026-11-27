@@ -1,0 +1,124 @@
+{
+  "base_archive_sha256": "e57638876ea18426095564ed7dbea015610834456a94c5df7d34ac8812d2c06c",
+  "new_measures": [
+    {
+      "table": "ExposureMix",
+      "name": "Majority class share",
+      "dax": "CALCULATE([Endpoint monetary share], KEEPFILTERS(ExposureMix[Category] IN {\"Importer only\",\"Exporter only\",\"Mutual majority\"}))",
+      "format": "0.0%"
+    },
+    {
+      "table": "ExposureMix",
+      "name": "Coverage and neither share",
+      "dax": "CALCULATE([Endpoint monetary share], KEEPFILTERS(ExposureMix[Category] IN {\"Neither (observed subset)\",\"Unobserved in selected leaders\"}))",
+      "format": "0.0%"
+    },
+    {
+      "table": "Concentration",
+      "name": "Aggregate partner HHI",
+      "dax": "[Scatter aggregate HHI]",
+      "format": "0.000"
+    },
+    {
+      "table": "Concentration",
+      "name": "Weighted product-market HHI",
+      "dax": "[Scatter product HHI]",
+      "format": "0.000"
+    },
+    {
+      "table": "EconProfiles",
+      "name": "Log10 nominal GDP (USD)",
+      "dax": "[Profile log GDP]",
+      "format": "0.00"
+    },
+    {
+      "table": "EconProfiles",
+      "name": "Selected structural outcome",
+      "dax": "[Profile selected outcome]",
+      "format": "0.000"
+    },
+    {
+      "table": "EconProfiles",
+      "name": "Nominal GDP (USD billions)",
+      "dax": "[Profile nominal GDP B]",
+      "format": "$#,##0.00\"B\""
+    },
+    {
+      "table": "Concentration",
+      "name": "Ranked portfolio value (USD B)",
+      "dax": "IF(NOT ISBLANK([Largest HHI gaps]),[Scatter portfolio USD B])",
+      "format": "$#,##0.00\"B\""
+    },
+    {
+      "table": "Concentration",
+      "name": "Ranked observed partners",
+      "dax": "IF(NOT ISBLANK([Largest HHI gaps]),[Scatter observed partners])",
+      "format": "0"
+    },
+    {
+      "table": "Pair",
+      "name": "Two way relationship insight",
+      "dax": "VAR ok=HASONEVALUE(Partner[Label]) && NOT ISBLANK([Selected Year]) && NOT ISBLANK([Selected Direction]) && (NOT ISFILTERED(Focal[Label]) || HASONEVALUE(Focal[Label])) VAR ev=CALCULATE([Explorer value],REMOVEFILTERS(Direction),Direction[Direction]=\"Export\") VAR iv=CALCULATE([Explorer value],REMOVEFILTERS(Direction),Direction[Direction]=\"Import\") VAR es=CALCULATE([Explorer share],REMOVEFILTERS(Direction),Direction[Direction]=\"Export\") VAR ims=CALCULATE([Explorer share],REMOVEFILTERS(Direction),Direction[Direction]=\"Import\") RETURN IF(NOT ok,\"Select one counterpart to compare both directions.\",\"Export \" & IF(ISBLANK(ev),\"not observed\",\"$\" & FORMAT(ev,\"#,##0.00\") & \"B (\" & FORMAT(es,\"0.00%\") & \")\") & \" | Import \" & IF(ISBLANK(iv),\"not observed\",\"$\" & FORMAT(iv,\"#,##0.00\") & \"B (\" & FORMAT(ims,\"0.00%\") & \")\"))",
+      "format": null
+    },
+    {
+      "table": "Decomposition",
+      "name": "Selected net HHI change",
+      "dax": "VAR yr=[Selected Year] RETURN IF(NOT ISBLANK(yr),CALCULATE([Full HHI change],Decomposition[YearTo]=yr))",
+      "format": "+0.00000;-0.00000;0.00000"
+    },
+    {
+      "table": "Structural",
+      "name": "Structural research takeaway",
+      "dax": "VAR e=CALCULATE([Profile entity share],Structural[ProfileLabel]=\"Product HHI | Low HHI / high exposure\") VAR v=CALCULATE([Profile value share],Structural[ProfileLabel]=\"Product HHI | Low HHI / high exposure\") VAR n=[Selected net HHI change] RETURN IF(ISBLANK(e)||ISBLANK(v),\"Select a supported year, role and population.\",\"Low product HHI / high exposure: \" & FORMAT(e,\"0.0%\") & \" of entities · \" & FORMAT(v,\"0.0%\") & \" of value | Net HHI change: \" & IF(ISBLANK(n),\"not available\",FORMAT(n,\"+0.00000;-0.00000;0.00000\")))",
+      "format": null
+    },
+    {
+      "table": "Qualifications",
+      "name": "Original qualification",
+      "dax": "[Selected restriction full]",
+      "format": null
+    },
+    {
+      "table": "Qualifications",
+      "name": "Restriction family",
+      "dax": "IF(HASONEVALUE(Qualifications[ID]),SUBSTITUTE(SELECTEDVALUE(Qualifications[Family]),\"_\",\" \"))",
+      "format": null
+    }
+  ],
+  "presentation_columns": [
+    {
+      "table": "ExposureMix",
+      "column": "DisplayCategory",
+      "M": "if [Category] = \"Neither (observed subset)\" then (if [Grain] = \"aggregate\" then \"Neither — all directed pairs\" else \"Neither — selected leaders\") else if [Category] = \"Unobserved in selected leaders\" then \"Outside selected leaders\" else [Category]"
+    },
+    {
+      "table": "Qualifications",
+      "column": "ReaderKey",
+      "M": "\"Original restriction\""
+    }
+  ],
+  "changes": [
+    "F01 larger context band",
+    "F02 expanded comparison table",
+    "F03 enlarged index and selected reader with default instruction",
+    "F04 grain-specific display label",
+    "F05 two native measure series",
+    "F06 axis aliases and textual equality guide; native diagonal not claimed",
+    "F07 directed comparison",
+    "F08 dynamic profile takeaway",
+    "F09 signed net change",
+    "F10 unified typography and sidebar",
+    "F13 custom registered sidebar art; old index removed; eight native button targets unchanged"
+  ],
+  "desktop_pending": [
+    "F11 interactive regression",
+    "F12 actual DAX execution",
+    "native colors, wrapping and all rendering",
+    "save/reopen and refresh"
+  ],
+  "raw_baci_read": false,
+  "notebooks_modified": false,
+  "models_fitted": 0,
+  "geographic_map": "deferred; decorative orbital asset is not empirical geography"
+}

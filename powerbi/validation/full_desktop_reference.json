@@ -1,0 +1,380 @@
+{
+  "page2": [
+    {
+      "year": 1995,
+      "exporter": "China [156]",
+      "importer": "USA [842]",
+      "value_native": 45604198.513,
+      "records": 3805
+    },
+    {
+      "year": 1995,
+      "exporter": "United Arab Emirates [784]",
+      "importer": "India [699]",
+      "value_native": 1228687.886,
+      "records": 721
+    },
+    {
+      "year": 1995,
+      "exporter": "USA [842]",
+      "importer": "China [156]",
+      "value_native": 15249174.45,
+      "records": 4187
+    },
+    {
+      "year": 2019,
+      "exporter": "China [156]",
+      "importer": "USA [842]",
+      "value_native": 456522221.308,
+      "records": 4160
+    },
+    {
+      "year": 2019,
+      "exporter": "United Arab Emirates [784]",
+      "importer": "India [699]",
+      "value_native": 30409626.728,
+      "records": 3248
+    },
+    {
+      "year": 2019,
+      "exporter": "USA [842]",
+      "importer": "China [156]",
+      "value_native": 114380243.599,
+      "records": 4133
+    },
+    {
+      "year": 2024,
+      "exporter": "China [156]",
+      "importer": "USA [842]",
+      "value_native": 448760922.777,
+      "records": 4128
+    },
+    {
+      "year": 2024,
+      "exporter": "United Arab Emirates [784]",
+      "importer": "India [699]",
+      "value_native": 55733794.953,
+      "records": 1953
+    },
+    {
+      "year": 2024,
+      "exporter": "USA [842]",
+      "importer": "China [156]",
+      "value_native": 155069050.278,
+      "records": 3949
+    },
+    {
+      "year": 2024,
+      "direction": "Export",
+      "focal": "China [156]",
+      "partner": "USA [842]",
+      "value_native": 448760922.777,
+      "usd_billion": 448.760922777,
+      "pairs": 1,
+      "records": 4128,
+      "portfolio_denominator_native": 3590798467.941,
+      "share": 0.12497524625332818
+    },
+    {
+      "year": 2024,
+      "direction": "Import",
+      "focal": "China [156]",
+      "partner": "USA [842]",
+      "value_native": 155069050.278,
+      "usd_billion": 155.069050278,
+      "pairs": 1,
+      "records": 3949,
+      "portfolio_denominator_native": 2160709873.175,
+      "share": 0.07176764090504095
+    },
+    {
+      "year": 2019,
+      "direction": "Export",
+      "focal": "United Arab Emirates [784]",
+      "partner": "India [699]",
+      "value_native": 30409626.728,
+      "usd_billion": 30.409626728,
+      "pairs": 1,
+      "records": 3248,
+      "portfolio_denominator_native": 254832997.829,
+      "share": 0.11933158965702591
+    },
+    {
+      "year": 1995,
+      "direction": "Import",
+      "focal": "USA [842]",
+      "partner": "China [156]",
+      "value_native": 45604198.513,
+      "usd_billion": 45.604198513,
+      "pairs": 1,
+      "records": 3805,
+      "portfolio_denominator_native": 757888249.339,
+      "share": 0.06017272144379355
+    },
+    {
+      "year": 2024,
+      "direction": "Export",
+      "focal": "All",
+      "partner": "All",
+      "value_native": 22833026180.541,
+      "usd_billion": 22833.026180541,
+      "pairs": 29875,
+      "records": 10580049,
+      "portfolio_denominator_native": 22833026180.541,
+      "share": 1.0
+    },
+    {
+      "year": 2024,
+      "direction": "Import",
+      "focal": "All",
+      "partner": "All",
+      "value_native": 22833026180.541,
+      "usd_billion": 22833.026180541,
+      "pairs": 29875,
+      "records": 10580049,
+      "portfolio_denominator_native": 22833026180.541,
+      "share": 1.0
+    },
+    {
+      "year": 2024,
+      "direction": "Export",
+      "focal": "China [156]",
+      "partner": "All",
+      "value_native": 3590798467.941,
+      "usd_billion": 3590.798467941,
+      "pairs": 208,
+      "records": 525957,
+      "portfolio_denominator_native": 3590798467.941,
+      "share": 1.0
+    },
+    {
+      "year": 2024,
+      "direction": "Import",
+      "focal": "China [156]",
+      "partner": "All",
+      "value_native": 2160709873.175,
+      "usd_billion": 2160.709873175,
+      "pairs": 206,
+      "records": 139844,
+      "portfolio_denominator_native": 2160709873.175,
+      "share": 1.0
+    }
+  ],
+  "page3": [
+    {
+      "Year": 2024,
+      "Role": "export",
+      "Scope": "full",
+      "Code": "156",
+      "Label": "China [156]",
+      "Native": 3590798467.941,
+      "Aggregate": 0.0389549419939319,
+      "Product": 0.1022750847258648,
+      "Gap": 0.0633201427319329,
+      "Partners": 208,
+      "Markets": 4595,
+      "Effective": 25.67068384175164,
+      "GapRank": 219
+    }
+  ],
+  "page4": [
+    {
+      "Year": 2024,
+      "Grain": "product",
+      "Category": "Importer only",
+      "Native": 4095541584.391,
+      "Share": 0.1793691975828129,
+      "Relationships": 510452
+    },
+    {
+      "Year": 2024,
+      "Grain": "product",
+      "Category": "Exporter only",
+      "Native": 2266978731.767,
+      "Share": 0.0992850756549733,
+      "Relationships": 308799
+    },
+    {
+      "Year": 2024,
+      "Grain": "product",
+      "Category": "Mutual majority",
+      "Native": 1184354021.759,
+      "Share": 0.0518702169565391,
+      "Relationships": 28615
+    },
+    {
+      "Year": 2024,
+      "Grain": "product",
+      "Category": "Neither (observed subset)",
+      "Native": 6393419535.583,
+      "Share": 0.2800075419276515,
+      "Relationships": 370007
+    },
+    {
+      "Year": 2024,
+      "Grain": "product",
+      "Category": "Unobserved in selected leaders",
+      "Native": 8892732307.041,
+      "Share": 0.3894679678780233,
+      "Relationships": 9362176
+    }
+  ],
+  "page5": [
+    {
+      "Year": 2024,
+      "Role": "export",
+      "Outcome": "Aggregate HHI",
+      "Entities": 195,
+      "Coverage": 0.9744146165557824,
+      "Rho": -0.5409749308129279,
+      "MonetaryRho": -0.3698871292715024,
+      "EntityCoverage": 0.8628318584070797
+    }
+  ],
+  "page6": [
+    {
+      "Year": 2024,
+      "Role": "export",
+      "Measure": "Aggregate HHI",
+      "Population": "full",
+      "Profile": "Low HHI / high exposure",
+      "ProfileLabel": "Aggregate HHI | Low HHI / high exposure",
+      "Entities": 27,
+      "EntityShare": 0.1194690265486725,
+      "ValueShare": 0.5402986311835297,
+      "Coverage": 1.0,
+      "Status": "DESCRIPTIVE"
+    },
+    {
+      "Year": 2024,
+      "Role": "export",
+      "Measure": "Aggregate HHI",
+      "Population": "full",
+      "Profile": "High HHI / low exposure",
+      "ProfileLabel": "Aggregate HHI | High HHI / low exposure",
+      "Entities": 30,
+      "EntityShare": 0.1327433628318584,
+      "ValueShare": 0.0011148271524645,
+      "Coverage": 1.0,
+      "Status": "DESCRIPTIVE"
+    },
+    {
+      "Year": 2024,
+      "Role": "export",
+      "Measure": "Product HHI",
+      "Population": "full",
+      "Profile": "Low HHI / high exposure",
+      "ProfileLabel": "Product HHI | Low HHI / high exposure",
+      "Entities": 25,
+      "EntityShare": 0.1106194690265486,
+      "ValueShare": 0.6043020563132411,
+      "Coverage": 1.0,
+      "Status": "DESCRIPTIVE"
+    },
+    {
+      "Year": 2024,
+      "Role": "export",
+      "Measure": "Product HHI",
+      "Population": "full",
+      "Profile": "High HHI / low exposure",
+      "ProfileLabel": "Product HHI | High HHI / low exposure",
+      "Entities": 41,
+      "EntityShare": 0.1814159292035398,
+      "ValueShare": 0.0005022344384982,
+      "Coverage": 1.0,
+      "Status": "DESCRIPTIVE"
+    }
+  ],
+  "page7": [
+    {
+      "Target": "Product HHI",
+      "Role": "export",
+      "Protocol": "test_fixed",
+      "Model": "B0",
+      "Weight": "Equal entity",
+      "MAE": 0.04583975604706146,
+      "Scored": 1130
+    },
+    {
+      "Target": "Product HHI",
+      "Role": "export",
+      "Protocol": "test_fixed",
+      "Model": "B1",
+      "Weight": "Equal entity",
+      "MAE": 0.06874503834915395,
+      "Scored": 1130
+    },
+    {
+      "Target": "Product HHI",
+      "Role": "export",
+      "Protocol": "test_fixed",
+      "Model": "B2",
+      "Weight": "Equal entity",
+      "MAE": 0.07377395704226533,
+      "Scored": 1130
+    },
+    {
+      "Target": "Product HHI",
+      "Role": "export",
+      "Protocol": "test_fixed",
+      "Model": "B3",
+      "Weight": "Equal entity",
+      "MAE": 0.04674605272008882,
+      "Scored": 1130
+    },
+    {
+      "Target": "Product HHI",
+      "Role": "export",
+      "Protocol": "test_fixed",
+      "Model": "B4",
+      "Weight": "Equal entity",
+      "MAE": 0.04502241684899939,
+      "Scored": 1130
+    },
+    {
+      "Target": "Product HHI",
+      "Role": "export",
+      "Protocol": "test_fixed",
+      "Model": "B5",
+      "Weight": "Equal entity",
+      "MAE": 0.04539675901542882,
+      "Scored": 1130
+    },
+    {
+      "Target": "Product HHI",
+      "Role": "export",
+      "Protocol": "test_fixed",
+      "Model": "M1",
+      "Weight": "Equal entity",
+      "MAE": 0.04539662789131092,
+      "Scored": 1130
+    },
+    {
+      "Target": "Product HHI",
+      "Role": "export",
+      "Protocol": "test_fixed",
+      "Model": "M2",
+      "Weight": "Equal entity",
+      "MAE": 0.04540771644483428,
+      "Scored": 1130
+    },
+    {
+      "Target": "Product HHI",
+      "Role": "export",
+      "Protocol": "test_fixed",
+      "Model": "M3",
+      "Weight": "Equal entity",
+      "MAE": 0.04526824018836308,
+      "Scored": 1130
+    }
+  ],
+  "page8": {
+    "qualifications": 56,
+    "decision_counts": {
+      "NOT_SUPPORTED": 109,
+      "TEMPORALLY_SENSITIVE": 29,
+      "LIMITED_IMPROVEMENT": 27,
+      "INCONCLUSIVE": 27
+    }
+  }
+}

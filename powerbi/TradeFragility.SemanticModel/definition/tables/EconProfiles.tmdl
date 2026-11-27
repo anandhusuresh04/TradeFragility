@@ -1,0 +1,139 @@
+table EconProfiles
+	lineageTag: 01d31781-11ab-58ce-abd2-36a22e7fea23
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Profile log GDP' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SELECTEDVALUE(EconProfiles[GDPLog]),EconProfiles[Year]=yr,EconProfiles[Role]=dr))
+		displayFolder: EconProfiles research
+		formatString: 0.00
+		lineageTag: 1c58295d-449c-5caa-a548-203f5254db4c
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Profile nominal GDP B' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SELECTEDVALUE(EconProfiles[GDP])/1000000000,EconProfiles[Year]=yr,EconProfiles[Role]=dr))
+		displayFolder: EconProfiles research
+		formatString: $#,##0.00"B"
+		lineageTag: 32ac6d5c-7e90-5cd0-acb2-ab6a0051cf9e
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Profile portfolio B' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SELECTEDVALUE(EconProfiles[Native])/1000000,EconProfiles[Year]=yr,EconProfiles[Role]=dr))
+		displayFolder: EconProfiles research
+		formatString: $#,##0.00"B"
+		lineageTag: dad46ff0-3c2d-5e91-b807-31b46a11b266
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Profile selected outcome' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SWITCH(oc,"Aggregate HHI",SELECTEDVALUE(EconProfiles[HHI]),"Observed partners",SELECTEDVALUE(EconProfiles[Partners]),"Effective partners",SELECTEDVALUE(EconProfiles[Effective]),"Product markets",SELECTEDVALUE(EconProfiles[Markets]),"Effective / observed partners",SELECTEDVALUE(EconProfiles[Ratio])),EconProfiles[Year]=yr,EconProfiles[Role]=dr))
+		displayFolder: EconProfiles research
+		formatString: 0.000
+		lineageTag: 5b2ae594-0b96-5191-a9a4-8d39cba592f3
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Profile mapping' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc)&&HASONEVALUE(EconProfiles[Code]),CALCULATE(SELECTEDVALUE(EconProfiles[Mapping]),EconProfiles[Year]=yr,EconProfiles[Role]=dr))
+		displayFolder: EconProfiles research
+		lineageTag: f1d8e01b-6ba8-5fb1-ab51-36302bf2427b
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Log10 nominal GDP (USD)' = [Profile log GDP]
+		displayFolder: EconProfiles research
+		formatString: 0.00
+		lineageTag: 52aea946-8846-5b28-ac46-999d6563f092
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Selected structural outcome' = [Profile selected outcome]
+		displayFolder: EconProfiles research
+		formatString: 0.000
+		lineageTag: 6facb2d8-fc3b-56a1-8ee3-e6f18a156946
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Nominal GDP (USD billions)' = [Profile nominal GDP B]
+		displayFolder: EconProfiles research
+		formatString: $#,##0.00"B"
+		lineageTag: 51525fa9-4e65-570c-9001-0db8ce5fe126
+
+	column Year
+		dataType: int64
+		lineageTag: 98a2b83d-0420-5777-8748-ede84d803776
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Role
+		dataType: string
+		lineageTag: d10efd12-5ce7-5315-b7dd-0c381c553592
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Code
+		dataType: string
+		lineageTag: 47ffc47c-947d-55c2-b94b-de0ca9f08781
+		summarizeBy: none
+		sourceColumn: Code
+
+	column Label
+		dataType: string
+		lineageTag: 3c5de87e-2b6b-5fcb-b870-10a6cdba8dc5
+		summarizeBy: none
+		sourceColumn: Label
+
+	column GDP
+		dataType: double
+		lineageTag: a9b50f8b-8801-581b-a9b6-1f28a3c3d18b
+		summarizeBy: none
+		sourceColumn: GDP
+
+	column GDPLog
+		dataType: double
+		lineageTag: 819d19e9-6688-5990-a785-8f806346b7d1
+		summarizeBy: none
+		sourceColumn: GDPLog
+
+	column HHI
+		dataType: double
+		lineageTag: b2e703c1-0963-55bd-b64c-27e5edda3672
+		summarizeBy: none
+		sourceColumn: HHI
+
+	column Partners
+		dataType: int64
+		lineageTag: 0e1a9293-6fd9-551f-95d6-49a2c0119e6d
+		summarizeBy: none
+		sourceColumn: Partners
+
+	column Effective
+		dataType: double
+		lineageTag: 3bc41b40-edb0-5178-9904-11df6a96a73d
+		summarizeBy: none
+		sourceColumn: Effective
+
+	column Markets
+		dataType: int64
+		lineageTag: d7daf4d0-74ee-5829-8824-9c036282e824
+		summarizeBy: none
+		sourceColumn: Markets
+
+	column Ratio
+		dataType: double
+		lineageTag: 14578eaf-99e9-52c3-8b66-ccbc6137b4e1
+		summarizeBy: none
+		sourceColumn: Ratio
+
+	column Native
+		dataType: double
+		lineageTag: 16f3ffcc-5570-587d-bf08-a74f54478c97
+		summarizeBy: none
+		sourceColumn: Native
+
+	column Mapping
+		dataType: string
+		lineageTag: 3796cdfb-9e73-5f04-a073-3f74351e2775
+		summarizeBy: none
+		sourceColumn: Mapping
+
+	partition EconProfiles = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\EconProfiles.csv"), [Delimiter=",", Columns=13, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Year", Int64.Type}, {"Role", type text}, {"Code", type text}, {"Label", type text}, {"GDP", type number}, {"GDPLog", type number}, {"HHI", type number}, {"Partners", Int64.Type}, {"Effective", type number}, {"Markets", Int64.Type}, {"Ratio", type number}, {"Native", type number}, {"Mapping", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,127 @@
+table ForecastSensitivity
+	lineageTag: d2dfc66b-2d4f-5afa-a485-31c338dd9b82
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Sensitivity M3 MAE' = VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastSensitivity[MAE]),ForecastSensitivity[Role]=RoleSel,ForecastSensitivity[Target]=TargetSel,ForecastSensitivity[Weight]=WeightSel,ForecastSensitivity[Protocol]=ProtocolOrPopulation,ForecastSensitivity[Model]="M3",ForecastSensitivity[Sensitivity] IN {"R01","R02","R03","R04","R05"}))
+		displayFolder: ForecastSensitivity research
+		formatString: 0.0000
+		lineageTag: c29b41ae-f39b-5d22-96fa-8433438306e7
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Sensitivity M2 MAE' = VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastSensitivity[MAE]),ForecastSensitivity[Role]=RoleSel,ForecastSensitivity[Target]=TargetSel,ForecastSensitivity[Weight]=WeightSel,ForecastSensitivity[Protocol]=ProtocolOrPopulation,ForecastSensitivity[Model]="M2",ForecastSensitivity[Sensitivity] IN {"R01","R02","R03","R04","R05"}))
+		displayFolder: ForecastSensitivity research
+		formatString: 0.0000
+		lineageTag: 452aabde-2e1b-5cfa-8f53-2510178eb851
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Sensitivity M3 skill vs M2' = IF(NOT ISBLANK([Sensitivity M3 MAE]) && [Sensitivity M2 MAE]>0,1-DIVIDE([Sensitivity M3 MAE],[Sensitivity M2 MAE]))
+		displayFolder: ForecastSensitivity research
+		formatString: 0.0%
+		lineageTag: 80b9cb64-f923-5835-b6b1-461438edb37e
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Retained sensitivity value' = VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastSensitivity[RetainedValue]),ForecastSensitivity[Role]=RoleSel,ForecastSensitivity[Target]=TargetSel,ForecastSensitivity[Weight]=WeightSel,ForecastSensitivity[Protocol]=ProtocolOrPopulation,ForecastSensitivity[Model]="M3"))
+		displayFolder: ForecastSensitivity research
+		formatString: 0.000
+		lineageTag: 6e736038-d6f9-5bed-ae19-91081189d3f2
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Original sensitivity value' = VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastSensitivity[OriginalValue]),ForecastSensitivity[Role]=RoleSel,ForecastSensitivity[Target]=TargetSel,ForecastSensitivity[Weight]=WeightSel,ForecastSensitivity[Protocol]=ProtocolOrPopulation,ForecastSensitivity[Model]="M3"))
+		displayFolder: ForecastSensitivity research
+		formatString: 0.000
+		lineageTag: 84a2563e-ada2-58cd-892e-753c2d8e2d4c
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Sensitivity retained value share' = IF(NOT ISBLANK([Sensitivity M3 MAE]),DIVIDE([Retained sensitivity value],[Original sensitivity value]))
+		displayFolder: ForecastSensitivity research
+		formatString: 0.0%
+		lineageTag: a3286df4-780c-57e4-a3e3-429cb01ef8ec
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Sensitivity skill color' = IF(NOT ISBLANK([Sensitivity M3 skill vs M2]),IF([Sensitivity M3 skill vs M2]<0,"#C97B79","#39C6B2"))
+		displayFolder: ForecastSensitivity research
+		lineageTag: 377938b7-6f6f-5d39-a76a-4dd8311d32fd
+
+	column Target
+		dataType: string
+		lineageTag: 7d06ab94-32e4-5f97-bd7a-e77ddcfb85ca
+		summarizeBy: none
+		sourceColumn: Target
+
+	column Role
+		dataType: string
+		lineageTag: 652ca483-c151-5b52-86d5-27fa3f1928dc
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Protocol
+		dataType: string
+		lineageTag: b9f45b52-1ec4-57d3-b0fd-5117c1ba2d01
+		summarizeBy: none
+		sourceColumn: Protocol
+
+	column Model
+		dataType: string
+		lineageTag: 58ea915a-8a4c-5de9-8de0-7752a2b3a80b
+		summarizeBy: none
+		sourceColumn: Model
+
+	column Weight
+		dataType: string
+		lineageTag: 1fd52598-3692-5c2e-9971-ddf692a60b1a
+		summarizeBy: none
+		sourceColumn: Weight
+
+	column MAE
+		dataType: double
+		lineageTag: 2241fcb3-4bb4-5830-ab59-649bc4ee814b
+		summarizeBy: none
+		sourceColumn: MAE
+
+	column Sensitivity
+		dataType: string
+		lineageTag: c05471ee-d9cb-5099-ba9f-1542ca920b64
+		summarizeBy: none
+		sourceColumn: Sensitivity
+
+	column Subgroup
+		dataType: string
+		lineageTag: 59c74a2d-fdef-53cc-962f-3284e9a9b701
+		summarizeBy: none
+		sourceColumn: Subgroup
+
+	column Scenario
+		dataType: string
+		lineageTag: 98841291-1953-5984-8268-94d1d4257709
+		summarizeBy: none
+		sourceColumn: Scenario
+
+	column Retained
+		dataType: int64
+		lineageTag: aed048d1-a5d9-57b6-a304-e9273235409c
+		summarizeBy: none
+		sourceColumn: Retained
+
+	column RetainedValue
+		dataType: double
+		lineageTag: 64304105-59a4-5978-bc84-c6d38c1753d4
+		summarizeBy: none
+		sourceColumn: RetainedValue
+
+	column OriginalValue
+		dataType: double
+		lineageTag: f7dc5029-dd02-56df-a09b-ab4986f493ec
+		summarizeBy: none
+		sourceColumn: OriginalValue
+
+	partition ForecastSensitivity = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ForecastSensitivity.csv"), [Delimiter=",", Columns=12, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Target", type text}, {"Role", type text}, {"Protocol", type text}, {"Model", type text}, {"Weight", type text}, {"MAE", type number}, {"Sensitivity", type text}, {"Subgroup", type text}, {"Scenario", type text}, {"Retained", Int64.Type}, {"RetainedValue", type number}, {"OriginalValue", type number}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

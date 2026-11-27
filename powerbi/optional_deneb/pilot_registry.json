@@ -1,0 +1,43 @@
+{
+  "appsource_guid": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+  "candidates": [
+    {
+      "page": "2471c7df2ab055ca2b91",
+      "visual": "22f177cf70f2ab5ce386",
+      "spec": "22f177cf70f2ab5ce386.json",
+      "title": "03 Concentration Intelligence"
+    },
+    {
+      "page": "1db11d8fa60ecb6cca73",
+      "visual": "fae38b654c33bbcf5675",
+      "spec": "fae38b654c33bbcf5675.json",
+      "title": "06 Structural Discoveries"
+    },
+    {
+      "page": "5b7c46c44be36a54317b",
+      "visual": "f3a6f6b5ff0d570a589e",
+      "spec": "f3a6f6b5ff0d570a589e.json",
+      "title": "02 Bilateral Trade Explorer"
+    },
+    {
+      "page": "87b37c6311b9037b76f3",
+      "visual": "7998cd190380aefb963e",
+      "spec": "7998cd190380aefb963e.json",
+      "title": "11 Forecast Benchmark Lens"
+    },
+    {
+      "page": "e717b957e1bba1249fd4",
+      "visual": "cae73c364033256e3c73",
+      "spec": "cae73c364033256e3c73.json",
+      "title": "07 Predictive Intelligence"
+    },
+    {
+      "page": "1db11d8fa60ecb6cca73",
+      "visual": "e725f8ad61d8f81c2fd8",
+      "spec": "e725f8ad61d8f81c2fd8.json",
+      "title": "06 Structural Discoveries"
+    }
+  ],
+  "status": "authored native replacement definitions; local custom visual retrieval/rendering pending",
+  "native_fallback": "main PBIP unchanged; create isolated pilot copy only"
+}

@@ -1,0 +1,212 @@
+{
+  "$schema": "https://vega.github.io/schema/vega/v5.json",
+  "width": 600,
+  "height": 440,
+  "padding": 10,
+  "background": "#14283D",
+  "data": [
+    {
+      "name": "dataset"
+    },
+    {
+      "name": "partners",
+      "source": "dataset",
+      "transform": [
+        {
+          "type": "filter",
+          "expr": "isValid(datum[\"Share of full focal portfolio\"]) && datum[\"Share of full focal portfolio\"] > 0"
+        },
+        {
+          "type": "window",
+          "sort": {
+            "field": [
+              "Share of full focal portfolio",
+              "Label"
+            ],
+            "order": [
+              "descending",
+              "ascending"
+            ]
+          },
+          "ops": [
+            "row_number"
+          ],
+          "as": [
+            "rank"
+          ]
+        },
+        {
+          "type": "filter",
+          "expr": "datum.rank <= 8"
+        },
+        {
+          "type": "formula",
+          "as": "angle",
+          "expr": "(datum.rank-1)*2*PI/8 - PI/2"
+        },
+        {
+          "type": "formula",
+          "as": "x",
+          "expr": "width/2 + 145*cos(datum.angle)"
+        },
+        {
+          "type": "formula",
+          "as": "y",
+          "expr": "height/2 + 145*sin(datum.angle)"
+        }
+      ]
+    }
+  ],
+  "scales": [
+    {
+      "name": "lineWidth",
+      "type": "sqrt",
+      "domain": {
+        "data": "partners",
+        "field": "Share of full focal portfolio"
+      },
+      "range": [
+        1,
+        12
+      ],
+      "zero": true
+    }
+  ],
+  "marks": [
+    {
+      "type": "rule",
+      "from": {
+        "data": "partners"
+      },
+      "encode": {
+        "enter": {
+          "x": {
+            "signal": "width/2"
+          },
+          "y": {
+            "signal": "height/2"
+          },
+          "x2": {
+            "field": "x"
+          },
+          "y2": {
+            "field": "y"
+          },
+          "stroke": {
+            "value": "#39C6B2"
+          },
+          "strokeOpacity": {
+            "value": 0.65
+          },
+          "strokeWidth": {
+            "scale": "lineWidth",
+            "field": "Share of full focal portfolio"
+          },
+          "tooltip": {
+            "signal": "{partner:datum.Label, share:format(datum[\"Share of full focal portfolio\"],\".2%\")}"
+          }
+        }
+      }
+    },
+    {
+      "type": "symbol",
+      "from": {
+        "data": "partners"
+      },
+      "encode": {
+        "enter": {
+          "x": {
+            "field": "x"
+          },
+          "y": {
+            "field": "y"
+          },
+          "size": {
+            "value": 180
+          },
+          "fill": {
+            "value": "#7197B5"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "from": {
+        "data": "partners"
+      },
+      "encode": {
+        "enter": {
+          "x": {
+            "field": "x"
+          },
+          "y": {
+            "field": "y"
+          },
+          "dy": {
+            "value": -13
+          },
+          "align": {
+            "value": "center"
+          },
+          "fill": {
+            "value": "#F2F5F8"
+          },
+          "fontSize": {
+            "value": 11
+          },
+          "text": {
+            "signal": "datum.Label + \" · \" + format(datum[\"Share of full focal portfolio\"],\".2%\")"
+          }
+        }
+      }
+    },
+    {
+      "type": "symbol",
+      "encode": {
+        "enter": {
+          "x": {
+            "signal": "width/2"
+          },
+          "y": {
+            "signal": "height/2"
+          },
+          "size": {
+            "value": 1700
+          },
+          "fill": {
+            "value": "#E7BB73"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "encode": {
+        "enter": {
+          "x": {
+            "signal": "width/2"
+          },
+          "y": {
+            "signal": "height/2"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "text": {
+            "value": "FOCAL"
+          },
+          "fill": {
+            "value": "#0B1728"
+          },
+          "fontWeight": {
+            "value": "bold"
+          }
+        }
+      }
+    }
+  ]
+}

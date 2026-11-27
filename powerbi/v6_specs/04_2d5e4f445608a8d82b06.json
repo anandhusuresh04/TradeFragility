@@ -1,0 +1,172 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 5,
+    "right": 8,
+    "top": 3,
+    "bottom": 4
+  },
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Exposure annual heat\"])"
+    }
+  ],
+  "encoding": {
+    "x": {
+      "field": "Year",
+      "type": "ordinal",
+      "title": null,
+      "axis": {
+        "labelAngle": 0,
+        "labelFontSize": 12,
+        "labelPadding": 4
+      },
+      "scale": {
+        "paddingInner": 0.03,
+        "paddingOuter": 0.02
+      }
+    },
+    "y": {
+      "field": "Exposure / coverage category",
+      "type": "nominal",
+      "title": null,
+      "axis": {
+        "labelLimit": 215,
+        "labelFontSize": 12
+      },
+      "sort": [
+        "Exporter only",
+        "Importer only",
+        "Mutual majority",
+        "Neither — selected leaders",
+        "Neither",
+        "Outside selected leaders"
+      ],
+      "scale": {
+        "paddingInner": 0.04,
+        "paddingOuter": 0.02
+      }
+    },
+    "color": {
+      "field": "Exposure annual heat",
+      "type": "quantitative",
+      "title": "Monetary share",
+      "scale": {
+        "type": "sqrt",
+        "domain": [
+          0,
+          1
+        ],
+        "range": [
+          "#1C344B",
+          "#39C6B2"
+        ]
+      },
+      "legend": {
+        "format": ".0%",
+        "gradientLength": 125,
+        "values": [
+          0,
+          0.25,
+          0.5,
+          0.75,
+          1
+        ],
+        "title": "Monetary share (sqrt color scale)"
+      }
+    },
+    "tooltip": [
+      {
+        "field": "Year",
+        "type": "ordinal"
+      },
+      {
+        "field": "Exposure / coverage category",
+        "type": "nominal",
+        "title": "Category"
+      },
+      {
+        "field": "Exposure annual heat",
+        "type": "quantitative",
+        "format": ".2%",
+        "title": "Monetary share"
+      }
+    ]
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "stroke": "#14283D",
+        "strokeWidth": 0.7
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 12,
+        "fontWeight": "bold"
+      },
+      "encoding": {
+        "text": {
+          "field": "Exposure annual heat",
+          "type": "quantitative",
+          "format": ".1%"
+        },
+        "color": {
+          "condition": {
+            "test": "datum[\"Exposure annual heat\"] >= .45",
+            "value": "#0B1728"
+          },
+          "value": "#F2F5F8"
+        }
+      }
+    }
+  ],
+  "resolve": {
+    "scale": {
+      "color": "independent"
+    }
+  }
+}

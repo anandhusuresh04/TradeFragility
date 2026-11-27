@@ -1,0 +1,102 @@
+table ForecastDecisions
+	lineageTag: c26a4c32-a096-533e-b0ab-152efc148866
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Archived pairwise skill' = IF(HASONEVALUE(ForecastDecisions[Comparison]),VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastDecisions[Skill]),ForecastDecisions[Role]=RoleSel,ForecastDecisions[Target]=TargetSel,ForecastDecisions[Weight]=WeightSel,ForecastDecisions[Protocol]=ProtocolOrPopulation)))
+		displayFolder: ForecastDecisions research
+		formatString: 0.0%
+		lineageTag: 84818411-202e-5ca1-9de6-55dc0f747e11
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Archived disposition' = IF(HASONEVALUE(ForecastDecisions[Comparison]),VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastDecisions[Disposition]),ForecastDecisions[Role]=RoleSel,ForecastDecisions[Target]=TargetSel,ForecastDecisions[Weight]=WeightSel,ForecastDecisions[Protocol]=ProtocolOrPopulation)))
+		displayFolder: ForecastDecisions research
+		lineageTag: 09b7f07b-109a-5790-b714-046b268ebb8a
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Recorded wins' = IF(HASONEVALUE(ForecastDecisions[Comparison]),VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastDecisions[Wins]),ForecastDecisions[Role]=RoleSel,ForecastDecisions[Target]=TargetSel,ForecastDecisions[Weight]=WeightSel,ForecastDecisions[Protocol]=ProtocolOrPopulation)))
+		displayFolder: ForecastDecisions research
+		formatString: 0
+		lineageTag: 33f6a146-74e7-5dfb-b443-7c05315b89d3
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Disposition count' = COUNTROWS(ForecastDecisions)
+		displayFolder: ForecastDecisions research
+		formatString: 0
+		lineageTag: c130e9dd-3490-5702-b5c1-9bca501b4420
+
+	/// Display alias only; original archived disposition unchanged.
+	measure 'V5 disposition label' = VAR s=[Archived disposition] RETURN IF(NOT ISBLANK(s),SWITCH(s,"NOT_SUPPORTED","Not supported","TEMPORALLY_SENSITIVE","Temporally sensitive","LIMITED_IMPROVEMENT","Limited improvement","INCONCLUSIVE","Inconclusive",s))
+		displayFolder: V5 Presentation
+		lineageTag: 4955fe86-8638-5aea-bbce-3562b66724dd
+
+	column Target
+		dataType: string
+		lineageTag: 0d4a41c7-86a2-5428-8f5f-c705846b403d
+		summarizeBy: none
+		sourceColumn: Target
+
+	column Role
+		dataType: string
+		lineageTag: b866d609-6597-5200-98fe-ba5c48a618d1
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Protocol
+		dataType: string
+		lineageTag: 641ef360-4527-5431-a314-458383dc2fd9
+		summarizeBy: none
+		sourceColumn: Protocol
+
+	column Weight
+		dataType: string
+		lineageTag: d67a97a8-8729-56cd-8f3c-56b85d87c398
+		summarizeBy: none
+		sourceColumn: Weight
+
+	column Candidate
+		dataType: string
+		lineageTag: 10dc7151-458d-5dbd-ad27-3b56ff0cb856
+		summarizeBy: none
+		sourceColumn: Candidate
+
+	column Comparator
+		dataType: string
+		lineageTag: 26e875bf-182b-5925-8427-55f9848b2fcc
+		summarizeBy: none
+		sourceColumn: Comparator
+
+	column Comparison
+		dataType: string
+		lineageTag: ef1720b1-a1c8-5a66-88dc-4ce71300f65d
+		summarizeBy: none
+		sourceColumn: Comparison
+
+	column Skill
+		dataType: double
+		lineageTag: 3ec50909-29d1-5fa4-a231-f4a5acebd566
+		summarizeBy: none
+		sourceColumn: Skill
+
+	column Wins
+		dataType: int64
+		lineageTag: 94fe8ca1-bb88-5bb6-847f-ccdb0e4717c9
+		summarizeBy: none
+		sourceColumn: Wins
+
+	column Disposition
+		dataType: string
+		lineageTag: 8bc933c7-1abb-5608-b0e5-279d2f74827b
+		summarizeBy: none
+		sourceColumn: Disposition
+
+	partition ForecastDecisions = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ForecastDecisions.csv"), [Delimiter=",", Columns=10, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Target", type text}, {"Role", type text}, {"Protocol", type text}, {"Weight", type text}, {"Candidate", type text}, {"Comparator", type text}, {"Comparison", type text}, {"Skill", type number}, {"Wins", Int64.Type}, {"Disposition", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

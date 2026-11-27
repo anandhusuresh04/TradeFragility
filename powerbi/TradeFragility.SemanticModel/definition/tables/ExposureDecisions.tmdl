@@ -1,0 +1,42 @@
+table ExposureDecisions
+	lineageTag: cd52c301-8683-530e-a39a-80918ddfa55a
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Decision text' = SELECTEDVALUE(ExposureDecisions[Decision])
+		displayFolder: ExposureDecisions research
+		lineageTag: 29632b2b-1dc9-582f-b4a5-c0494a3da599
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Decision qualification' = SELECTEDVALUE(ExposureDecisions[Qualification])
+		displayFolder: ExposureDecisions research
+		lineageTag: e0208d7a-77b8-5854-b467-8d4bf7e0fcc6
+
+	column Question
+		dataType: string
+		lineageTag: c01cc5f0-bef7-5cf3-b62c-6d4865725a86
+		summarizeBy: none
+		sourceColumn: Question
+
+	column Decision
+		dataType: string
+		lineageTag: 02eac11e-5900-55b0-b921-c4bc614e688a
+		summarizeBy: none
+		sourceColumn: Decision
+
+	column Qualification
+		dataType: string
+		lineageTag: 9a22d7d3-6437-5372-af2e-4287941129a0
+		summarizeBy: none
+		sourceColumn: Qualification
+
+	partition ExposureDecisions = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ExposureDecisions.csv"), [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Question", type text}, {"Decision", type text}, {"Qualification", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

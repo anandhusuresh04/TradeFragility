@@ -1,0 +1,273 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "8f1de7ca6650c76e8107",
+  "position": {
+    "x": 212,
+    "y": 644,
+    "width": 680,
+    "height": 309,
+    "z": 37000,
+    "tabOrder": 37000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Partner"
+                    }
+                  },
+                  "Property": "Label"
+                }
+              },
+              "queryRef": "Partner.Label",
+              "nativeQueryRef": "Label",
+              "displayName": "Label"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pair"
+                    }
+                  },
+                  "Property": "Explorer top share"
+                }
+              },
+              "queryRef": "Pair.Explorer top share",
+              "nativeQueryRef": "Share of full focal portfolio",
+              "displayName": "Share of full focal portfolio"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Pair"
+                    }
+                  },
+                  "Property": "Explorer top partner"
+                }
+              },
+              "queryRef": "Pair.Explorer top partner",
+              "nativeQueryRef": "Recorded value (USD billions)",
+              "displayName": "Recorded value (USD billions)"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega/v5.json\",\"width\":640,\"height\":278,\"padding\":8,\"background\":\"#14283D\",\"data\":[{\"name\":\"dataset\"},{\"name\":\"partners\",\"source\":\"dataset\",\"transform\":[{\"type\":\"filter\",\"expr\":\"isValid(datum[\\\"Share of full focal portfolio\\\"]) && datum[\\\"Share of full focal portfolio\\\"] > 0\"},{\"type\":\"window\",\"sort\":{\"field\":[\"Share of full focal portfolio\",\"Label\"],\"order\":[\"descending\",\"ascending\"]},\"ops\":[\"row_number\"],\"as\":[\"rank\"]},{\"type\":\"filter\",\"expr\":\"datum.rank <= 8\"},{\"type\":\"formula\",\"as\":\"angle\",\"expr\":\"(datum.rank-1)*2*PI/8 - PI/2\"},{\"type\":\"formula\",\"as\":\"x\",\"expr\":\"width/2 + rx*cos(datum.angle)\"},{\"type\":\"formula\",\"as\":\"y\",\"expr\":\"height/2 + ry*sin(datum.angle)\"}]}],\"scales\":[{\"name\":\"lineWidth\",\"type\":\"sqrt\",\"domain\":{\"data\":\"partners\",\"field\":\"Share of full focal portfolio\"},\"range\":[1,9],\"zero\":true}],\"marks\":[{\"type\":\"rule\",\"from\":{\"data\":\"partners\"},\"encode\":{\"update\":{\"x\":{\"signal\":\"width/2\"},\"y\":{\"signal\":\"height/2\"},\"x2\":{\"field\":\"x\"},\"y2\":{\"field\":\"y\"},\"stroke\":{\"value\":\"#39C6B2\"},\"strokeOpacity\":{\"value\":0.65},\"strokeWidth\":{\"scale\":\"lineWidth\",\"field\":\"Share of full focal portfolio\"},\"tooltip\":{\"signal\":\"{Partner:datum.Label, Share:format(datum[\\\"Share of full focal portfolio\\\"],\\\".2%\\\"), \\\"Value (USD B)\\\":format(datum[\\\"Recorded value (USD billions)\\\"],\\\",.2f\\\")}\"}}}},{\"type\":\"symbol\",\"from\":{\"data\":\"partners\"},\"encode\":{\"update\":{\"x\":{\"field\":\"x\"},\"y\":{\"field\":\"y\"},\"size\":{\"value\":180},\"fill\":{\"value\":\"#7197B5\"},\"tooltip\":{\"signal\":\"{Partner:datum.Label, Share:format(datum[\\\"Share of full focal portfolio\\\"],\\\".2%\\\"), \\\"Value (USD B)\\\":format(datum[\\\"Recorded value (USD billions)\\\"],\\\",.2f\\\")}\"}}}},{\"type\":\"text\",\"from\":{\"data\":\"partners\"},\"encode\":{\"update\":{\"x\":{\"field\":\"x\"},\"y\":{\"field\":\"y\"},\"dy\":{\"signal\":\"sin(datum.angle)>0.15 ? 14 : -12\"},\"align\":{\"value\":\"center\"},\"fill\":{\"value\":\"#F2F5F8\"},\"fontSize\":{\"value\":11},\"text\":{\"signal\":\"datum.Label + \\\" · \\\" + format(datum[\\\"Share of full focal portfolio\\\"],\\\".1%\\\")\"},\"limit\":{\"value\":145}}}},{\"type\":\"symbol\",\"encode\":{\"update\":{\"x\":{\"signal\":\"width/2\"},\"y\":{\"signal\":\"height/2\"},\"size\":{\"value\":1700},\"fill\":{\"value\":\"#E7BB73\"}}}},{\"type\":\"text\",\"encode\":{\"update\":{\"x\":{\"signal\":\"width/2\"},\"y\":{\"signal\":\"height/2\"},\"align\":{\"value\":\"center\"},\"baseline\":{\"value\":\"middle\"},\"text\":{\"value\":\"FOCAL\"},\"fill\":{\"value\":\"#0B1728\"},\"fontWeight\":{\"value\":\"bold\"}}}}],\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\",\"resize\":true},\"signals\":[{\"name\":\"rx\",\"update\":\"max(35, width/2-122)\"},{\"name\":\"ry\",\"update\":\"max(25, height/2-34)\"}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vega'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Counterpart relationship network'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Schematic positions · line width = share of full focal portfolio'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

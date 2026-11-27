@@ -1,0 +1,121 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D"
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8"
+    }
+  },
+  "width": "container",
+  "height": "container",
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#7197B5",
+        "strokeWidth": 2
+      },
+      "encoding": {
+        "y": {
+          "field": "ProfileLabel",
+          "type": "nominal",
+          "title": null
+        },
+        "x": {
+          "field": "Profile entity share",
+          "type": "quantitative",
+          "axis": {
+            "format": "%"
+          },
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "title": "Share"
+        },
+        "x2": {
+          "field": "Profile value share"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "fold": [
+            "Profile entity share",
+            "Profile value share"
+          ],
+          "as": [
+            "Perspective",
+            "Share"
+          ]
+        }
+      ],
+      "mark": {
+        "type": "point",
+        "filled": true,
+        "size": 110
+      },
+      "encoding": {
+        "y": {
+          "field": "ProfileLabel",
+          "type": "nominal",
+          "title": null
+        },
+        "x": {
+          "field": "Share",
+          "type": "quantitative",
+          "axis": {
+            "format": "%"
+          },
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "title": "Share"
+        },
+        "color": {
+          "field": "Perspective",
+          "scale": {
+            "domain": [
+              "Profile entity share",
+              "Profile value share"
+            ],
+            "range": [
+              "#7197B5",
+              "#39C6B2"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "ProfileLabel"
+          },
+          {
+            "field": "Perspective"
+          },
+          {
+            "field": "Share",
+            "format": ".2%"
+          }
+        ]
+      }
+    }
+  ]
+}

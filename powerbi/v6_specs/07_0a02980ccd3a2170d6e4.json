@@ -1,0 +1,219 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 65,
+    "top": 7,
+    "bottom": 6
+  },
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Sensitivity M3 skill vs M2\"])"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "x": {
+          "field": "Sensitivity M3 skill vs M2",
+          "type": "quantitative",
+          "title": "Skill relative to M2",
+          "axis": {
+            "format": "+.2%",
+            "tickCount": 4
+          },
+          "scale": {
+            "zero": true
+          }
+        },
+        "y": {
+          "field": "Scenario",
+          "type": "nominal",
+          "title": null,
+          "sort": "ascending",
+          "axis": {
+            "labelLimit": 235
+          }
+        },
+        "color": {
+          "condition": {
+            "test": "datum[\"Sensitivity M3 skill vs M2\"] < 0",
+            "value": "#C97B79"
+          },
+          "value": "#39C6B2"
+        },
+        "tooltip": [
+          {
+            "field": "Scenario",
+            "type": "nominal"
+          },
+          {
+            "field": "Sensitivity M3 skill vs M2",
+            "type": "quantitative",
+            "format": "+.2%"
+          },
+          {
+            "field": "Sensitivity retained value share",
+            "type": "quantitative",
+            "format": ".2%",
+            "title": "Retained monetary share"
+          }
+        ]
+      }
+    },
+    {
+      "data": {
+        "values": [
+          {
+            "zero": 0
+          }
+        ]
+      },
+      "mark": {
+        "type": "rule",
+        "color": "#F2F5F8",
+        "strokeWidth": 1
+      },
+      "encoding": {
+        "x": {
+          "field": "zero",
+          "type": "quantitative",
+          "title": "Skill relative to M2",
+          "axis": {
+            "format": "+.2%",
+            "tickCount": 4
+          }
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum[\"Sensitivity M3 skill vs M2\"] >= 0"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 12,
+        "color": "#F2F5F8",
+        "align": "left",
+        "dx": 5
+      },
+      "encoding": {
+        "x": {
+          "field": "Sensitivity M3 skill vs M2",
+          "type": "quantitative",
+          "title": "Skill relative to M2",
+          "axis": {
+            "format": "+.2%",
+            "tickCount": 4
+          },
+          "scale": {
+            "zero": true
+          }
+        },
+        "y": {
+          "field": "Scenario",
+          "type": "nominal",
+          "title": null,
+          "sort": "ascending",
+          "axis": {
+            "labelLimit": 235
+          }
+        },
+        "text": {
+          "field": "Sensitivity M3 skill vs M2",
+          "type": "quantitative",
+          "format": "+.2%"
+        }
+      }
+    },
+    {
+      "transform": [
+        {
+          "filter": "datum[\"Sensitivity M3 skill vs M2\"] < 0"
+        }
+      ],
+      "mark": {
+        "type": "text",
+        "fontSize": 12,
+        "color": "#F2F5F8",
+        "align": "right",
+        "dx": -5
+      },
+      "encoding": {
+        "x": {
+          "field": "Sensitivity M3 skill vs M2",
+          "type": "quantitative",
+          "title": "Skill relative to M2",
+          "axis": {
+            "format": "+.2%",
+            "tickCount": 4
+          },
+          "scale": {
+            "zero": true
+          }
+        },
+        "y": {
+          "field": "Scenario",
+          "type": "nominal",
+          "title": null,
+          "sort": "ascending",
+          "axis": {
+            "labelLimit": 235
+          }
+        },
+        "text": {
+          "field": "Sensitivity M3 skill vs M2",
+          "type": "quantitative",
+          "format": "+.2%"
+        }
+      }
+    }
+  ]
+}

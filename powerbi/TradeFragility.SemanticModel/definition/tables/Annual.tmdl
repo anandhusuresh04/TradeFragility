@@ -1,0 +1,154 @@
+table Annual
+	lineageTag: 6f078fdc-8b8d-5d36-8510-edfd578bed8c
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Selected Year' = IF(ISFILTERED(DimYear[Year]), SELECTEDVALUE(DimYear[Year]), 2024)
+		displayFolder: Annual research
+		formatString: 0
+		lineageTag: eefffae8-7512-5f91-b4d5-1a1c1d995da5
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Global Trade Tn' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[ValueNative]), DimYear[Year] = Y) / 1000000000)
+		displayFolder: Annual research
+		formatString: $0.00"T"
+		lineageTag: 928479ed-1c9a-56ef-a57c-5757e4c9883c
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Reporting Entities' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[Entities]), DimYear[Year] = Y))
+		displayFolder: Annual research
+		formatString: #,##0
+		lineageTag: 030df307-d721-5094-b32d-38ffee8104a8
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Observed HS Products' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[Products]), DimYear[Year] = Y))
+		displayFolder: Annual research
+		formatString: #,##0
+		lineageTag: 7eb79dd0-61be-5e96-9c63-d415e9ec20f3
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Directed Pairs' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[Pairs]), DimYear[Year] = Y))
+		displayFolder: Annual research
+		formatString: #,##0
+		lineageTag: 13d8c144-1216-5768-9cb2-09e6f0e7404e
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Underlying Records M' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[Records]), DimYear[Year] = Y) / 1000000)
+		displayFolder: Annual research
+		formatString: 0.00"M"
+		lineageTag: e73e40b1-788d-5b2f-b1bc-0686f4e1bafb
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Global YoY Pct' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Annual[YoYPct]), DimYear[Year] = Y) / 100)
+		displayFolder: Annual research
+		formatString: 0.0%
+		lineageTag: d250036d-ac6c-5db3-b4c1-0c2504412a53
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Global Trend Tn' = IF(HASONEVALUE(Annual[Year]), SUM(Annual[ValueNative]) / 1000000000)
+		displayFolder: Annual research
+		formatString: $0.00"T"
+		lineageTag: d806afa9-7cbb-539e-b4fb-525b8a687893
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Trend YoY' = IF(HASONEVALUE(Annual[Year]), SELECTEDVALUE(Annual[YoYPct]) / 100)
+		displayFolder: Annual research
+		formatString: 0.00%
+		lineageTag: 9b4e93c3-ede5-56b4-81e2-9b0f16db131d
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Global Context' = VAR Y = [Selected Year] RETURN IF(ISBLANK(Y), "Select one year", "GLOBAL | " & FORMAT(Y,"0") & " | NOMINAL USD")
+		displayFolder: Annual research
+		lineageTag: 6d29107b-47a0-5aa9-807e-dc2cd1756210
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Reference Context' = VAR Y = [Selected Year] RETURN IF(ISBLANK(Y), "Select exactly one reference year", IF(ISFILTERED(DimYear[Year]), "Selected year: ", "Latest available: ") & FORMAT(Y,"0"))
+		displayFolder: Annual research
+		lineageTag: b44e03cb-ce64-5316-a2a0-3e606d0e446f
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Peak Trade Tn' = CALCULATE(MAX(Annual[ValueNative]), REMOVEFILTERS(DimYear), REMOVEFILTERS(Annual)) / 1000000000
+		displayFolder: Annual research
+		formatString: $0.00"T"
+		lineageTag: 251d7f43-2770-585f-8d28-dfe9aa8f0c38
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Peak Year' = VAR P = [Peak Trade Tn] RETURN CALCULATE(MIN(Annual[Year]), REMOVEFILTERS(DimYear), FILTER(ALL(Annual), ABS(Annual[ValueNative] / 1000000000 - P) < 0.000000001))
+		displayFolder: Annual research
+		formatString: 0
+		lineageTag: 022814ae-ebfc-5500-83e1-7cfd8db26489
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Change from Peak' = IF(NOT ISBLANK([Selected Year]), DIVIDE([Global Trade Tn], [Peak Trade Tn]) - 1)
+		displayFolder: Annual research
+		formatString: 0.00%
+		lineageTag: 35552107-4fb2-5eec-9f50-7495f3e498b8
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Research Takeaway' = VAR Y = [Selected Year] VAR G = [Global YoY Pct] VAR P = [Change from Peak] RETURN IF(ISBLANK(Y), "Select one year", IF(ISBLANK(G), "First observed year; no prior-year comparison", FORMAT(G,"+0.00%;-0.00%;0.00%") & " vs prior year") & " | " & IF(ABS(P)<0.000000001,"Period peak",FORMAT(ABS(P),"0.00%") & " below " & FORMAT([Peak Year],"0") & " peak"))
+		displayFolder: Annual research
+		lineageTag: 0033d9a3-da66-5acc-bf90-c78e40b9af7d
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Structure Takeaway' = VAR Y = [Selected Year] VAR A = CALCULATE(SELECTEDVALUE(Annual[ValueNative]), DimYear[Year] = Y) VAR C = TOPN(5, CALCULATETABLE(Chapter, REMOVEFILTERS(DimChapter), DimYear[Year] = Y), Chapter[ValueNative], DESC, Chapter[Code], ASC) VAR E = SUMX(FILTER(ALL(Geo), Geo[Year] = Y && Geo[Role] = "exporter" && Geo[Rank] <= 5), Geo[Share]) VAR I = SUMX(FILTER(ALL(Geo), Geo[Year] = Y && Geo[Role] = "importer" && Geo[Rank] <= 5), Geo[Share]) RETURN IF(ISBLANK(Y) || ISBLANK(A) || A <= 0, "Select one reference year", "Top five shares of annual trade | HS chapters " & FORMAT(DIVIDE(SUMX(C, Chapter[ValueNative]), A), "0.0%") & "  ·  Exporters " & FORMAT(E, "0.0%") & "  ·  Importers " & FORMAT(I, "0.0%"))
+		displayFolder: Annual research
+		lineageTag: 7808a7e2-f6c8-5702-8a5e-2acc8be70d4c
+
+	column Year
+		dataType: int64
+		lineageTag: 383e5486-56b1-5511-b3f4-c043f6e5932b
+		summarizeBy: none
+		sourceColumn: Year
+
+	column ValueNative
+		dataType: double
+		lineageTag: f1233521-ac13-53a0-b55d-02c16861322b
+		summarizeBy: none
+		sourceColumn: ValueNative
+		isHidden
+
+	column Entities
+		dataType: int64
+		lineageTag: 75e40e90-f7b7-5faf-9f71-6dc58f2aeb53
+		summarizeBy: none
+		sourceColumn: Entities
+		isHidden
+
+	column Products
+		dataType: int64
+		lineageTag: 1ffd6783-dbf3-5ad7-ac91-08e0a40ec520
+		summarizeBy: none
+		sourceColumn: Products
+		isHidden
+
+	column Pairs
+		dataType: int64
+		lineageTag: f2b104d7-aa3d-51ae-b12b-5f7cf7758d7b
+		summarizeBy: none
+		sourceColumn: Pairs
+		isHidden
+
+	column Records
+		dataType: int64
+		lineageTag: 2ccf1da7-b5c8-566f-acf7-36a59159afc8
+		summarizeBy: none
+		sourceColumn: Records
+		isHidden
+
+	column YoYPct
+		dataType: double
+		lineageTag: 6adc6fc2-653b-5c3e-a0de-915c45a2936e
+		summarizeBy: none
+		sourceColumn: YoYPct
+		isHidden
+
+	partition Annual = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Annual.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Table.ReplaceValue(Headers, "", null, Replacer.ReplaceValue, {"YoYPct"}), {{"Year", Int64.Type}, {"ValueNative", type number}, {"Entities", Int64.Type}, {"Products", Int64.Type}, {"Pairs", Int64.Type}, {"Records", Int64.Type}, {"YoYPct", type number}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

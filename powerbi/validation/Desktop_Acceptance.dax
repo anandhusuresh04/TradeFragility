@@ -1,0 +1,50 @@
+EVALUATE
+CALCULATETABLE(ROW("Year", [Selected Year], "Global Trade Tn", [Global Trade Tn], "Entities", [Reporting Entities], "HS Products", [Observed HS Products], "Pairs", [Directed Pairs], "Records M", [Underlying Records M]), TREATAS({2024}, DimYear[Year]))
+
+EVALUATE
+SUMMARIZECOLUMNS(Annual[Year], "Global Trade Tn", [Global Trend Tn])
+ORDER BY Annual[Year]
+
+EVALUATE
+CALCULATETABLE(SUMMARIZECOLUMNS(DimChapter[Label], "Share", [Chapter Global Share], "USD Bn", [Chapter Value Bn]), TREATAS({2024}, DimYear[Year]))
+
+EVALUATE
+CALCULATETABLE(ROW("Flow USD Bn", [Selected Flow Bn], "Full focal share", [Portfolio Share], "Pairs", [Selected Flow Pairs], "Global unchanged", [Global Trade Tn]), TREATAS({2024},DimYear[Year]), TREATAS({"Export"},Direction[Direction]), TREATAS({"156"},Focal[Code]), TREATAS({"842"},Partner[Code]))
+
+EVALUATE
+CALCULATETABLE(ROW("Flow USD Bn", [Selected Flow Bn], "Full focal share", [Portfolio Share], "Pairs", [Selected Flow Pairs], "Global unchanged", [Global Trade Tn]), TREATAS({2024},DimYear[Year]), TREATAS({"Import"},Direction[Direction]), TREATAS({"156"},Focal[Code]), TREATAS({"842"},Partner[Code]))
+
+// R2: default cleared state and exact annual insight
+EVALUATE
+ROW("Reference",[Reference Context],"Trade Tn",[Global Trade Tn],"YoY",[Global YoY Pct],"Peak year",[Peak Year],"Peak Tn",[Peak Trade Tn],"Change from peak",[Change from Peak],"Takeaway",[Research Takeaway])
+
+EVALUATE
+CALCULATETABLE(ROW("Reference",[Reference Context],"Trade Tn",[Global Trade Tn],"YoY",[Global YoY Pct],"Peak year",[Peak Year],"Change from peak",[Change from Peak]),TREATAS({1995},DimYear[Year]))
+
+EVALUATE
+CALCULATETABLE(SUMMARIZECOLUMNS(Geo[Label],"Share",[Export Top Share],"USD Bn",[Export Value Bn],"Rank",[Export Rank]),TREATAS({2024},DimYear[Year]))
+ORDER BY [Rank]
+
+EVALUATE
+CALCULATETABLE(SUMMARIZECOLUMNS(Geo[Label],"Share",[Import Top Share],"USD Bn",[Import Value Bn],"Rank",[Import Rank]),TREATAS({2024},DimYear[Year]))
+ORDER BY [Rank]
+
+EVALUATE
+CALCULATETABLE(SUMMARIZECOLUMNS(DimChapter[Label],"Share",[Leading Chapter Share],"USD Bn",[Visible Chapter Value Bn]),TREATAS({2024},DimYear[Year]))
+ORDER BY [Share] DESC
+
+EVALUATE
+CALCULATETABLE(ROW("Full global trade Tn",[Global Trade Tn],"Selected chapter share",[Chapter Global Share],"Visible chapter share",[Leading Chapter Share]),TREATAS({2024},DimYear[Year]),TREATAS({"01"},DimChapter[Code]))
+
+EVALUATE
+CALCULATETABLE(ROW("Reference",[Reference Context],"Trade Tn",[Global Trade Tn],"Change from peak",[Change from Peak]),TREATAS({2023,2024},DimYear[Year]))
+
+// R3: annual structure takeaway, invariant to chapter focus; compare expected_values and r3_structure_reference.json.
+EVALUATE
+CALCULATETABLE(ROW("Summary", [Structure Takeaway]), TREATAS({2024}, DimYear[Year]))
+
+EVALUATE
+CALCULATETABLE(ROW("Summary", [Structure Takeaway]), TREATAS({2024}, DimYear[Year]), TREATAS({"85"}, DimChapter[Code]))
+
+EVALUATE
+CALCULATETABLE(ROW("Summary", [Structure Takeaway]), TREATAS({2019}, DimYear[Year]))

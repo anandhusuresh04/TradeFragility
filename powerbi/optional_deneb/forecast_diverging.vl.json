@@ -1,0 +1,74 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D"
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8"
+    }
+  },
+  "width": "container",
+  "height": "container",
+  "layer": [
+    {
+      "mark": {
+        "type": "rule",
+        "color": "#AEC2D2"
+      },
+      "encoding": {
+        "x": {
+          "datum": 0
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "y": {
+          "field": "Lens",
+          "type": "nominal",
+          "sort": null,
+          "title": null
+        },
+        "x": {
+          "field": "Lens signed skill",
+          "type": "quantitative",
+          "axis": {
+            "format": "%"
+          },
+          "title": "Skill vs persistence"
+        },
+        "color": {
+          "condition": {
+            "test": "datum[\"Lens signed skill\"] < 0",
+            "value": "#C97B79"
+          },
+          "value": "#39C6B2"
+        },
+        "tooltip": [
+          {
+            "field": "Lens"
+          },
+          {
+            "field": "Lens signed skill",
+            "format": ".2%"
+          }
+        ]
+      }
+    }
+  ]
+}

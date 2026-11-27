@@ -1,0 +1,2989 @@
+{
+  "status": "V2_INDEPENDENT_READBACK_PASS_DESKTOP_PENDING",
+  "checks": [
+    {
+      "check": "original full package exact",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Annual.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Annual.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Chapter.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Chapter.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ClaimControls.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ClaimControls.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Concentration.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Concentration.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Decomposition.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Decomposition.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/DimChapter.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/DimChapter.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/DimYear.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/DimYear.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Direction.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Direction.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/EconOutcome.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/EconOutcome.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Economic.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Economic.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ExposureDecisions.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ExposureDecisions.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ExposureMix.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ExposureMix.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Focal.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Focal.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ForecastAggregate.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ForecastAggregate.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ForecastAnnual.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ForecastAnnual.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ForecastDecisions.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ForecastDecisions.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ForecastProtocol.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ForecastProtocol.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ForecastSensitivity.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ForecastSensitivity.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ForecastTarget.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ForecastTarget.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ForecastWeight.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ForecastWeight.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Geo.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Geo.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/GrainChoice.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/GrainChoice.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Pair.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Pair.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Partner.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Partner.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ProductChoice.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ProductChoice.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ProductExposure.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ProductExposure.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ProfileChoice.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ProfileChoice.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Qualifications.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Qualifications.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/ScopeChoice.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/ScopeChoice.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original expressions TradeFragility.SemanticModel/definition/tables/Structural.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original column definitions TradeFragility.SemanticModel/definition/tables/Structural.tmdl",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Annual.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Chapter.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ClaimControls.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Concentration.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Decomposition.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/DimChapter.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/DimYear.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Direction.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/EconOutcome.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Economic.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ExposureDecisions.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ExposureMix.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Focal.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ForecastAggregate.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ForecastAnnual.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ForecastDecisions.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ForecastProtocol.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ForecastSensitivity.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ForecastTarget.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ForecastWeight.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Geo.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/GrainChoice.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Pair.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Partner.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ProductChoice.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ProductExposure.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ProfileChoice.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Qualifications.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/ScopeChoice.csv",
+      "pass": true
+    },
+    {
+      "check": "original fact/dimension bytes dashboard_data/Structural.csv",
+      "pass": true
+    },
+    {
+      "check": "all 30 tables preserved",
+      "pass": true
+    },
+    {
+      "check": "93 original measures preserved",
+      "pass": true
+    },
+    {
+      "check": "TradeFragility_PBI_Source_Inputs_20261127_155627_69ae6b6a.zip exact archive",
+      "pass": true
+    },
+    {
+      "check": "product_exposure_profiles.csv member unique",
+      "pass": true
+    },
+    {
+      "check": "product dictionary exact full description",
+      "pass": true
+    },
+    {
+      "check": "short labels unique",
+      "pass": true
+    },
+    {
+      "check": "original lexical labels exact",
+      "pass": true
+    },
+    {
+      "check": "TradeFragility_N04_C1_Evidence(1).zip exact archive",
+      "pass": true
+    },
+    {
+      "check": "directional_trade_context.csv member unique",
+      "pass": true
+    },
+    {
+      "check": "C1 member matches installed accepted receipt",
+      "pass": true
+    },
+    {
+      "check": "accepted joint support exact keys",
+      "pass": true
+    },
+    {
+      "check": "economic GDP exact values",
+      "pass": true
+    },
+    {
+      "check": "economic HHI exact values",
+      "pass": true
+    },
+    {
+      "check": "economic Partners exact values",
+      "pass": true
+    },
+    {
+      "check": "economic Effective exact values",
+      "pass": true
+    },
+    {
+      "check": "economic Markets exact values",
+      "pass": true
+    },
+    {
+      "check": "economic Native exact values",
+      "pass": true
+    },
+    {
+      "check": "GDP log10 verified",
+      "pass": true
+    },
+    {
+      "check": "mapping classes unchanged",
+      "pass": true
+    },
+    {
+      "check": "effective / observed ratio verified",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2010/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2010/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2011/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2011/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2012/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2012/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2013/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2013/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2014/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2014/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2015/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2015/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2016/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2016/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2017/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2017/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2018/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2018/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2019/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2019/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2020/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2020/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2021/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2021/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2022/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2022/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2023/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2023/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2024/export/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Aggregate HHI count",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Aggregate HHI monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Aggregate HHI Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Observed partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Effective partners count",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Effective partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Effective partners Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Product markets count",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Product markets monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Product markets Spearman rank",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Effective / observed partners count",
+      "pass": true
+    },
+    {
+      "check": "2024/import/Effective / observed partners monetary coverage",
+      "pass": true
+    },
+    {
+      "check": "component row count",
+      "pass": true
+    },
+    {
+      "check": "Within-outcome change exact component",
+      "pass": true
+    },
+    {
+      "check": "Monetary reweighting exact component",
+      "pass": true
+    },
+    {
+      "check": "Earlier bridge exact component",
+      "pass": true
+    },
+    {
+      "check": "Later bridge exact component",
+      "pass": true
+    },
+    {
+      "check": "58 full changes reconcile to 4 components",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1995 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1995 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1996 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1996 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1997 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1997 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1998 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1998 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1999 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 1999 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2000 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2000 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2001 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2001 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2002 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2002 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2003 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2003 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2004 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2004 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2005 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2005 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2006 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2006 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2007 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2007 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2008 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2008 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2009 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2009 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2010 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2010 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2011 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2011 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2012 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2012 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2013 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2013 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2014 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2014 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2015 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2015 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2016 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2016 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2017 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2017 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2018 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2018 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2019 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2019 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2020 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2020 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2021 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2021 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2022 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2022 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2023 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2023 product",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2024 aggregate",
+      "pass": true
+    },
+    {
+      "check": "coverage partition 2024 product",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIexportdevelopment_rollingEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIexportdevelopment_rollingOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIexporttest_expandingEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIexporttest_expandingOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIexporttest_fixedEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIexporttest_fixedOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIexportvalidation_fixedEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIexportvalidation_fixedOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIimportdevelopment_rollingEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIimportdevelopment_rollingOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIimporttest_expandingEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIimporttest_expandingOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIimporttest_fixedEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIimporttest_fixedOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIimportvalidation_fixedEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Aggregate HHIimportvalidation_fixedOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIexportdevelopment_rollingEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIexportdevelopment_rollingOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIexporttest_expandingEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIexporttest_expandingOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIexporttest_fixedEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIexporttest_fixedOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIexportvalidation_fixedEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIexportvalidation_fixedOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIimportdevelopment_rollingEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIimportdevelopment_rollingOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIimporttest_expandingEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIimporttest_expandingOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIimporttest_fixedEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIimporttest_fixedOrigin value",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIimportvalidation_fixedEqual entity",
+      "pass": true
+    },
+    {
+      "check": "all five primary sensitivity cases Product HHIimportvalidation_fixedOrigin value",
+      "pass": true
+    },
+    {
+      "check": "nine models and B4 lowest default",
+      "pass": true
+    },
+    {
+      "check": "qualifications unchanged count and original full texts",
+      "pass": true
+    },
+    {
+      "check": "Page 01 all original interactions exact",
+      "pass": true
+    },
+    {
+      "check": "original control 80d3f808aaadf2ad4fb1",
+      "pass": true
+    },
+    {
+      "check": "original control b1deb9bbcb4788cc3752",
+      "pass": true
+    },
+    {
+      "check": "original control ab661a8e16712ff2ffd9",
+      "pass": true
+    },
+    {
+      "check": "original control 81d846968dd2fdfdcf10",
+      "pass": true
+    },
+    {
+      "check": "scalar timeline 519af092c2d2325f3add",
+      "pass": true
+    },
+    {
+      "check": "original control c0b6b36875d3523c214a",
+      "pass": true
+    },
+    {
+      "check": "original control 578fb782ce3e26ab1d79",
+      "pass": true
+    },
+    {
+      "check": "original control 41dfe7daef280a277815",
+      "pass": true
+    },
+    {
+      "check": "original control 5d9c75966897ebba5a6a",
+      "pass": true
+    },
+    {
+      "check": "original control f026f76f0ff65028a698",
+      "pass": true
+    },
+    {
+      "check": "original control 6355ef4b09a6a294b9c9",
+      "pass": true
+    },
+    {
+      "check": "original control 93aad2c63935d8f6fe16",
+      "pass": true
+    },
+    {
+      "check": "original control e287ddad012b0b5e9316",
+      "pass": true
+    },
+    {
+      "check": "original control 34a7d0dfb213d0db284d",
+      "pass": true
+    },
+    {
+      "check": "original control c8c2fb044800085f1af2",
+      "pass": true
+    },
+    {
+      "check": "original control 897c16babc750168a6dd",
+      "pass": true
+    },
+    {
+      "check": "original control edddb0e7080977580be7",
+      "pass": true
+    },
+    {
+      "check": "original control d25efcc784cd6eaf2374",
+      "pass": true
+    },
+    {
+      "check": "scalar timeline 4d3bbb25cdb99c7aa979",
+      "pass": true
+    },
+    {
+      "check": "original control d34c8541c898e2f0ea49",
+      "pass": true
+    },
+    {
+      "check": "original control 3ab2c2b2652bdce1e66b",
+      "pass": true
+    },
+    {
+      "check": "original control 50e6201db4e4cbae390b",
+      "pass": true
+    },
+    {
+      "check": "original control e2704a398a32249fb959",
+      "pass": true
+    },
+    {
+      "check": "original control 475a38460239afc9115d",
+      "pass": true
+    },
+    {
+      "check": "original control 420c0d7a20873073cb39",
+      "pass": true
+    },
+    {
+      "check": "original control ca7df0b3302e8b1c0585",
+      "pass": true
+    },
+    {
+      "check": "partner click filters only permitted history",
+      "pass": true
+    },
+    {
+      "check": "scalar timeline 785422a5d2e27fdee706",
+      "pass": true
+    },
+    {
+      "check": "original control 4ffe686ce86afa8a44bc",
+      "pass": true
+    },
+    {
+      "check": "original control 90718dca2d178ce1940b",
+      "pass": true
+    },
+    {
+      "check": "original control 4f665804038bb8e2e61c",
+      "pass": true
+    },
+    {
+      "check": "original control 001b2bfac128ccf4b012",
+      "pass": true
+    },
+    {
+      "check": "original control 7c077d83a6ecb5b65cc6",
+      "pass": true
+    },
+    {
+      "check": "original control e9cffe44fd6133d5611d",
+      "pass": true
+    },
+    {
+      "check": "original control 61da134ba3a61b7569b3",
+      "pass": true
+    },
+    {
+      "check": "original control e2afb0f9e30b4a2ab5fb",
+      "pass": true
+    },
+    {
+      "check": "original control b1aabdb40e23f34b4715",
+      "pass": true
+    },
+    {
+      "check": "original control 407b66cd16291e92dbea",
+      "pass": true
+    },
+    {
+      "check": "original control fa73d04732b0c5454a70",
+      "pass": true
+    },
+    {
+      "check": "original control 8d7930bfa0cdd184f140",
+      "pass": true
+    },
+    {
+      "check": "original control 25b52899868c0dc9b2db",
+      "pass": true
+    },
+    {
+      "check": "original control c14eb1875bc6cdf13527",
+      "pass": true
+    },
+    {
+      "check": "original control fb6a4aacd0261965c317",
+      "pass": true
+    },
+    {
+      "check": "original control 8e4e5ad2ebcb188df16c",
+      "pass": true
+    },
+    {
+      "check": "original control 1c081a5fcc62f2ef3dae",
+      "pass": true
+    },
+    {
+      "check": "original control 2ccc0777d37000b52ac9",
+      "pass": true
+    },
+    {
+      "check": "original control c0c161298601f5cce9e5",
+      "pass": true
+    },
+    {
+      "check": "original control 8558c9978baf0c56d2ab",
+      "pass": true
+    },
+    {
+      "check": "scalar timeline ebf271b9501b17fdaf7f",
+      "pass": true
+    },
+    {
+      "check": "original control d544563be9e99dc6f8a9",
+      "pass": true
+    },
+    {
+      "check": "original control 84d3aecef887440e33ca",
+      "pass": true
+    },
+    {
+      "check": "original control 5ac408630e2cd6b770b0",
+      "pass": true
+    },
+    {
+      "check": "original control 2863d20b54269368d973",
+      "pass": true
+    },
+    {
+      "check": "original control 2e43a5107fc7da21e7e2",
+      "pass": true
+    },
+    {
+      "check": "original control 82ea16594778ea5cb15d",
+      "pass": true
+    },
+    {
+      "check": "original control c39c9f2e70b6b500d0c9",
+      "pass": true
+    },
+    {
+      "check": "original control 4d6532a734e7e7596d56",
+      "pass": true
+    },
+    {
+      "check": "original control e91ab81eec4ed67853c6",
+      "pass": true
+    },
+    {
+      "check": "original control 106152ee729295f7eed8",
+      "pass": true
+    },
+    {
+      "check": "scalar timeline 7d89c1dab2c91b007b77",
+      "pass": true
+    },
+    {
+      "check": "original control c5b86f607e68214521fe",
+      "pass": true
+    },
+    {
+      "check": "original control 25670435b40c07b6fcf0",
+      "pass": true
+    },
+    {
+      "check": "scalar timeline 1163113e10c18e9e931b",
+      "pass": true
+    },
+    {
+      "check": "original control 3bfcfc8df44fd289cdb9",
+      "pass": true
+    },
+    {
+      "check": "original control 795a90137b6a218ef150",
+      "pass": true
+    },
+    {
+      "check": "original control e8190e9315214d9b44ed",
+      "pass": true
+    },
+    {
+      "check": "original control ca8284edafd31d14cf37",
+      "pass": true
+    },
+    {
+      "check": "original control a05e4de6837ab9e67ec6",
+      "pass": true
+    },
+    {
+      "check": "original control d72737c9a06d4937d065",
+      "pass": true
+    },
+    {
+      "check": "original control 3f9272dc4d321b95d135",
+      "pass": true
+    },
+    {
+      "check": "original control aa2b51e323ee83b88298",
+      "pass": true
+    },
+    {
+      "check": "original control 6dac973dc331ec234cb2",
+      "pass": true
+    },
+    {
+      "check": "original control 3e3c3bc25b175826b284",
+      "pass": true
+    },
+    {
+      "check": "original control dcacc0e74e8c9f622c4e",
+      "pass": true
+    },
+    {
+      "check": "scalar timeline 9853bc5a70bba4ac2ac0",
+      "pass": true
+    },
+    {
+      "check": "scalar timeline 1a30c7011b92f4bab20b",
+      "pass": true
+    },
+    {
+      "check": "original control 0a9e61e526ccdb8a0103",
+      "pass": true
+    },
+    {
+      "check": "original control d73e311a500ca56c18b9",
+      "pass": true
+    },
+    {
+      "check": "original control a79c04aa04a834df15f8",
+      "pass": true
+    },
+    {
+      "check": "original control fe50e9a657bc38d210d7",
+      "pass": true
+    },
+    {
+      "check": "original control e373c81b62d93930d396",
+      "pass": true
+    },
+    {
+      "check": "original control c872bc2505e23a51d63a",
+      "pass": true
+    },
+    {
+      "check": "original control 7e294a3acd65e2c1dbb2",
+      "pass": true
+    },
+    {
+      "check": "original control 5c7ad784907ee1e6a679",
+      "pass": true
+    },
+    {
+      "check": "original control fdac09565912b2b5b0b2",
+      "pass": true
+    },
+    {
+      "check": "scalar timeline 372e370311f68c5669ca",
+      "pass": true
+    },
+    {
+      "check": "original control 68a1577a2bb069fc9202",
+      "pass": true
+    },
+    {
+      "check": "original control 67fe15128c92b2ab94de",
+      "pass": true
+    },
+    {
+      "check": "original control 2635a71b9b1fe469d27a",
+      "pass": true
+    },
+    {
+      "check": "original control 073ff085a3a55110c26b",
+      "pass": true
+    },
+    {
+      "check": "original control 988e2922b3bd79a7b609",
+      "pass": true
+    },
+    {
+      "check": "original control 850ebd84b743f3d546de",
+      "pass": true
+    },
+    {
+      "check": "original control 118dcae67ba508cd64b8",
+      "pass": true
+    },
+    {
+      "check": "original control 41887f0cdef7b13a1a23",
+      "pass": true
+    },
+    {
+      "check": "original control 9894065be0d1f663cce3",
+      "pass": true
+    },
+    {
+      "check": "original control ed7dc68f5b1808764184",
+      "pass": true
+    },
+    {
+      "check": "original control 268fbda98124fe7de1b7",
+      "pass": true
+    },
+    {
+      "check": "original control 319a7168de00e620d7bb",
+      "pass": true
+    },
+    {
+      "check": "original control a3feaf2c3133f9e36f51",
+      "pass": true
+    },
+    {
+      "check": "original control ee83808f03fb907403ee",
+      "pass": true
+    },
+    {
+      "check": "original control 2ad0e1f065c96a004400",
+      "pass": true
+    },
+    {
+      "check": "original control d8f5e7a499085b282485",
+      "pass": true
+    },
+    {
+      "check": "original control fab78d2db9c81e9c087a",
+      "pass": true
+    },
+    {
+      "check": "original control 8226c09e5b87be441221",
+      "pass": true
+    },
+    {
+      "check": "original control ec4a045fefe400fefd16",
+      "pass": true
+    },
+    {
+      "check": "original control f69ca5a3e5d1e7f824cb",
+      "pass": true
+    },
+    {
+      "check": "original control d669dbe23ba7152dd0b6",
+      "pass": true
+    },
+    {
+      "check": "qualification register permits reader interaction",
+      "pass": true
+    },
+    {
+      "check": "MAE label precision five",
+      "pass": true
+    },
+    {
+      "check": "HHI label precision three",
+      "pass": true
+    },
+    {
+      "check": "all eight pages implemented",
+      "pass": true
+    },
+    {
+      "check": "two native scatter definitions",
+      "pass": true
+    }
+  ],
+  "passed": 744,
+  "failed": 0,
+  "new_keyed_records_compared": 11304,
+  "original_data_tables_preserved": 30,
+  "original_measures_preserved": 93,
+  "desktop_rendering": "NOT RUN",
+  "DAX_engine_execution": "NOT RUN",
+  "no_research_reexecution": true
+}

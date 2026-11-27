@@ -1,0 +1,26 @@
+table SkillLens
+	lineageTag: a1198790-1bef-55c1-977b-25bed916a2dd
+
+	column Lens
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Lens
+		sortByColumn: Ordinal
+
+	column Ordinal
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Ordinal
+		isHidden
+
+	partition SkillLens = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\SkillLens.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Lens", type text}, {"Ordinal", Int64.Type}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

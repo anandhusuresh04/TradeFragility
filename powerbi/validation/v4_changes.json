@@ -1,0 +1,306 @@
+{
+  "base_sha256": "a78d40ee7691c738356f3422f43d875b23763cc95456506c051830e3950fb052",
+  "new_measures": [
+    {
+      "table": "Concentration",
+      "measure": "Lab A label",
+      "expression": "COALESCE(IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Label]),\"China [156]\"),\"Select one reporting entity\")",
+      "format": null,
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab A aggregate HHI",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab A product HHI",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab A gap",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab A trade USD B",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Native]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c) / 1000000)",
+      "format": "$#,##0.00\"B\"",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab A partners",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Partners]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab A effective partners",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Effective]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.0",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab A product history",
+      "expression": "VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab A aggregate history",
+      "expression": "VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Code]),\"156\") RETURN IF(HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab B label",
+      "expression": "COALESCE(IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Label]),\"USA [842]\"),\"Select one reporting entity\")",
+      "format": null,
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab B aggregate HHI",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),\"842\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab B product HHI",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),\"842\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab B gap",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),\"842\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Gap]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab B trade USD B",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),\"842\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Native]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c) / 1000000)",
+      "format": "$#,##0.00\"B\"",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab B partners",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),\"842\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Partners]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab B effective partners",
+      "expression": "VAR y=[Selected Year] VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),\"842\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Effective]),Concentration[Year]=y,Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.0",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab B product history",
+      "expression": "VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),\"842\") RETURN IF(HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Product]),Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab B aggregate history",
+      "expression": "VAR r=LOWER([Selected Direction]) VAR c=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Code]),\"842\") RETURN IF(HASONEVALUE(Concentration[Year])&&NOT ISBLANK(r)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(Concentration[Aggregate]),Concentration[Role]=r,Concentration[Scope]=\"full\",Concentration[Code]=c))",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Lab gap difference",
+      "expression": "IF(NOT ISBLANK([Lab A gap])&&NOT ISBLANK([Lab B gap]),[Lab A gap]-[Lab B gap])",
+      "format": "0.000;-0.000;0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ProductExposure",
+      "measure": "Dossier trade value",
+      "expression": "VAR y=[Selected Year] VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),\"270900\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Native]),ProductExposure[Year]=y,KEEPFILTERS(ProductNames[Code]=c)) / 1000000)",
+      "format": "$#,##0.00\"B\"",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ProductExposure",
+      "measure": "Dossier majority value",
+      "expression": "VAR y=[Selected Year] VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),\"270900\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Majority]),ProductExposure[Year]=y,KEEPFILTERS(ProductNames[Code]=c)) / 1000000)",
+      "format": "$#,##0.00\"B\"",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ProductExposure",
+      "measure": "Dossier majority share",
+      "expression": "VAR y=[Selected Year] VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),\"270900\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Share]),ProductExposure[Year]=y,KEEPFILTERS(ProductNames[Code]=c)))",
+      "format": "0.00%",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ProductExposure",
+      "measure": "Dossier relationships",
+      "expression": "VAR y=[Selected Year] VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),\"270900\") RETURN IF(NOT ISBLANK(y)&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Relationships]),ProductExposure[Year]=y,KEEPFILTERS(ProductNames[Code]=c)))",
+      "format": "#,##0",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ProductExposure",
+      "measure": "Dossier description",
+      "expression": "IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Description],\"Select one product\"),CALCULATE(SELECTEDVALUE(ProductNames[Description]),ProductNames[Code]=\"270900\"))",
+      "format": null,
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ProductExposure",
+      "measure": "Dossier value history",
+      "expression": "VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),\"270900\") RETURN IF(HASONEVALUE(ProductExposure[Year])&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Native]),KEEPFILTERS(ProductNames[Code]=c)) / 1000000)",
+      "format": "$#,##0.0\"B\"",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ProductExposure",
+      "measure": "Dossier majority history",
+      "expression": "VAR c=IF(ISFILTERED(ProductNames[ShortLabel]),SELECTEDVALUE(ProductNames[Code]),\"270900\") RETURN IF(HASONEVALUE(ProductExposure[Year])&&NOT ISBLANK(c),CALCULATE(SELECTEDVALUE(ProductExposure[Share]),KEEPFILTERS(ProductNames[Code]=c)))",
+      "format": "0.00%",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ForecastAggregate",
+      "measure": "Lens import Equal entity",
+      "expression": "VAR a=CALCULATE([Integrated M3 MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]=\"Import\",ForecastWeight[Weight]=\"Equal entity\") VAR b=CALCULATE([Persistence MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]=\"Import\",ForecastWeight[Weight]=\"Equal entity\") RETURN IF(NOT ISBLANK(a)&&b>0,1-DIVIDE(a,b))",
+      "format": "0.00%;-0.00%;0.00%",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ForecastAggregate",
+      "measure": "Lens import Origin value",
+      "expression": "VAR a=CALCULATE([Integrated M3 MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]=\"Import\",ForecastWeight[Weight]=\"Origin value\") VAR b=CALCULATE([Persistence MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]=\"Import\",ForecastWeight[Weight]=\"Origin value\") RETURN IF(NOT ISBLANK(a)&&b>0,1-DIVIDE(a,b))",
+      "format": "0.00%;-0.00%;0.00%",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ForecastAggregate",
+      "measure": "Lens export Equal entity",
+      "expression": "VAR a=CALCULATE([Integrated M3 MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]=\"Export\",ForecastWeight[Weight]=\"Equal entity\") VAR b=CALCULATE([Persistence MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]=\"Export\",ForecastWeight[Weight]=\"Equal entity\") RETURN IF(NOT ISBLANK(a)&&b>0,1-DIVIDE(a,b))",
+      "format": "0.00%;-0.00%;0.00%",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ForecastAggregate",
+      "measure": "Lens export Origin value",
+      "expression": "VAR a=CALCULATE([Integrated M3 MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]=\"Export\",ForecastWeight[Weight]=\"Origin value\") VAR b=CALCULATE([Persistence MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]=\"Export\",ForecastWeight[Weight]=\"Origin value\") RETURN IF(NOT ISBLANK(a)&&b>0,1-DIVIDE(a,b))",
+      "format": "0.00%;-0.00%;0.00%",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ForecastAggregate",
+      "measure": "Lens signed skill",
+      "expression": "SWITCH(SELECTEDVALUE(SkillLens[Ordinal]),1,[Lens import Equal entity],2,[Lens export Equal entity],3,[Lens import Origin value],4,[Lens export Origin value])",
+      "format": "0.00%;-0.00%;0.00%",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ForecastAggregate",
+      "measure": "Lens lower error",
+      "expression": "VAR s=[Lens signed skill] RETURN IF(s>=0 && NOT ISBLANK(s),s)",
+      "format": "0.00%",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "ForecastAggregate",
+      "measure": "Lens higher error",
+      "expression": "VAR s=[Lens signed skill] RETURN IF(s<0,s)",
+      "format": "0.00%",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Hover entity title",
+      "expression": "IF(HASONEVALUE(Concentration[Label]),SELECTEDVALUE(Concentration[Label]),\"Hover one reporting entity\")",
+      "format": null,
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Hover context",
+      "expression": "IF(HASONEVALUE(Concentration[Label]),FORMAT([Selected Year],\"0\") & \" | \" & [Selected Direction] & \" | \" & IF(ISFILTERED(ScopeChoice[Scope]),SELECTEDVALUE(ScopeChoice[Scope]),\"full\"))",
+      "format": null,
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Hover aggregate HHI",
+      "expression": "IF(HASONEVALUE(Concentration[Label]),[Scatter aggregate HHI])",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Hover product HHI",
+      "expression": "IF(HASONEVALUE(Concentration[Label]),[Scatter product HHI])",
+      "format": "0.000",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Hover trade value",
+      "expression": "IF(HASONEVALUE(Concentration[Label]),[Scatter portfolio USD B])",
+      "format": "$#,##0.00\"B\"",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Hover observed partners",
+      "expression": "IF(HASONEVALUE(Concentration[Label]),[Scatter observed partners])",
+      "format": "0",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Concentration",
+      "measure": "Hover effective partners",
+      "expression": "IF(HASONEVALUE(Concentration[Label]),[Scatter effective partners])",
+      "format": "0.0",
+      "description": "Presentation measure; accepted evidence only."
+    },
+    {
+      "table": "Pair",
+      "measure": "Relationship history summary",
+      "expression": "VAR h=FILTER(ADDCOLUMNS(ALL(DimYear[Year]),\"ObservedValue\",VAR yr=DimYear[Year] RETURN CALCULATE([Explorer history],REMOVEFILTERS(DimYear),DimYear[Year]=yr)),NOT ISBLANK([ObservedValue])) VAR peak=MAXX(h,[ObservedValue]) VAR peakyr=MINX(FILTER(h,[ObservedValue]=peak),DimYear[Year]) RETURN IF(COUNTROWS(h)=0,\"No observed annual values on this selection\",FORMAT(COUNTROWS(h),\"0\") & \" observed years | Peak \" & FORMAT(peakyr,\"0\") & \": $\" & FORMAT(peak,\"#,##0.00\") & \"B\")",
+      "format": null,
+      "description": "Descriptive peak and count from saved bilateral summaries. Full history, selected focal/counterpart/role; first year wins exact peak ties."
+    }
+  ],
+  "new_pages": [
+    "09 Portfolio Comparison Lab",
+    "10 Global Product Dossier",
+    "11 Forecast Benchmark Lens",
+    "12 Evidence Inspector",
+    "TT Concentration Profile"
+  ],
+  "native_tooltip": "one concentration hover page; local test required",
+  "optional_deneb": "four specs not installed",
+  "maps": "deferred; no verified historical geocodes",
+  "primary_interaction_preservation": true,
+  "desktop_pending": true,
+  "new_presentation_table": "SkillLens, 4 categorical rows, no empirical source changes",
+  "bilateral_history_summary": "Observed years and peak from existing historical pair summaries"
+}

@@ -1,0 +1,19 @@
+// Run separately in Power BI DAX Query View after refresh.
+// A. Expected 300 rows: ten reporting entities × 30 years, fixed 2024 exporter cohort.
+EVALUATE
+VAR T = SUMMARIZECOLUMNS(Geo[Label], Geo[Year], "Archived rank", [V6 Export rank history])
+RETURN ROW("Historical rows", COUNTROWS(T), "Entity count", COUNTROWS(SUMMARIZE(T, Geo[Label])), "Year count", COUNTROWS(SUMMARIZE(T, Geo[Year])))
+
+// B. Expected 10 rows, China [156] rank 1, USA [842] rank 2, Germany [276] rank 3.
+EVALUATE
+SUMMARIZECOLUMNS(Geo[Label], TREATAS({2024}, Geo[Year]), "Archived rank", [V6 Export rank history])
+ORDER BY [Archived rank]
+
+// C. Expected 226 portfolios; one highlighted focal; label Germany [276].
+EVALUATE
+VAR T = SUMMARIZECOLUMNS(Concentration[Label], TREATAS({2024}, DimYear[Year]), TREATAS({"Export"}, Direction[Direction]), TREATAS({"full"}, ScopeChoice[Scope]), TREATAS({"Germany [276]"}, Focal[Label]), "Flag", [V6 Focal highlight], "Aggregate", [Aggregate partner HHI])
+RETURN ROW("Portfolio rows", COUNTROWS(T), "Highlighted rows", COUNTROWS(FILTER(T, [Flag] = 1)), "Highlighted label", CONCATENATEX(FILTER(T,[Flag] = 1), Concentration[Label], ", "))
+
+// D. Expected original values approximately 0.03895494, 0.10227508, 0.06332014, 208, 25.67068.
+EVALUATE
+CALCULATETABLE(ROW("Aggregate", [Portfolio aggregate HHI], "Product", [Portfolio product HHI], "Gap", [Portfolio HHI gap], "Observed", [Observed partners], "Effective", [Effective partners]), TREATAS({2024}, DimYear[Year]), TREATAS({"Export"}, Direction[Direction]), TREATAS({"full"}, ScopeChoice[Scope]), TREATAS({"China [156]"}, Focal[Label]))

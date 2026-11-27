@@ -1,0 +1,132 @@
+table Structural
+	lineageTag: dbf8b055-264d-589e-924f-94387ab8febb
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Profile entity share' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),"full") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation) && HASONEVALUE(Structural[ProfileLabel]),CALCULATE(SELECTEDVALUE(Structural[EntityShare]),Structural[Year]=YearSel,Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation))
+		displayFolder: Structural research
+		formatString: 0.0%
+		lineageTag: a413202b-2de7-5d8d-b972-d4c8e7811171
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Profile value share' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),"full") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation) && HASONEVALUE(Structural[ProfileLabel]),CALCULATE(SELECTEDVALUE(Structural[ValueShare]),Structural[Year]=YearSel,Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation))
+		displayFolder: Structural research
+		formatString: 0.0%
+		lineageTag: 6a90bd5f-db76-5232-ac2c-68427ae70dc6
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Profile support share' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),"full") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation) && HASONEVALUE(Structural[ProfileLabel]),CALCULATE(SELECTEDVALUE(Structural[Coverage]),Structural[Year]=YearSel,Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation))
+		displayFolder: Structural research
+		formatString: 0.0%
+		lineageTag: 2d5111e8-51e7-569d-908e-90ace65c3ca6
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Low HHI high exposure history' = VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),"full") RETURN IF(HASONEVALUE(Structural[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(Structural[ValueShare]),Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation,Structural[Measure]="Product HHI",Structural[Profile]="Low HHI / high exposure"))
+		displayFolder: Structural research
+		formatString: 0.0%
+		lineageTag: f076c8c4-3735-5332-8eb8-227ce35cb8b5
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'High HHI low exposure history' = VAR RoleSel = LOWER([Selected Direction]) VAR ProtocolOrPopulation = IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),"full") RETURN IF(HASONEVALUE(Structural[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(Structural[ValueShare]),Structural[Role]=RoleSel,Structural[Population]=ProtocolOrPopulation,Structural[Measure]="Product HHI",Structural[Profile]="High HHI / low exposure"))
+		displayFolder: Structural research
+		formatString: 0.0%
+		lineageTag: d7b56d34-40ab-5c27-ba55-fa1c72516fe0
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Structural context' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR po=IF(ISFILTERED(ProfileChoice[Population]),SELECTEDVALUE(ProfileChoice[Population]),"full") RETURN IF(ISBLANK(yr)||ISBLANK(dr)||ISBLANK(po),"Select one year, role and population",FORMAT(yr,"0") & " | " & dr & " | " & po)
+		displayFolder: Structural research
+		lineageTag: 1cd3ac62-2124-5bb1-a7b8-5a14b9f56962
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Structural research takeaway' = VAR e=CALCULATE([Profile entity share],Structural[ProfileLabel]="Product HHI | Low HHI / high exposure") VAR v=CALCULATE([Profile value share],Structural[ProfileLabel]="Product HHI | Low HHI / high exposure") VAR n=[Selected net HHI change] RETURN IF(ISBLANK(e)||ISBLANK(v),"Select a supported year, role and population.","Low product HHI / high exposure: " & FORMAT(e,"0.0%") & " of entities · " & FORMAT(v,"0.0%") & " of value | Net HHI change: " & IF(ISBLANK(n),"not available",FORMAT(n,"+0.00000;-0.00000;0.00000")))
+		displayFolder: Structural research
+		lineageTag: 99b384b2-162d-524d-8d14-11be531b3605
+
+	/// Archived EQ01 low product HHI/high counterpart-only exposure profile; selected year, role and population.
+	measure 'V5 featured entity share' = CALCULATE([Profile entity share],Structural[ProfileLabel]="Product HHI | Low HHI / high exposure")
+		formatString: 0.0%
+		displayFolder: V5 Presentation
+		lineageTag: e7c74635-917b-51f6-a755-898d0e68c5a9
+
+	/// Archived monetary share of the same profile; not an economic risk classification.
+	measure 'V5 featured value share' = CALCULATE([Profile value share],Structural[ProfileLabel]="Product HHI | Low HHI / high exposure")
+		formatString: 0.0%
+		displayFolder: V5 Presentation
+		lineageTag: 1a385b1c-798a-5477-b9a0-d0df1fce2284
+
+	column Year
+		dataType: int64
+		lineageTag: ddd0c9c9-8da8-5900-9027-8c34ec5d2701
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Role
+		dataType: string
+		lineageTag: a8ddc07a-e8f2-57d8-a40b-69c1209ac84e
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Measure
+		dataType: string
+		lineageTag: 174901c7-0425-5389-8dbf-f43779bbdd21
+		summarizeBy: none
+		sourceColumn: Measure
+
+	column Population
+		dataType: string
+		lineageTag: 49b2f8cf-2668-5661-8db4-a98dc246bb1a
+		summarizeBy: none
+		sourceColumn: Population
+
+	column Profile
+		dataType: string
+		lineageTag: 019066e3-4045-57c0-9f18-6586cd80fd37
+		summarizeBy: none
+		sourceColumn: Profile
+
+	column ProfileLabel
+		dataType: string
+		lineageTag: 0c6da643-cca4-5080-8693-9c9cca6a96c6
+		summarizeBy: none
+		sourceColumn: ProfileLabel
+
+	column Entities
+		dataType: int64
+		lineageTag: 74fa93bb-b0b4-52c1-8478-25daf885dfca
+		summarizeBy: none
+		sourceColumn: Entities
+
+	column EntityShare
+		dataType: double
+		lineageTag: df59ae38-0f7e-5755-a8ea-ac8780456321
+		summarizeBy: none
+		sourceColumn: EntityShare
+
+	column ValueShare
+		dataType: double
+		lineageTag: 4efb2913-f693-5fff-ae2d-6d2ff4fed5b2
+		summarizeBy: none
+		sourceColumn: ValueShare
+
+	column Coverage
+		dataType: double
+		lineageTag: 18538123-f760-582c-a5e6-48058adf7af4
+		summarizeBy: none
+		sourceColumn: Coverage
+
+	column Status
+		dataType: string
+		lineageTag: 480c370d-1d0f-5a72-9c53-d7ba1a03aad3
+		summarizeBy: none
+		sourceColumn: Status
+
+	partition Structural = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Structural.csv"), [Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Year", Int64.Type}, {"Role", type text}, {"Measure", type text}, {"Population", type text}, {"Profile", type text}, {"ProfileLabel", type text}, {"Entities", Int64.Type}, {"EntityShare", type number}, {"ValueShare", type number}, {"Coverage", type number}, {"Status", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

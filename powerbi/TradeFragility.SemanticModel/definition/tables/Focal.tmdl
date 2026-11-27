@@ -1,0 +1,27 @@
+table Focal
+	lineageTag: 84d753a0-86b8-5dbc-bf8f-8d7ccafdb553
+
+	column Code
+		dataType: string
+		lineageTag: 090f4507-5b29-5975-ac08-33e8aadbd571
+		summarizeBy: none
+		sourceColumn: Code
+		isHidden
+
+	column Label
+		dataType: string
+		lineageTag: 2dcb9c5d-6317-5569-9d68-aa6060199a65
+		summarizeBy: none
+		sourceColumn: Label
+
+	partition Focal = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Focal.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Code", type text}, {"Label", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,1 @@
+"""TradeFragility research package."""

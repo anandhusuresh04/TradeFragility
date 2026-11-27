@@ -1,0 +1,273 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "2d5e4f445608a8d82b06",
+  "position": {
+    "x": 865,
+    "y": 613,
+    "width": 700,
+    "height": 255,
+    "z": 23000,
+    "tabOrder": 23000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ExposureMix"
+                    }
+                  },
+                  "Property": "DisplayCategory"
+                }
+              },
+              "queryRef": "ExposureMix.DisplayCategory",
+              "nativeQueryRef": "Exposure / coverage category",
+              "displayName": "Exposure / coverage category"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ExposureMix"
+                    }
+                  },
+                  "Property": "Exposure annual heat"
+                }
+              },
+              "queryRef": "ExposureMix.Exposure annual heat",
+              "nativeQueryRef": "Exposure annual heat",
+              "displayName": "Exposure annual heat"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ExposureMix"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "ExposureMix.Year",
+              "nativeQueryRef": "Year",
+              "displayName": "Year"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"background\":\"#14283D\",\"width\":\"container\",\"height\":\"container\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"left\":8,\"right\":14,\"top\":7,\"bottom\":6},\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#30485D\",\"gridOpacity\":0.48,\"domainColor\":\"#30485D\",\"tickColor\":\"#30485D\",\"labelFontSize\":11,\"titleFontSize\":12,\"labelLimit\":210,\"titlePadding\":8,\"labelPadding\":4},\"legend\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"labelFontSize\":11,\"titleFontSize\":11,\"orient\":\"bottom\",\"labelLimit\":220},\"text\":{\"font\":\"Segoe UI\",\"color\":\"#F2F5F8\"}},\"transform\":[{\"filter\":\"isValid(datum[\\\"Exposure annual heat\\\"])\"}],\"mark\":{\"type\":\"rect\",\"stroke\":\"#14283D\",\"strokeWidth\":0.7},\"encoding\":{\"x\":{\"field\":\"Year\",\"type\":\"ordinal\",\"title\":null,\"axis\":{\"labelAngle\":-45,\"labelOverlap\":true,\"labelFontSize\":10}},\"y\":{\"field\":\"Exposure / coverage category\",\"type\":\"nominal\",\"title\":null,\"axis\":{\"labelLimit\":205}},\"color\":{\"field\":\"Exposure annual heat\",\"type\":\"quantitative\",\"title\":\"Monetary share\",\"scale\":{\"domain\":[0,1],\"range\":[\"#1C344B\",\"#39C6B2\"]},\"legend\":{\"format\":\".0%\",\"gradientLength\":145}},\"tooltip\":[{\"field\":\"Year\",\"type\":\"ordinal\"},{\"field\":\"Exposure / coverage category\",\"type\":\"nominal\",\"title\":\"Category\"},{\"field\":\"Exposure annual heat\",\"type\":\"quantitative\",\"format\":\".2%\",\"title\":\"Monetary share\"}]}}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Endpoint exposure history matrix'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Each cell: archived monetary share · blank = unavailable, not zero'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

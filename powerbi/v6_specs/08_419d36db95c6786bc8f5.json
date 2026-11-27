@@ -1,0 +1,141 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 14,
+    "top": 7,
+    "bottom": 6
+  },
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Control count\"])"
+    },
+    {
+      "calculate": "replace(datum.Publication, /_/g, \" \")",
+      "as": "Publication label"
+    }
+  ],
+  "encoding": {
+    "y": {
+      "field": "Publication label",
+      "type": "nominal",
+      "title": null,
+      "axis": {
+        "labelLimit": 255,
+        "labelFontSize": 12
+      },
+      "scale": {
+        "paddingInner": 0.07,
+        "paddingOuter": 0.04
+      }
+    },
+    "x": {
+      "field": "Registry",
+      "type": "nominal",
+      "title": null,
+      "axis": {
+        "labelAngle": 0,
+        "orient": "top"
+      },
+      "scale": {
+        "paddingInner": 0.05,
+        "paddingOuter": 0.04
+      }
+    }
+  },
+  "layer": [
+    {
+      "mark": {
+        "type": "rect",
+        "cornerRadius": 3,
+        "stroke": "#14283D",
+        "strokeWidth": 3
+      },
+      "encoding": {
+        "color": {
+          "field": "Control count",
+          "type": "quantitative",
+          "title": "Count",
+          "scale": {
+            "range": [
+              "#20394F",
+              "#247F85"
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "Registry",
+            "type": "nominal"
+          },
+          {
+            "field": "Publication",
+            "type": "nominal"
+          },
+          {
+            "field": "Control count",
+            "type": "quantitative",
+            "format": "d"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "fontSize": 16,
+        "fontWeight": "bold",
+        "color": "#F2F5F8"
+      },
+      "encoding": {
+        "text": {
+          "field": "Control count",
+          "type": "quantitative",
+          "format": "d"
+        }
+      }
+    }
+  ]
+}

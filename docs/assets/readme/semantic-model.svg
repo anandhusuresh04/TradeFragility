@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600">
+<rect width="1400" height="600" rx="14" fill="#0c1b2b"/>
+<text x="38" y="44" font-family="Arial,sans-serif" font-size="26" fill="#4bcbbb" font-weight="700">SEMANTIC MODEL  /  PHYSICAL RELATIONSHIPS &amp; GOVERNED MEASURES</text>
+<text x="38" y="77" font-family="Arial,sans-serif" font-size="20" fill="#a7bdce" font-weight="400">34 tables  ·  209 measure declarations  ·  6 physical relationships  ·  archived CSV inputs</text>
+<rect x="40" y="118" width="245" height="64" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="57" y="147" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">Annual</text>
+<text x="57" y="169" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Year</text>
+<rect x="40" y="198" width="245" height="64" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="57" y="227" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">Chapter</text>
+<text x="57" y="249" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Year / Code</text>
+<rect x="40" y="278" width="245" height="64" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="57" y="307" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">Pair</text>
+<text x="57" y="329" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Year</text>
+<rect x="40" y="358" width="245" height="64" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="57" y="387" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">Geo</text>
+<text x="57" y="409" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Year</text>
+<rect x="40" y="438" width="245" height="64" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="57" y="467" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">ProductExposure</text>
+<text x="57" y="489" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Label</text>
+<rect x="420" y="150" width="230" height="64" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="437" y="179" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">DimYear</text>
+<text x="437" y="201" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Year</text>
+<rect x="420" y="260" width="230" height="64" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="437" y="289" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">DimChapter</text>
+<text x="437" y="311" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Code</text>
+<rect x="420" y="410" width="230" height="64" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="437" y="439" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">ProductNames</text>
+<text x="437" y="461" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Label</text>
+<path d="M285 150 L420 182" stroke="#4bcbbb" stroke-width="2" fill="none"/>
+<path d="M285 230 L420 182" stroke="#4bcbbb" stroke-width="2" fill="none"/>
+<path d="M285 310 L420 182" stroke="#4bcbbb" stroke-width="2" fill="none"/>
+<path d="M285 390 L420 182" stroke="#4bcbbb" stroke-width="2" fill="none"/>
+<path d="M285 230 L420 292" stroke="#4bcbbb" stroke-width="2" fill="none"/>
+<path d="M285 470 L420 442" stroke="#4bcbbb" stroke-width="2" fill="none"/>
+<path d="M675 108 V520" stroke="#36546a" stroke-dasharray="5 7"/>
+<rect x="715" y="120" width="645" height="78" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="732" y="149" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">Analytical evidence tables</text>
+<text x="732" y="171" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Concentration · Economic · Structural · Forecast · Qualifications</text>
+<rect x="715" y="220" width="645" height="78" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="732" y="249" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">Disconnected selection tables</text>
+<text x="732" y="271" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Role · Scope · Model protocol · Weight · Target · Profile choices</text>
+<rect x="715" y="320" width="645" height="78" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="732" y="349" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">Guarded DAX context</text>
+<text x="732" y="371" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Resolve defaults; reject ambiguous selections; preserve denominators</text>
+<rect x="715" y="420" width="645" height="78" rx="8" fill="#142c3d" stroke="#36546a"/>
+<text x="732" y="449" font-family="Arial,sans-serif" font-size="21" fill="#e8f0f5" font-weight="700">PBIR reporting layer</text>
+<text x="732" y="471" font-family="Arial,sans-serif" font-size="16" fill="#a7bdce" font-weight="400">Native visuals · Deneb specifications · Dossiers · Comparison labs</text>
+<path d="M1037 198 L1037 220" stroke="#4bcbbb" stroke-width="2" fill="none"/>
+<path d="M1037 298 L1037 320" stroke="#4bcbbb" stroke-width="2" fill="none"/>
+<path d="M1037 398 L1037 420" stroke="#4bcbbb" stroke-width="2" fill="none"/>
+<text x="38" y="560" font-family="Arial,sans-serif" font-size="18" fill="#a7bdce" font-weight="400">Left: all six physical relationships from relationships.tmdl. Right: logical flow, not additional physical joins.</text>
+</svg>

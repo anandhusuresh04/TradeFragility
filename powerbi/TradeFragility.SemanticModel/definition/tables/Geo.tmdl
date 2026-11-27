@@ -1,0 +1,100 @@
+table Geo
+	lineageTag: 755c4469-1611-58d9-a6a6-3d6d020fd5cf
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Export Top Share' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[Share]), DimYear[Year] = Y, Geo[Role] = "exporter", Geo[Rank] <= 5))
+		displayFolder: Geo research
+		formatString: 0.0%
+		lineageTag: 6db4a819-1c5f-56f7-a2af-e04a8c6a2b94
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Export Value Bn' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[ValueNative]), DimYear[Year] = Y, Geo[Role] = "exporter", Geo[Rank] <= 5) / 1000000)
+		displayFolder: Geo research
+		formatString: $#,##0.00"B"
+		lineageTag: e9b05a85-5383-53e9-8287-13a27746c039
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Export Rank' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[Rank]), DimYear[Year] = Y, Geo[Role] = "exporter", Geo[Rank] <= 5))
+		displayFolder: Geo research
+		formatString: 0
+		lineageTag: cc96270e-b07a-5539-a450-3ff8a5ccdd13
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Import Top Share' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[Share]), DimYear[Year] = Y, Geo[Role] = "importer", Geo[Rank] <= 5))
+		displayFolder: Geo research
+		formatString: 0.0%
+		lineageTag: 170d0c91-38ed-53c4-b00f-02562469ed9a
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Import Value Bn' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[ValueNative]), DimYear[Year] = Y, Geo[Role] = "importer", Geo[Rank] <= 5) / 1000000)
+		displayFolder: Geo research
+		formatString: $#,##0.00"B"
+		lineageTag: 9ac81715-795c-5f6e-9ea2-3c31cfcb9d55
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Import Rank' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE(SELECTEDVALUE(Geo[Rank]), DimYear[Year] = Y, Geo[Role] = "importer", Geo[Rank] <= 5))
+		displayFolder: Geo research
+		formatString: 0
+		lineageTag: aacef379-e4f9-5b6f-88ed-43e1bcd00a4d
+
+	/// V6 presentation only; derived from accepted curated data.
+	measure 'V6 Export rank history' = VAR c = SELECTEDVALUE(Geo[Code]) VAR anchor = CALCULATE(SELECTEDVALUE(Geo[Rank]), REMOVEFILTERS(Geo), REMOVEFILTERS(DimYear), Geo[Code] = c, Geo[Role] = "exporter", Geo[Year] = 2024) RETURN IF(HASONEVALUE(Geo[Year]) && NOT ISBLANK(c) && NOT ISBLANK(anchor) && anchor <= 10, CALCULATE(SELECTEDVALUE(Geo[Rank]), Geo[Role] = "exporter"))
+		displayFolder: V6 Presentation
+		formatString: 0
+		lineageTag: 5acf55c3-a9a8-5cfb-838a-07dccda73561
+
+	column Year
+		dataType: int64
+		lineageTag: babc2701-171c-51e5-bfd0-54ebe816a855
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Role
+		dataType: string
+		lineageTag: 89c5e29e-a50a-5cc7-9560-69f2c53f217b
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Code
+		dataType: string
+		lineageTag: 72e68e54-c625-58dc-89b7-628fcaa13309
+		summarizeBy: none
+		sourceColumn: Code
+		isHidden
+
+	column Label
+		dataType: string
+		lineageTag: b1227c9c-76b2-56ff-ab37-7208fe3d6111
+		summarizeBy: none
+		sourceColumn: Label
+
+	column Share
+		dataType: double
+		lineageTag: 4c8e54ca-5260-5d77-9be4-74eeb5a2c2cf
+		summarizeBy: none
+		sourceColumn: Share
+
+	column ValueNative
+		dataType: double
+		lineageTag: 28b8d81d-a38a-553d-897a-e671b5f032ac
+		summarizeBy: none
+		sourceColumn: ValueNative
+		isHidden
+
+	column Rank
+		dataType: int64
+		lineageTag: 5fd3c215-3c24-539c-b62e-d041359f2fc0
+		summarizeBy: none
+		sourceColumn: Rank
+
+	partition Geo = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Geo.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Year", Int64.Type}, {"Role", type text}, {"Code", type text}, {"Label", type text}, {"Share", type number}, {"ValueNative", type number}, {"Rank", Int64.Type}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

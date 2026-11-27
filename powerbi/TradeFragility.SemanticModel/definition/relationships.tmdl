@@ -1,0 +1,23 @@
+relationship 1f744f8f-026f-55c2-83ac-7641419222c7
+	fromColumn: Annual.Year
+	toColumn: DimYear.Year
+
+relationship c94b31aa-a64c-5cc1-bb9a-7abbabaf4ba1
+	fromColumn: Chapter.Year
+	toColumn: DimYear.Year
+
+relationship d09ad6f1-7b8f-5ccf-8bb6-18adc54de13b
+	fromColumn: Pair.Year
+	toColumn: DimYear.Year
+
+relationship 97334b6a-f06a-54fc-9816-239c78eaaf0d
+	fromColumn: Chapter.Code
+	toColumn: DimChapter.Code
+
+relationship d63a7ee5-4885-513e-8a4a-1441cf0071e7
+	fromColumn: Geo.Year
+	toColumn: DimYear.Year
+
+relationship 3484d4e6-fd79-50a1-9547-15f3b32684b9
+	fromColumn: ProductExposure.Label
+	toColumn: ProductNames.Label

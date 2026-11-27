@@ -1,0 +1,155 @@
+table ForecastAggregate
+	lineageTag: ac26c79d-fbf0-5759-b788-cd2a1851be96
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Archived MAE' = VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAggregate[MAE]),ForecastAggregate[Role]=RoleSel,ForecastAggregate[Target]=TargetSel,ForecastAggregate[Weight]=WeightSel,ForecastAggregate[Protocol]=ProtocolOrPopulation))
+		displayFolder: ForecastAggregate research
+		formatString: 0.0000
+		lineageTag: 0134eb89-0fcf-5340-936c-6884a4348d08
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Persistence MAE' = VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAggregate[MAE]),ForecastAggregate[Role]=RoleSel,ForecastAggregate[Target]=TargetSel,ForecastAggregate[Weight]=WeightSel,ForecastAggregate[Protocol]=ProtocolOrPopulation,ForecastAggregate[Model]="B0"))
+		displayFolder: ForecastAggregate research
+		formatString: 0.0000
+		lineageTag: 17c48ebc-13bd-5855-8bf8-0957ef8d6085
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Integrated M3 MAE' = VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAggregate[MAE]),ForecastAggregate[Role]=RoleSel,ForecastAggregate[Target]=TargetSel,ForecastAggregate[Weight]=WeightSel,ForecastAggregate[Protocol]=ProtocolOrPopulation,ForecastAggregate[Model]="M3"))
+		displayFolder: ForecastAggregate research
+		formatString: 0.0000
+		lineageTag: f378a543-46df-5db1-98fd-f6f73d80e545
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'M3 relative to persistence' = IF(NOT ISBLANK([Integrated M3 MAE]) && [Persistence MAE]>0,1-DIVIDE([Integrated M3 MAE],[Persistence MAE]))
+		displayFolder: ForecastAggregate research
+		formatString: 0.0%
+		lineageTag: 5c4577b6-f099-511a-ac6d-6b4eb750ef66
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Forecast context' = VAR dr=LOWER([Selected Direction]) VAR tg=IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR pr=IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") VAR wt=IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") RETURN IF(ISBLANK(dr)||ISBLANK(tg)||ISBLANK(pr)||ISBLANK(wt),"Select one target, role, protocol and weight",tg & " | " & dr & " | " & pr & " | " & wt)
+		displayFolder: ForecastAggregate research
+		lineageTag: bbc0fc22-a969-501e-83a8-a829db45980b
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lens import Equal entity' = VAR a=CALCULATE([Integrated M3 MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]="Import",ForecastWeight[Weight]="Equal entity") VAR b=CALCULATE([Persistence MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]="Import",ForecastWeight[Weight]="Equal entity") RETURN IF(NOT ISBLANK(a)&&b>0,1-DIVIDE(a,b))
+		displayFolder: ForecastAggregate research
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 4de7c3d1-1751-5e73-a6a4-104459551e1d
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lens import Origin value' = VAR a=CALCULATE([Integrated M3 MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]="Import",ForecastWeight[Weight]="Origin value") VAR b=CALCULATE([Persistence MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]="Import",ForecastWeight[Weight]="Origin value") RETURN IF(NOT ISBLANK(a)&&b>0,1-DIVIDE(a,b))
+		displayFolder: ForecastAggregate research
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: d74d097e-3649-5b15-a394-9308205bc6a8
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lens export Equal entity' = VAR a=CALCULATE([Integrated M3 MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]="Export",ForecastWeight[Weight]="Equal entity") VAR b=CALCULATE([Persistence MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]="Export",ForecastWeight[Weight]="Equal entity") RETURN IF(NOT ISBLANK(a)&&b>0,1-DIVIDE(a,b))
+		displayFolder: ForecastAggregate research
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 1a609951-5db9-5b85-903c-e46f39fd0bb2
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lens export Origin value' = VAR a=CALCULATE([Integrated M3 MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]="Export",ForecastWeight[Weight]="Origin value") VAR b=CALCULATE([Persistence MAE],REMOVEFILTERS(Direction),REMOVEFILTERS(ForecastWeight),Direction[Direction]="Export",ForecastWeight[Weight]="Origin value") RETURN IF(NOT ISBLANK(a)&&b>0,1-DIVIDE(a,b))
+		displayFolder: ForecastAggregate research
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: fd46726c-c870-5062-9aa7-0bc7ff072570
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lens signed skill' = SWITCH(SELECTEDVALUE(SkillLens[Ordinal]),1,[Lens import Equal entity],2,[Lens export Equal entity],3,[Lens import Origin value],4,[Lens export Origin value])
+		displayFolder: ForecastAggregate research
+		formatString: 0.00%;-0.00%;0.00%
+		lineageTag: 18712619-e828-58d0-83cf-c93e49065b6d
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lens lower error' = VAR s=[Lens signed skill] RETURN IF(s>=0 && NOT ISBLANK(s),s)
+		displayFolder: ForecastAggregate research
+		formatString: 0.00%
+		lineageTag: 7091fc0e-5dad-549e-8f2e-8a436a9aa75e
+
+	/// Presentation measure; accepted evidence only.
+	measure 'Lens higher error' = VAR s=[Lens signed skill] RETURN IF(s<0,s)
+		displayFolder: ForecastAggregate research
+		formatString: 0.00%
+		lineageTag: c08b8132-ae3c-5322-937c-c7f216d5cf2e
+
+	/// Ranking within the selected archived target, role, protocol and weighting. Ties preserved; not a scientific acceptance decision.
+	measure 'V5 best observed model' = VAR candidates=FILTER(ADDCOLUMNS(ALL(ForecastAggregate[Model]),"Err",CALCULATE([Archived MAE])),NOT ISBLANK([Err])) VAR mn=MINX(candidates,[Err]) RETURN IF(COUNTROWS(candidates)=0,"Select one evaluation context",CONCATENATEX(FILTER(candidates,[Err]=mn),ForecastAggregate[Model],", ",ForecastAggregate[Model],ASC) & " | lowest observed MAE " & FORMAT(mn,"0.00000"))
+		displayFolder: V5 Presentation
+		lineageTag: 846eacd3-bdad-591e-9358-b188904a85c0
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 B0 precision' = [Persistence MAE]
+		formatString: 0.00000
+		displayFolder: V5 Presentation
+		lineageTag: c5f4cf3e-36b8-5bae-b6f0-3bfc61e044e8
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 M3 precision' = [Integrated M3 MAE]
+		formatString: 0.00000
+		displayFolder: V5 Presentation
+		lineageTag: 5f6b49e3-0639-50c8-855b-810aa71dd6d4
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 skill precision' = [M3 relative to persistence]
+		formatString: +0.00%;-0.00%;0.00%
+		displayFolder: V5 Presentation
+		lineageTag: b8970336-cc7a-5249-96dc-5caf396ad88f
+
+	/// Reader-facing labels for the nine frozen specifications; no change to training or decisions.
+	measure 'V5 model description' = SWITCH(SELECTEDVALUE(ForecastAggregate[Model]),"B0","Persistence: next HHI equals current HHI","B1","Recent trend extrapolation","B2","Historical mean","B3","Fitted intercept and current HHI","B4","Fitted current HHI and recent change","B5","Partial mean reversion","M1","B4 plus portfolio structure","M2","M1 plus companion concentration","M3","M2 plus endpoint exposure","Select one archived model")
+		displayFolder: V5 Presentation
+		lineageTag: 0c58fd47-9fc2-545d-9ea3-2d6d72e3d639
+
+	column Target
+		dataType: string
+		lineageTag: db5cbe7b-814d-56d2-a038-9fcb392e92a6
+		summarizeBy: none
+		sourceColumn: Target
+
+	column Role
+		dataType: string
+		lineageTag: a9b83b35-9bd9-5621-b88e-f1a3f99ff8ac
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Protocol
+		dataType: string
+		lineageTag: 9365762d-e018-5969-a6ec-349e2a6be522
+		summarizeBy: none
+		sourceColumn: Protocol
+
+	column Model
+		dataType: string
+		lineageTag: f07e2fe5-6188-5a69-aaab-30382ed8b5ff
+		summarizeBy: none
+		sourceColumn: Model
+
+	column Weight
+		dataType: string
+		lineageTag: c54107a4-a52b-555a-8082-c596679ca251
+		summarizeBy: none
+		sourceColumn: Weight
+
+	column MAE
+		dataType: double
+		lineageTag: 199bce7d-e655-55ff-abb9-b3209fe5a436
+		summarizeBy: none
+		sourceColumn: MAE
+
+	column Scored
+		dataType: int64
+		lineageTag: 5614956f-0fe6-5d52-a788-b54915b5f424
+		summarizeBy: none
+		sourceColumn: Scored
+
+	partition ForecastAggregate = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ForecastAggregate.csv"), [Delimiter=",", Columns=7, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Target", type text}, {"Role", type text}, {"Protocol", type text}, {"Model", type text}, {"Weight", type text}, {"MAE", type number}, {"Scored", Int64.Type}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

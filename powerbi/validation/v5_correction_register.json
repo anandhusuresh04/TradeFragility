@@ -1,0 +1,105 @@
+{
+  "status": "CANDIDATE_NOT_PUBLICATION_ACCEPTED",
+  "items": [
+    {
+      "id": "V5-01",
+      "requirement": "Global separated KPI design",
+      "status": "Implemented; static geometry and artwork checked"
+    },
+    {
+      "id": "V5-02",
+      "requirement": "Page-specific card hierarchy",
+      "status": "Implemented"
+    },
+    {
+      "id": "V5-03",
+      "requirement": "Custom asset library",
+      "status": "Implemented SVG/PNG metric assets and regenerated canvas images"
+    },
+    {
+      "id": "V5-04",
+      "requirement": "Primary/secondary hierarchy",
+      "status": "Implemented"
+    },
+    {
+      "id": "V5-05",
+      "requirement": "Typography",
+      "status": "Configured; local rendering pending"
+    },
+    {
+      "id": "V5-06",
+      "requirement": "Known clipping",
+      "status": "Containers enlarged, local screenshot check pending"
+    },
+    {
+      "id": "V5-07",
+      "requirement": "Approved sidebar",
+      "status": "Original pixel blocks and actions checked"
+    },
+    {
+      "id": "V5-08",
+      "requirement": "Eight primary pages",
+      "status": "Implemented"
+    },
+    {
+      "id": "V5-09",
+      "requirement": "Four labs",
+      "status": "Refined"
+    },
+    {
+      "id": "V5-10",
+      "requirement": "Rich tooltips",
+      "status": "Three report pages configured; local context transfer pending"
+    },
+    {
+      "id": "V5-11",
+      "requirement": "Context-transferring drillthrough",
+      "status": "Three native bindings configured; Desktop test pending"
+    },
+    {
+      "id": "V5-12",
+      "requirement": "Deneb pilot",
+      "status": "Six PBIR configurations; isolated copy generator; actual rendering pending"
+    },
+    {
+      "id": "V5-13",
+      "requirement": "Native fallback",
+      "status": "Main native report independent"
+    },
+    {
+      "id": "V5-14",
+      "requirement": "Sparklines / rank monitor",
+      "status": "Deferred; no native implementation claimed"
+    },
+    {
+      "id": "V5-15",
+      "requirement": "Storytelling",
+      "status": "New dynamic structural, comparison and benchmark insights"
+    },
+    {
+      "id": "V5-16",
+      "requirement": "Dynamic best-model highlight",
+      "status": "Native best model identity; optional colored Deneb chart"
+    },
+    {
+      "id": "V5-17",
+      "requirement": "Evidence reader",
+      "status": "Refined; selected long text runtime test pending"
+    },
+    {
+      "id": "V5-18",
+      "requirement": "Semantic engineering",
+      "status": "Measure descriptions and display folders; no calculation groups or field parameters added; performance pending"
+    },
+    {
+      "id": "V5-19",
+      "requirement": "Independent reconciliation",
+      "status": "Static/source audit PASS"
+    },
+    {
+      "id": "V5-20",
+      "requirement": "Desktop regression/performance",
+      "status": "Pending"
+    }
+  ]
+}

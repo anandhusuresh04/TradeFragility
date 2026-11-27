@@ -1,0 +1,207 @@
+table Pair
+	lineageTag: 137bb3e4-a473-54bb-87bb-a4d787da5e89
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Selected Direction' = IF(ISFILTERED(Direction[Direction]), SELECTEDVALUE(Direction[Direction]), "Export")
+		displayFolder: Pair research
+		lineageTag: ae59783e-5bc7-50b9-b212-b68595fb71c3
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Flow Native' = VAR D = [Selected Direction] RETURN SWITCH(D, "Export", CALCULATE(SUM(Pair[ValueNative]), TREATAS(VALUES(Focal[Code]),Pair[ExporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ImporterCode])), "Import", CALCULATE(SUM(Pair[ValueNative]), TREATAS(VALUES(Focal[Code]),Pair[ImporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ExporterCode])))
+		displayFolder: Pair research
+		formatString: 0.000
+		lineageTag: 7f2143d6-c96a-5754-a93c-bbaff0fd49f5
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Flow Records' = VAR D = [Selected Direction] RETURN SWITCH(D, "Export", CALCULATE(SUM(Pair[Records]), TREATAS(VALUES(Focal[Code]),Pair[ExporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ImporterCode])), "Import", CALCULATE(SUM(Pair[Records]), TREATAS(VALUES(Focal[Code]),Pair[ImporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ExporterCode])))
+		displayFolder: Pair research
+		formatString: #,##0
+		lineageTag: 2e80b98a-63bf-5442-a8c9-ffde7337f487
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Flow Pairs' = VAR D = [Selected Direction] RETURN SWITCH(D, "Export", CALCULATE(COUNTROWS(Pair), TREATAS(VALUES(Focal[Code]),Pair[ExporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ImporterCode])), "Import", CALCULATE(COUNTROWS(Pair), TREATAS(VALUES(Focal[Code]),Pair[ImporterCode]), TREATAS(VALUES(Partner[Code]),Pair[ExporterCode])))
+		displayFolder: Pair research
+		formatString: #,##0
+		lineageTag: 94eafdcb-2abc-5653-bf94-f83cb04c315b
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Selected Flow Bn' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE([Flow Native], DimYear[Year] = Y) / 1000000)
+		displayFolder: Pair research
+		formatString: $0.00
+		lineageTag: 18b4a1e6-bcb0-57f9-9893-b67393389766
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Selected Flow Pairs' = VAR Y = [Selected Year] RETURN IF(NOT ISBLANK(Y), CALCULATE([Flow Pairs], DimYear[Year] = Y))
+		displayFolder: Pair research
+		formatString: #,##0
+		lineageTag: 85613ce2-5c6d-5b1b-b4a3-df510ebdb3e7
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Portfolio Share' = DIVIDE([Selected Flow Bn], CALCULATE([Selected Flow Bn], REMOVEFILTERS(Partner)))
+		displayFolder: Pair research
+		formatString: 0.00%
+		lineageTag: 0f773732-e426-59ef-931d-c4416e736fc5
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Leading Partner Bn' = VAR V = [Selected Flow Bn] VAR R = RANKX(FILTER(ALLSELECTED(Partner[Label]), NOT ISBLANK([Selected Flow Bn])), [Selected Flow Bn], V, DESC, DENSE) RETURN IF(NOT ISBLANK(V) && R <= 8, V)
+		displayFolder: Pair research
+		formatString: $0.0
+		lineageTag: f1476cdb-1835-50c0-8ff8-f9791ad53681
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Flow History Bn' = IF(HASONEVALUE(DimYear[Year]), [Flow Native] / 1000000)
+		displayFolder: Pair research
+		formatString: $0.0
+		lineageTag: fd2ef9ca-ebcf-5e9f-a996-ea7267f0c289
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Bilateral Context' = VAR Y = [Selected Year] VAR D = [Selected Direction] VAR V = [Selected Flow Bn] RETURN IF(ISBLANK(Y) || ISBLANK(D), "Select one year and direction", IF(ISBLANK(V), "No recorded flow on selected support", D & " | " & FORMAT(Y,"0") & " | $" & FORMAT(V,"#,##0.0") & "B | " & FORMAT([Portfolio Share],"0.0%") & " of focal selection"))
+		displayFolder: Pair research
+		lineageTag: 48baeeb9-0f96-5d42-b446-76b8cf151410
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Explorer value' = IF(ISFILTERED(Focal[Label]),IF(HASONEVALUE(Focal[Label]),[Selected Flow Bn]),CALCULATE([Selected Flow Bn],Focal[Code]="156"))
+		displayFolder: Pair research
+		formatString: $#,##0.00"B"
+		lineageTag: 76d5647b-6c69-5767-9eae-eb6324a0527d
+
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Explorer pairs' = IF(ISFILTERED(Focal[Label]),IF(HASONEVALUE(Focal[Label]),[Selected Flow Pairs]),CALCULATE([Selected Flow Pairs],Focal[Code]="156"))
+		displayFolder: Pair research
+		formatString: #,##0
+		lineageTag: 0f9f4e6d-ab7c-56e8-9955-eb39f15ee37f
+
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Explorer share' = IF(ISFILTERED(Focal[Label]),IF(HASONEVALUE(Focal[Label]),[Portfolio Share]),CALCULATE([Portfolio Share],Focal[Code]="156"))
+		displayFolder: Pair research
+		formatString: 0.0%
+		lineageTag: 76d1e5cb-0a31-5530-ac40-9b40a6ad5ef8
+
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Explorer history' = IF(ISFILTERED(Focal[Label]),IF(HASONEVALUE(Focal[Label]),[Flow History Bn]),CALCULATE([Flow History Bn],Focal[Code]="156"))
+		displayFolder: Pair research
+		formatString: $#,##0.0"B"
+		lineageTag: 6eef3d87-aab4-5b81-a332-0bccf3414012
+
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Explorer context' = VAR FocalSel = IF(ISFILTERED(Focal[Label]), SELECTEDVALUE(Focal[Label]), "China [156]") RETURN IF(ISBLANK(FocalSel) || ISBLANK([Selected Year]) || ISBLANK([Selected Direction]), "Select one focal, direction and year", FocalSel & " | " & [Selected Direction] & " | " & FORMAT([Selected Year],"0"))
+		displayFolder: Pair research
+		lineageTag: 389fe067-1c8c-5b40-bb57-e0678fd65ab9
+
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Explorer top partner' = VAR ValSel = [Explorer value] VAR RankSel = RANKX(FILTER(ALLSELECTED(Partner[Label]), NOT ISBLANK([Explorer value])),[Explorer value],ValSel,DESC,DENSE) RETURN IF(NOT ISBLANK(ValSel) && RankSel <= 8,ValSel)
+		displayFolder: Pair research
+		formatString: $#,##0.0"B"
+		lineageTag: 25e81246-9545-5138-8fe1-6f2394fef102
+
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Explorer top share' = IF(NOT ISBLANK([Explorer top partner]),[Explorer share])
+		displayFolder: Pair research
+		formatString: 0.0%
+		lineageTag: 49e4fe2b-bb11-5c26-88db-8b205710ec5f
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Explorer selected insight' = VAR v=[Explorer value] VAR sh=[Explorer share] VAR partnerName=IF(ISFILTERED(Partner[Label]),SELECTEDVALUE(Partner[Label],"Selected counterparts"),"All counterparts") RETURN IF(ISBLANK(v),"No recorded flow or select one focal, year and role",partnerName & ": $" & FORMAT(v,"#,##0.00") & "B | " & FORMAT(sh,"0.00%") & " of complete focal portfolio")
+		displayFolder: Pair research
+		lineageTag: 25a2d595-33c9-5a8c-81e5-487cfd7a7116
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Two way relationship insight' = VAR ok=HASONEVALUE(Partner[Label]) && NOT ISBLANK([Selected Year]) && NOT ISBLANK([Selected Direction]) && (NOT ISFILTERED(Focal[Label]) || HASONEVALUE(Focal[Label])) VAR ev=CALCULATE([Explorer value],REMOVEFILTERS(Direction),Direction[Direction]="Export") VAR iv=CALCULATE([Explorer value],REMOVEFILTERS(Direction),Direction[Direction]="Import") VAR es=CALCULATE([Explorer share],REMOVEFILTERS(Direction),Direction[Direction]="Export") VAR ims=CALCULATE([Explorer share],REMOVEFILTERS(Direction),Direction[Direction]="Import") RETURN IF(NOT ok,"Select one counterpart to compare both directions.","Export " & IF(ISBLANK(ev),"not observed","$" & FORMAT(ev,"#,##0.00") & "B (" & FORMAT(es,"0.00%") & ")") & " | Import " & IF(ISBLANK(iv),"not observed","$" & FORMAT(iv,"#,##0.00") & "B (" & FORMAT(ims,"0.00%") & ")"))
+		displayFolder: Pair research
+		lineageTag: a2082cca-33da-538e-855f-b6af211dab0c
+
+	/// Descriptive peak and count from saved bilateral summaries. Full history, selected focal/counterpart/role; first year wins exact peak ties.
+	measure 'Relationship history summary' = VAR h=FILTER(ADDCOLUMNS(ALL(DimYear[Year]),"ObservedValue",VAR yr=DimYear[Year] RETURN CALCULATE([Explorer history],REMOVEFILTERS(DimYear),DimYear[Year]=yr)),NOT ISBLANK([ObservedValue])) VAR peak=MAXX(h,[ObservedValue]) VAR peakyr=MINX(FILTER(h,[ObservedValue]=peak),DimYear[Year]) RETURN IF(COUNTROWS(h)=0,"No observed annual values on this selection",FORMAT(COUNTROWS(h),"0") & " observed years | Peak " & FORMAT(peakyr,"0") & ": $" & FORMAT(peak,"#,##0.00") & "B")
+		displayFolder: Pair research
+		lineageTag: 53301fd2-6b18-53ab-991d-f0b5b8e71121
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 drill relationship title' = IF(HASONEVALUE(Partner[Label]),COALESCE(IF(ISFILTERED(Focal[Label]),SELECTEDVALUE(Focal[Label]),"China [156]"),"Select one focal") & " | " & SELECTEDVALUE(Partner[Label]),"Select one counterpart at source")
+		displayFolder: V5 Presentation
+		lineageTag: aa2367f1-d6dc-530d-bc4d-cf17039b1ef9
+
+	/// Source counterpart required; full focal denominator retained.
+	measure 'V5 drill relationship value' = IF(HASONEVALUE(Partner[Label]),[Explorer value])
+		formatString: $#,##0.00"B"
+		displayFolder: V5 Presentation
+		lineageTag: a7a1ad42-0f60-5606-ab71-5453d9b39efc
+
+	/// Source counterpart required; full focal denominator retained.
+	measure 'V5 drill relationship share' = IF(HASONEVALUE(Partner[Label]),[Explorer share])
+		formatString: 0.00%
+		displayFolder: V5 Presentation
+		lineageTag: 4436f038-152e-5445-87f2-89270447a8c3
+
+	/// Source counterpart required; full focal denominator retained.
+	measure 'V5 drill relationship pairs' = IF(HASONEVALUE(Partner[Label]),[Explorer pairs])
+		formatString: 0
+		displayFolder: V5 Presentation
+		lineageTag: a7d4a728-bbc4-5258-8476-b0bed9b0ed66
+
+	/// Disconnected year axis keeps the historical series complete despite a transferred reference-year filter.
+	measure 'V5 drill relationship history' = VAR yr=SELECTEDVALUE(Concentration[Year]) RETURN IF(HASONEVALUE(Partner[Label])&&NOT ISBLANK(yr),CALCULATE([Explorer history],REMOVEFILTERS(DimYear),DimYear[Year]=yr))
+		formatString: $#,##0.00"B"
+		displayFolder: V5 Presentation
+		lineageTag: a9efee04-be0c-5a49-a943-b5efc1462086
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 drill both directions' = IF(HASONEVALUE(Partner[Label]),[Two way relationship insight],"Select a single counterpart at source.")
+		displayFolder: V5 Presentation
+		lineageTag: e863fa79-b384-517d-ae0a-32f8ae79bf84
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 drill history summary' = IF(HASONEVALUE(Partner[Label]),[Relationship history summary],"Select a single counterpart at source.")
+		displayFolder: V5 Presentation
+		lineageTag: a7e60e2a-d119-5c89-9214-beeac0bbdd45
+
+	column Year
+		dataType: int64
+		lineageTag: ca408b6a-c03e-5be0-8053-15ca5d182bb6
+		summarizeBy: none
+		sourceColumn: Year
+
+	column ExporterCode
+		dataType: string
+		lineageTag: 956040e3-0110-50cf-b70c-e610adc288c9
+		summarizeBy: none
+		sourceColumn: ExporterCode
+		isHidden
+
+	column ImporterCode
+		dataType: string
+		lineageTag: 638beb94-6252-552e-ae83-c954af2de957
+		summarizeBy: none
+		sourceColumn: ImporterCode
+		isHidden
+
+	column ValueNative
+		dataType: double
+		lineageTag: bffa2ef1-34cd-5c22-b1eb-8dc2a544bb7f
+		summarizeBy: none
+		sourceColumn: ValueNative
+		isHidden
+
+	column Records
+		dataType: int64
+		lineageTag: 07573a01-cc9e-51f4-8209-717bd10c5476
+		summarizeBy: none
+		sourceColumn: Records
+		isHidden
+
+	partition Pair = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Pair.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Year", Int64.Type}, {"ExporterCode", type text}, {"ImporterCode", type text}, {"ValueNative", type number}, {"Records", Int64.Type}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

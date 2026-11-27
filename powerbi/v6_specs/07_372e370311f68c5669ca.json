@@ -1,0 +1,198 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "width": "container",
+  "height": "container",
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 14,
+    "top": 7,
+    "bottom": 6
+  },
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 11,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "layer": [
+    {
+      "transform": [
+        {
+          "filter": "isValid(datum[\"B0 annual MAE\"]) && isValid(datum[\"M3 annual MAE\"])"
+        }
+      ],
+      "mark": {
+        "type": "area",
+        "color": "#E7BB73",
+        "opacity": 0.24
+      },
+      "encoding": {
+        "x": {
+          "field": "Year",
+          "type": "quantitative",
+          "scale": {
+            "nice": false,
+            "zero": false
+          },
+          "axis": {
+            "format": "d",
+            "tickMinStep": 1,
+            "tickCount": 6
+          },
+          "title": null
+        },
+        "y": {
+          "field": "B0 annual MAE",
+          "type": "quantitative",
+          "title": "Mean absolute error",
+          "axis": {
+            "format": ".4f"
+          },
+          "scale": {
+            "zero": true
+          }
+        },
+        "y2": {
+          "field": "M3 annual MAE"
+        },
+        "tooltip": [
+          {
+            "field": "Year",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "B0 annual MAE",
+            "type": "quantitative",
+            "format": ".4f",
+            "title": "B0 persistence"
+          },
+          {
+            "field": "M3 annual MAE",
+            "type": "quantitative",
+            "format": ".4f",
+            "title": "M3 integrated"
+          }
+        ]
+      }
+    },
+    {
+      "transform": [
+        {
+          "fold": [
+            "B0 annual MAE",
+            "M3 annual MAE"
+          ],
+          "as": [
+            "Metric",
+            "Metric value"
+          ]
+        },
+        {
+          "calculate": "datum.Metric == \"B0 annual MAE\" ? \"B0 persistence\" : \"M3 integrated\"",
+          "as": "Lens"
+        }
+      ],
+      "mark": {
+        "type": "line",
+        "point": {
+          "filled": true,
+          "size": 30
+        },
+        "strokeWidth": 2.6
+      },
+      "encoding": {
+        "x": {
+          "field": "Year",
+          "type": "quantitative",
+          "scale": {
+            "nice": false,
+            "zero": false
+          },
+          "axis": {
+            "format": "d",
+            "tickMinStep": 1,
+            "tickCount": 6
+          },
+          "title": null
+        },
+        "y": {
+          "field": "Metric value",
+          "type": "quantitative",
+          "title": "Mean absolute error",
+          "axis": {
+            "format": ".4f"
+          },
+          "scale": {
+            "zero": true
+          }
+        },
+        "color": {
+          "field": "Lens",
+          "type": "nominal",
+          "title": null,
+          "scale": {
+            "domain": [
+              "B0 persistence",
+              "M3 integrated"
+            ],
+            "range": [
+              "#39C6B2",
+              "#91B5D1"
+            ]
+          }
+        },
+        "tooltip": [
+          {
+            "field": "Year",
+            "type": "quantitative",
+            "format": "d"
+          },
+          {
+            "field": "Lens",
+            "type": "nominal"
+          },
+          {
+            "field": "Metric value",
+            "type": "quantitative",
+            "format": ".4f",
+            "title": "Mean absolute error"
+          }
+        ]
+      }
+    }
+  ]
+}

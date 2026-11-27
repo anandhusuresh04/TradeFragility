@@ -1,0 +1,836 @@
+[
+  {
+    "page": "07 Predictive Intelligence",
+    "visual": "01495631a96cc084ac54",
+    "before": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "Integrated M3 MAE"
+                }
+              },
+              "queryRef": "ForecastAggregate.Integrated M3 MAE",
+              "nativeQueryRef": "Integrated M3 MAE"
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "V5 M3 precision"
+                }
+              },
+              "queryRef": "ForecastAggregate.V5 M3 precision",
+              "nativeQueryRef": "V5 M3 precision"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "page": "07 Predictive Intelligence",
+    "visual": "3289189b9e69cc17fd87",
+    "before": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "M3 relative to persistence"
+                }
+              },
+              "queryRef": "ForecastAggregate.M3 relative to persistence",
+              "nativeQueryRef": "M3 relative to persistence"
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "V5 skill precision"
+                }
+              },
+              "queryRef": "ForecastAggregate.V5 skill precision",
+              "nativeQueryRef": "V5 skill precision"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "page": "07 Predictive Intelligence",
+    "visual": "5bc84e8f4a7cab67ce91",
+    "before": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "Persistence MAE"
+                }
+              },
+              "queryRef": "ForecastAggregate.Persistence MAE",
+              "nativeQueryRef": "Persistence MAE"
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "V5 B0 precision"
+                }
+              },
+              "queryRef": "ForecastAggregate.V5 B0 precision",
+              "nativeQueryRef": "V5 B0 precision"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "page": "07 Predictive Intelligence",
+    "visual": "8c712e162b34aebc42de",
+    "before": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastDecisions"
+                    }
+                  },
+                  "Property": "Comparison"
+                }
+              },
+              "queryRef": "ForecastDecisions.Comparison",
+              "nativeQueryRef": "Comparison",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastDecisions"
+                    }
+                  },
+                  "Property": "Archived pairwise skill"
+                }
+              },
+              "queryRef": "ForecastDecisions.Archived pairwise skill",
+              "nativeQueryRef": "Archived pairwise skill"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastDecisions"
+                    }
+                  },
+                  "Property": "Recorded wins"
+                }
+              },
+              "queryRef": "ForecastDecisions.Recorded wins",
+              "nativeQueryRef": "Recorded wins"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastDecisions"
+                    }
+                  },
+                  "Property": "Archived disposition"
+                }
+              },
+              "queryRef": "ForecastDecisions.Archived disposition",
+              "nativeQueryRef": "Archived disposition"
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastDecisions"
+                    }
+                  },
+                  "Property": "Comparison"
+                }
+              },
+              "queryRef": "ForecastDecisions.Comparison",
+              "nativeQueryRef": "Comparison",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastDecisions"
+                    }
+                  },
+                  "Property": "Archived pairwise skill"
+                }
+              },
+              "queryRef": "ForecastDecisions.Archived pairwise skill",
+              "nativeQueryRef": "Archived pairwise skill"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastDecisions"
+                    }
+                  },
+                  "Property": "Recorded wins"
+                }
+              },
+              "queryRef": "ForecastDecisions.Recorded wins",
+              "nativeQueryRef": "Recorded wins"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastDecisions"
+                    }
+                  },
+                  "Property": "V5 disposition label"
+                }
+              },
+              "queryRef": "ForecastDecisions.V5 disposition label",
+              "nativeQueryRef": "V5 disposition label",
+              "displayName": "Archived disposition"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "page": "07 Predictive Intelligence",
+    "visual": "cae73c364033256e3c73",
+    "before": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "Model"
+                }
+              },
+              "queryRef": "ForecastAggregate.Model",
+              "nativeQueryRef": "Model",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "Archived MAE"
+                }
+              },
+              "queryRef": "ForecastAggregate.Archived MAE",
+              "nativeQueryRef": "Archived MAE"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ForecastAggregate"
+                  }
+                },
+                "Property": "Archived MAE"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "after": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "Model"
+                }
+              },
+              "queryRef": "ForecastAggregate.Model",
+              "nativeQueryRef": "Model",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "Archived MAE"
+                }
+              },
+              "queryRef": "ForecastAggregate.Archived MAE",
+              "nativeQueryRef": "Archived MAE"
+            }
+          ]
+        },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAggregate"
+                    }
+                  },
+                  "Property": "V5 model description"
+                }
+              },
+              "queryRef": "ForecastAggregate.V5 model description",
+              "nativeQueryRef": "V5 model description",
+              "displayName": "Model definition"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ForecastAggregate"
+                  }
+                },
+                "Property": "Archived MAE"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    }
+  },
+  {
+    "page": "08 Research Reliability",
+    "visual": "b41801878ce988572b02",
+    "before": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualifications"
+                    }
+                  },
+                  "Property": "ReaderKey"
+                }
+              },
+              "queryRef": "Qualifications.ReaderKey",
+              "nativeQueryRef": "Evidence",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualifications"
+                    }
+                  },
+                  "Property": "Original qualification"
+                }
+              },
+              "queryRef": "Qualifications.Original qualification",
+              "nativeQueryRef": "Original qualification"
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualifications"
+                    }
+                  },
+                  "Property": "ReaderKey"
+                }
+              },
+              "queryRef": "Qualifications.ReaderKey",
+              "nativeQueryRef": "Evidence",
+              "active": true,
+              "displayName": "Evidence"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualifications"
+                    }
+                  },
+                  "Property": "Original qualification"
+                }
+              },
+              "queryRef": "Qualifications.Original qualification",
+              "nativeQueryRef": "Original qualification"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "page": "09 Portfolio Comparison Lab",
+    "visual": "0a1b1814c9ac3c81a61f",
+    "before": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "Concentration.Year",
+              "nativeQueryRef": "Year",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Lab A aggregate history"
+                }
+              },
+              "queryRef": "Concentration.Lab A aggregate history",
+              "nativeQueryRef": "Lab A aggregate history"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Lab B aggregate history"
+                }
+              },
+              "queryRef": "Concentration.Lab B aggregate history",
+              "nativeQueryRef": "Lab B aggregate history"
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "Concentration.Year",
+              "nativeQueryRef": "Year",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Lab A aggregate history"
+                }
+              },
+              "queryRef": "Concentration.Lab A aggregate history",
+              "nativeQueryRef": "Lab A aggregate history",
+              "displayName": "Portfolio A"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Lab B aggregate history"
+                }
+              },
+              "queryRef": "Concentration.Lab B aggregate history",
+              "nativeQueryRef": "Lab B aggregate history",
+              "displayName": "Portfolio B"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "page": "09 Portfolio Comparison Lab",
+    "visual": "1dc633234bf52b9342a9",
+    "before": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "Concentration.Year",
+              "nativeQueryRef": "Year",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Lab A product history"
+                }
+              },
+              "queryRef": "Concentration.Lab A product history",
+              "nativeQueryRef": "Lab A product history"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Lab B product history"
+                }
+              },
+              "queryRef": "Concentration.Lab B product history",
+              "nativeQueryRef": "Lab B product history"
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "Concentration.Year",
+              "nativeQueryRef": "Year",
+              "active": true
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Lab A product history"
+                }
+              },
+              "queryRef": "Concentration.Lab A product history",
+              "nativeQueryRef": "Lab A product history",
+              "displayName": "Portfolio A"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Concentration"
+                    }
+                  },
+                  "Property": "Lab B product history"
+                }
+              },
+              "queryRef": "Concentration.Lab B product history",
+              "nativeQueryRef": "Lab B product history",
+              "displayName": "Portfolio B"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "page": "12 Evidence Inspector",
+    "visual": "249a2d9b1e397d98f9a1",
+    "before": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualifications"
+                    }
+                  },
+                  "Property": "ReaderKey"
+                }
+              },
+              "queryRef": "Qualifications.ReaderKey",
+              "nativeQueryRef": "Evidence",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualifications"
+                    }
+                  },
+                  "Property": "Original qualification"
+                }
+              },
+              "queryRef": "Qualifications.Original qualification",
+              "nativeQueryRef": "Original qualification"
+            }
+          ]
+        }
+      }
+    },
+    "after": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualifications"
+                    }
+                  },
+                  "Property": "ReaderKey"
+                }
+              },
+              "queryRef": "Qualifications.ReaderKey",
+              "nativeQueryRef": "Evidence",
+              "active": true,
+              "displayName": "Evidence"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Qualifications"
+                    }
+                  },
+                  "Property": "Original qualification"
+                }
+              },
+              "queryRef": "Qualifications.Original qualification",
+              "nativeQueryRef": "Original qualification"
+            }
+          ]
+        }
+      }
+    }
+  }
+]

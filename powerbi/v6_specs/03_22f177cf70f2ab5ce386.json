@@ -1,0 +1,128 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "background": "#14283D",
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D"
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8"
+    }
+  },
+  "width": "container",
+  "height": "container",
+  "layer": [
+    {
+      "data": {
+        "values": [
+          {
+            "x": 0,
+            "y": 0
+          },
+          {
+            "x": 1,
+            "y": 1
+          }
+        ]
+      },
+      "mark": {
+        "type": "line",
+        "strokeDash": [
+          5,
+          5
+        ],
+        "color": "#E7BB73"
+      },
+      "encoding": {
+        "x": {
+          "field": "x",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "title": "Aggregate partner HHI"
+        },
+        "y": {
+          "field": "y",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "title": "Weighted product-market HHI"
+        }
+      }
+    },
+    {
+      "mark": {
+        "type": "circle",
+        "color": "#39C6B2",
+        "opacity": 0.65
+      },
+      "encoding": {
+        "x": {
+          "field": "Aggregate partner HHI",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "title": "Aggregate partner HHI"
+        },
+        "y": {
+          "field": "Weighted product-market HHI",
+          "type": "quantitative",
+          "scale": {
+            "domain": [
+              0,
+              1
+            ]
+          },
+          "title": "Weighted product-market HHI"
+        },
+        "size": {
+          "field": "Scatter portfolio USD B",
+          "type": "quantitative",
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "Label",
+            "type": "nominal"
+          },
+          {
+            "field": "Aggregate partner HHI",
+            "type": "quantitative",
+            "format": ".4f"
+          },
+          {
+            "field": "Weighted product-market HHI",
+            "type": "quantitative",
+            "format": ".4f"
+          },
+          {
+            "field": "Scatter portfolio USD B",
+            "type": "quantitative",
+            "format": ",.2f"
+          }
+        ]
+      }
+    }
+  ]
+}

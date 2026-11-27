@@ -1,0 +1,20 @@
+table GrainChoice
+	lineageTag: 94f7d9b0-4e81-5a7e-bfa4-d1c0fb9b9445
+
+	column Grain
+		dataType: string
+		lineageTag: 79417130-9ae3-5706-adcf-96e6d05db0bb
+		summarizeBy: none
+		sourceColumn: Grain
+
+	partition GrainChoice = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\GrainChoice.csv"), [Delimiter=",", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Grain", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

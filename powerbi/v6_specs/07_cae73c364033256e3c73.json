@@ -1,0 +1,162 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": "container",
+  "background": "#14283D",
+  "config": {
+    "font": "Segoe UI",
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#30485D",
+      "gridOpacity": 0.48,
+      "domainColor": "#30485D",
+      "tickColor": "#30485D",
+      "labelFontSize": 12,
+      "titleFontSize": 12,
+      "labelLimit": 210,
+      "titlePadding": 8,
+      "labelPadding": 4
+    },
+    "legend": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "labelFontSize": 11,
+      "titleFontSize": 11,
+      "orient": "bottom",
+      "labelLimit": 220
+    },
+    "text": {
+      "font": "Segoe UI",
+      "color": "#F2F5F8"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum[\"Archived MAE\"])"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "min",
+          "field": "Archived MAE",
+          "as": "best"
+        }
+      ]
+    },
+    {
+      "calculate": "datum[\"Archived MAE\"] === datum.best ? \"Lowest observed MAE\" : datum.Model === \"B0\" ? \"Persistence\" : datum.Model === \"M3\" ? \"Integrated candidate\" : \"Other model\"",
+      "as": "ModelRole"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "y": {
+          "field": "Model",
+          "type": "nominal",
+          "sort": {
+            "field": "Archived MAE",
+            "order": "ascending"
+          }
+        },
+        "x": {
+          "field": "Archived MAE",
+          "type": "quantitative",
+          "title": "Mean absolute error",
+          "scale": {
+            "zero": true
+          },
+          "axis": {
+            "format": ".3f"
+          }
+        },
+        "color": {
+          "field": "ModelRole",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Lowest observed MAE",
+              "Persistence",
+              "Integrated candidate",
+              "Other model"
+            ],
+            "range": [
+              "#E7BB73",
+              "#91B5D1",
+              "#39C6B2",
+              "#536C82"
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "Model"
+          },
+          {
+            "field": "Archived MAE",
+            "type": "quantitative",
+            "format": ".6f"
+          },
+          {
+            "field": "ModelRole"
+          },
+          {
+            "field": "V5 model description",
+            "type": "nominal",
+            "title": "Model definition"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 5,
+        "color": "#F2F5F8",
+        "fontSize": 12
+      },
+      "encoding": {
+        "y": {
+          "field": "Model",
+          "type": "nominal",
+          "sort": {
+            "field": "Archived MAE",
+            "order": "ascending"
+          }
+        },
+        "x": {
+          "field": "Archived MAE",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "Archived MAE",
+          "type": "quantitative",
+          "format": ".5f"
+        }
+      }
+    }
+  ],
+  "autosize": {
+    "type": "fit",
+    "contains": "padding"
+  },
+  "padding": {
+    "left": 8,
+    "right": 70,
+    "top": 7,
+    "bottom": 6
+  }
+}

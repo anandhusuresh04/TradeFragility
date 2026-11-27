@@ -1,0 +1,121 @@
+table Economic
+	lineageTag: 2103bb7b-5f96-5e49-930b-e70f44950ecf
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Equal entity rank association' = VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(HASONEVALUE(Economic[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Rho]),Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))
+		displayFolder: Economic research
+		formatString: 0.000
+		lineageTag: a9db88e2-afb6-5ef2-8291-21ea1c590265
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Monetary rank association' = VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(HASONEVALUE(Economic[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[MonetaryRho]),Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))
+		displayFolder: Economic research
+		formatString: 0.000
+		lineageTag: fab219c1-32f7-514f-b228-c4ea3dadb61f
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Matched value coverage' = VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(HASONEVALUE(Economic[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Coverage]),Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))
+		displayFolder: Economic research
+		formatString: 0.0%
+		lineageTag: 883139e1-a3dd-5178-8c7e-e7d53dbdb933
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Matched entities' = VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(HASONEVALUE(Economic[Year]) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Entities]),Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))
+		displayFolder: Economic research
+		formatString: #,##0
+		lineageTag: 23e9b0c0-2aa3-5543-b597-6922cec70b58
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Reference equal rho' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Rho]),Economic[Year]=YearSel,Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))
+		displayFolder: Economic research
+		formatString: 0.000
+		lineageTag: 3779b8d3-3a22-5d97-8723-518278dcf098
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Reference monetary rho' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[MonetaryRho]),Economic[Year]=YearSel,Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))
+		displayFolder: Economic research
+		formatString: 0.000
+		lineageTag: 40638496-e099-596a-bac0-a4abfe679cfc
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Reference support' = VAR YearSel = [Selected Year] VAR RoleSel = LOWER([Selected Direction]) VAR OutcomeSel = IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(YearSel) && NOT ISBLANK(RoleSel) && NOT ISBLANK(OutcomeSel),CALCULATE(SELECTEDVALUE(Economic[Coverage]),Economic[Year]=YearSel,Economic[Role]=RoleSel,Economic[Outcome]=OutcomeSel))
+		displayFolder: Economic research
+		formatString: 0.0%
+		lineageTag: 0e8bc28b-ee52-5fdd-9be9-6d35a742209a
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Reference matched entities' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc),CALCULATE(SELECTEDVALUE(Economic[Entities]),Economic[Year]=yr,Economic[Role]=dr,Economic[Outcome]=oc))
+		displayFolder: Economic research
+		formatString: 0
+		lineageTag: 289c5536-67ad-57df-890e-04286cec9c5c
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Reference entity coverage' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(NOT ISBLANK(yr)&&NOT ISBLANK(dr)&&NOT ISBLANK(oc),CALCULATE(SELECTEDVALUE(Economic[EntityCoverage]),Economic[Year]=yr,Economic[Role]=dr,Economic[Outcome]=oc))
+		displayFolder: Economic research
+		formatString: 0.0%
+		lineageTag: f93cf397-e6a8-59f1-9689-bd21ee1b581c
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Economic context' = VAR yr=[Selected Year] VAR dr=LOWER([Selected Direction]) VAR oc=IF(ISFILTERED(EconOutcome[Outcome]),SELECTEDVALUE(EconOutcome[Outcome]),"Aggregate HHI") RETURN IF(ISBLANK(yr)||ISBLANK(dr)||ISBLANK(oc),"Select one year, role and measure",FORMAT(yr,"0") & " | " & dr & " | " & oc)
+		displayFolder: Economic research
+		lineageTag: 931c4735-5586-5f6a-9495-138e8110a0d5
+
+	column Year
+		dataType: int64
+		lineageTag: 8dbc3bd0-e50b-5d67-a311-0176c548709f
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Role
+		dataType: string
+		lineageTag: 47246936-26b8-5076-a853-62e9d3b06ffa
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Outcome
+		dataType: string
+		lineageTag: ec4f6fba-fdf6-56dc-b24c-52ba3d8fa6d3
+		summarizeBy: none
+		sourceColumn: Outcome
+
+	column Entities
+		dataType: int64
+		lineageTag: f164467f-985c-56a6-9ee0-b5619a5f9461
+		summarizeBy: none
+		sourceColumn: Entities
+
+	column Coverage
+		dataType: double
+		lineageTag: a8557993-9fe4-5931-a773-b47ed2c20266
+		summarizeBy: none
+		sourceColumn: Coverage
+
+	column Rho
+		dataType: double
+		lineageTag: a4f8057c-aac7-5a35-ae09-35a1eb7dfeec
+		summarizeBy: none
+		sourceColumn: Rho
+
+	column MonetaryRho
+		dataType: double
+		lineageTag: 62c0aecc-e409-5bab-b028-50c7786787bd
+		summarizeBy: none
+		sourceColumn: MonetaryRho
+
+	column EntityCoverage
+		dataType: double
+		lineageTag: 7f9c9847-db97-5f1e-bc19-0c6376fbda5a
+		summarizeBy: none
+		sourceColumn: EntityCoverage
+
+	partition Economic = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Economic.csv"), [Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Year", Int64.Type}, {"Role", type text}, {"Outcome", type text}, {"Entities", Int64.Type}, {"Coverage", type number}, {"Rho", type number}, {"MonetaryRho", type number}, {"EntityCoverage", type number}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

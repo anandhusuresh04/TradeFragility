@@ -1,0 +1,49 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataRoot", "DimYear", "DimChapter", "Focal", "Partner", "Direction", "Annual", "Chapter", "Pair", "Geo", "Concentration", "ProductExposure", "ExposureMix", "Economic", "Structural", "Decomposition", "ForecastAggregate", "ForecastAnnual", "ForecastSensitivity", "ForecastDecisions", "Qualifications", "ExposureDecisions", "ClaimControls", "ScopeChoice", "ProductChoice", "GrainChoice", "ProfileChoice", "ForecastTarget", "ForecastWeight", "ForecastProtocol", "EconOutcome", "ProductNames", "EconProfiles", "DecompositionComponents", "SkillLens"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table DimYear
+ref table DimChapter
+ref table Focal
+ref table Partner
+ref table Direction
+ref table Annual
+ref table Chapter
+ref table Pair
+ref table Geo
+
+ref table Concentration
+ref table ProductExposure
+ref table ExposureMix
+ref table Economic
+ref table Structural
+ref table Decomposition
+ref table ForecastAggregate
+ref table ForecastAnnual
+ref table ForecastSensitivity
+ref table ForecastDecisions
+ref table Qualifications
+ref table ExposureDecisions
+ref table ClaimControls
+ref table ScopeChoice
+ref table ProductChoice
+ref table GrainChoice
+ref table ProfileChoice
+ref table ForecastTarget
+ref table ForecastWeight
+ref table ForecastProtocol
+ref table EconOutcome
+
+ref table ProductNames
+ref table EconProfiles
+ref table DecompositionComponents
+
+ref table SkillLens

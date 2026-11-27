@@ -1,0 +1,27 @@
+table DimChapter
+	lineageTag: 7f56bcfc-97b6-5de0-a269-bd47934af79d
+
+	column Code
+		dataType: string
+		lineageTag: 2f5690b8-806e-539f-aafb-ccf213e33f4d
+		summarizeBy: none
+		sourceColumn: Code
+		isHidden
+
+	column Label
+		dataType: string
+		lineageTag: 49118afe-4347-58c4-bfec-46d81289e973
+		summarizeBy: none
+		sourceColumn: Label
+
+	partition DimChapter = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\DimChapter.csv"), [Delimiter=",", Columns=2, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Code", type text}, {"Label", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,273 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "419d36db95c6786bc8f5",
+  "position": {
+    "x": 935,
+    "y": 774,
+    "width": 635,
+    "height": 244,
+    "z": 24000,
+    "tabOrder": 24000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ClaimControls"
+                    }
+                  },
+                  "Property": "Registry"
+                }
+              },
+              "queryRef": "ClaimControls.Registry",
+              "nativeQueryRef": "Registry",
+              "displayName": "Registry"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ClaimControls"
+                    }
+                  },
+                  "Property": "Publication"
+                }
+              },
+              "queryRef": "ClaimControls.Publication",
+              "nativeQueryRef": "Publication",
+              "displayName": "Publication"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ClaimControls"
+                    }
+                  },
+                  "Property": "Control count"
+                }
+              },
+              "queryRef": "ClaimControls.Control count",
+              "nativeQueryRef": "Control count",
+              "displayName": "Control count"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"background\":\"#14283D\",\"width\":\"container\",\"height\":\"container\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"left\":8,\"right\":14,\"top\":7,\"bottom\":6},\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#30485D\",\"gridOpacity\":0.48,\"domainColor\":\"#30485D\",\"tickColor\":\"#30485D\",\"labelFontSize\":11,\"titleFontSize\":12,\"labelLimit\":210,\"titlePadding\":8,\"labelPadding\":4},\"legend\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"labelFontSize\":11,\"titleFontSize\":11,\"orient\":\"bottom\",\"labelLimit\":220},\"text\":{\"font\":\"Segoe UI\",\"color\":\"#F2F5F8\"}},\"transform\":[{\"filter\":\"isValid(datum[\\\"Control count\\\"])\"},{\"calculate\":\"replace(datum.Publication, /_/g, \\\" \\\")\",\"as\":\"Publication label\"}],\"encoding\":{\"y\":{\"field\":\"Publication label\",\"type\":\"nominal\",\"title\":null,\"axis\":{\"labelLimit\":255,\"labelFontSize\":12},\"scale\":{\"paddingInner\":0.07,\"paddingOuter\":0.04}},\"x\":{\"field\":\"Registry\",\"type\":\"nominal\",\"title\":null,\"axis\":{\"labelAngle\":0,\"orient\":\"top\"},\"scale\":{\"paddingInner\":0.05,\"paddingOuter\":0.04}}},\"layer\":[{\"mark\":{\"type\":\"rect\",\"cornerRadius\":3,\"stroke\":\"#14283D\",\"strokeWidth\":3},\"encoding\":{\"color\":{\"field\":\"Control count\",\"type\":\"quantitative\",\"title\":\"Count\",\"scale\":{\"range\":[\"#20394F\",\"#247F85\"]},\"legend\":null},\"tooltip\":[{\"field\":\"Registry\",\"type\":\"nominal\"},{\"field\":\"Publication\",\"type\":\"nominal\"},{\"field\":\"Control count\",\"type\":\"quantitative\",\"format\":\"d\"}]}},{\"mark\":{\"type\":\"text\",\"fontSize\":16,\"fontWeight\":\"bold\",\"color\":\"#F2F5F8\"},\"encoding\":{\"text\":{\"field\":\"Control count\",\"type\":\"quantitative\",\"format\":\"d\"}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Original N04 / N05 publication controls'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Counts by original status · does not release withheld findings'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "$schema": "https://vega.github.io/schema/vega/v5.json",
+  "width": 620,
+  "height": 196,
+  "padding": 5,
+  "background": "#14283D",
+  "data": [
+    {
+      "name": "dataset"
+    },
+    {
+      "name": "partners",
+      "source": "dataset",
+      "transform": [
+        {
+          "type": "filter",
+          "expr": "isValid(datum[\"Share of full focal portfolio\"]) && datum[\"Share of full focal portfolio\"] > 0"
+        },
+        {
+          "type": "window",
+          "sort": {
+            "field": [
+              "Share of full focal portfolio",
+              "Label"
+            ],
+            "order": [
+              "descending",
+              "ascending"
+            ]
+          },
+          "ops": [
+            "row_number"
+          ],
+          "as": [
+            "rank"
+          ]
+        },
+        {
+          "type": "filter",
+          "expr": "datum.rank <= 8"
+        },
+        {
+          "type": "formula",
+          "as": "angle",
+          "expr": "(datum.rank-1)*2*PI/8 - PI/2"
+        },
+        {
+          "type": "formula",
+          "as": "x",
+          "expr": "width/2 + rx*cos(datum.angle)"
+        },
+        {
+          "type": "formula",
+          "as": "y",
+          "expr": "height/2 + ry*sin(datum.angle)"
+        }
+      ]
+    }
+  ],
+  "scales": [
+    {
+      "name": "lineWidth",
+      "type": "sqrt",
+      "domain": {
+        "data": "partners",
+        "field": "Share of full focal portfolio"
+      },
+      "range": [
+        1,
+        9
+      ],
+      "zero": true
+    }
+  ],
+  "marks": [
+    {
+      "type": "rule",
+      "from": {
+        "data": "partners"
+      },
+      "encode": {
+        "update": {
+          "x": {
+            "signal": "width/2"
+          },
+          "y": {
+            "signal": "height/2"
+          },
+          "x2": {
+            "field": "x"
+          },
+          "y2": {
+            "field": "y"
+          },
+          "stroke": {
+            "value": "#39C6B2"
+          },
+          "strokeOpacity": {
+            "value": 0.65
+          },
+          "strokeWidth": {
+            "scale": "lineWidth",
+            "field": "Share of full focal portfolio"
+          },
+          "tooltip": {
+            "signal": "{Partner:datum.Label, Share:format(datum[\"Share of full focal portfolio\"],\".2%\"), \"Value (USD B)\":format(datum[\"Recorded value (USD billions)\"],\",.2f\")}"
+          }
+        }
+      }
+    },
+    {
+      "type": "symbol",
+      "from": {
+        "data": "partners"
+      },
+      "encode": {
+        "update": {
+          "x": {
+            "field": "x"
+          },
+          "y": {
+            "field": "y"
+          },
+          "size": {
+            "value": 180
+          },
+          "fill": {
+            "value": "#7197B5"
+          },
+          "tooltip": {
+            "signal": "{Partner:datum.Label, Share:format(datum[\"Share of full focal portfolio\"],\".2%\"), \"Value (USD B)\":format(datum[\"Recorded value (USD billions)\"],\",.2f\")}"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "from": {
+        "data": "partners"
+      },
+      "encode": {
+        "update": {
+          "x": {
+            "field": "x"
+          },
+          "y": {
+            "field": "y"
+          },
+          "dy": {
+            "signal": "sin(datum.angle)>0.15 ? 13 : -10"
+          },
+          "align": {
+            "value": "center"
+          },
+          "fill": {
+            "value": "#F2F5F8"
+          },
+          "fontSize": {
+            "value": 12
+          },
+          "text": {
+            "signal": "replace(datum.Label, / \\[[^\\]]+\\]$/, \"\") + \" · \" + format(datum[\"Share of full focal portfolio\"],\".1%\")"
+          },
+          "limit": {
+            "value": 182
+          },
+          "tooltip": {
+            "signal": "{Partner:datum.Label, Share:format(datum[\"Share of full focal portfolio\"],\".2%\"), \"Value (USD B)\":format(datum[\"Recorded value (USD billions)\"],\",.2f\")}"
+          }
+        }
+      }
+    },
+    {
+      "type": "symbol",
+      "encode": {
+        "update": {
+          "x": {
+            "signal": "width/2"
+          },
+          "y": {
+            "signal": "height/2"
+          },
+          "size": {
+            "value": 2600
+          },
+          "fill": {
+            "value": "#E7BB73"
+          }
+        }
+      }
+    },
+    {
+      "type": "text",
+      "encode": {
+        "update": {
+          "x": {
+            "signal": "width/2"
+          },
+          "y": {
+            "signal": "height/2"
+          },
+          "align": {
+            "value": "center"
+          },
+          "baseline": {
+            "value": "middle"
+          },
+          "text": {
+            "signal": "length(data(\"partners\")) ? replace(split(data(\"partners\")[0][\"Explorer context\"], \" | \")[0], / \\[[^\\]]+\\]$/, \"\") : \"\""
+          },
+          "fill": {
+            "value": "#0B1728"
+          },
+          "fontWeight": {
+            "value": "bold"
+          },
+          "fontSize": {
+            "value": 11
+          },
+          "limit": {
+            "value": 72
+          }
+        }
+      }
+    }
+  ],
+  "autosize": {
+    "type": "fit",
+    "contains": "padding",
+    "resize": true
+  },
+  "signals": [
+    {
+      "name": "rx",
+      "update": "max(32, width/2-126)"
+    },
+    {
+      "name": "ry",
+      "update": "max(22, height/2-26)"
+    }
+  ]
+}

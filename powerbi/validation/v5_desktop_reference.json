@@ -1,0 +1,1630 @@
+{
+  "best_models": {
+    "Aggregate HHI|export|development_rolling|Equal entity": {
+      "best_models": [
+        "M1"
+      ],
+      "lowest_mae": 0.04314810642169173,
+      "B0": 0.04362913045885701,
+      "M3": 0.04379538757910098
+    },
+    "Aggregate HHI|export|development_rolling|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.006383556030221401,
+      "B0": 0.006383556030221401,
+      "M3": 0.011228679559396972
+    },
+    "Aggregate HHI|export|test_expanding|Equal entity": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.04767789657495513,
+      "B0": 0.04767789657495513,
+      "M3": 0.04809157314550091
+    },
+    "Aggregate HHI|export|test_expanding|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.006972646725285347,
+      "B0": 0.006972646725285347,
+      "M3": 0.013617291773634807
+    },
+    "Aggregate HHI|export|test_fixed|Equal entity": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.04767789657495513,
+      "B0": 0.04767789657495513,
+      "M3": 0.04809265780546503
+    },
+    "Aggregate HHI|export|test_fixed|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.006972646725285347,
+      "B0": 0.006972646725285347,
+      "M3": 0.014084223992254428
+    },
+    "Aggregate HHI|export|validation_fixed|Equal entity": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.03741183023323431,
+      "B0": 0.03741183023323431,
+      "M3": 0.03995939609323567
+    },
+    "Aggregate HHI|export|validation_fixed|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.005176400285483591,
+      "B0": 0.005176400285483591,
+      "M3": 0.009870854831305325
+    },
+    "Aggregate HHI|import|development_rolling|Equal entity": {
+      "best_models": [
+        "M2"
+      ],
+      "lowest_mae": 0.027893218110929402,
+      "B0": 0.02849066403794067,
+      "M3": 0.02825755347220832
+    },
+    "Aggregate HHI|import|development_rolling|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.004749582693168589,
+      "B0": 0.004749582693168589,
+      "M3": 0.007208012954657884
+    },
+    "Aggregate HHI|import|test_expanding|Equal entity": {
+      "best_models": [
+        "M3"
+      ],
+      "lowest_mae": 0.02437345340111365,
+      "B0": 0.025099303052238,
+      "M3": 0.02437345340111365
+    },
+    "Aggregate HHI|import|test_expanding|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.0057691074749719184,
+      "B0": 0.0057691074749719184,
+      "M3": 0.006937094453106851
+    },
+    "Aggregate HHI|import|test_fixed|Equal entity": {
+      "best_models": [
+        "M3"
+      ],
+      "lowest_mae": 0.024457220584476868,
+      "B0": 0.025099303052238,
+      "M3": 0.024457220584476868
+    },
+    "Aggregate HHI|import|test_fixed|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.0057691074749719184,
+      "B0": 0.0057691074749719184,
+      "M3": 0.0072432769087907595
+    },
+    "Aggregate HHI|import|validation_fixed|Equal entity": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.0221390522955345,
+      "B0": 0.0221390522955345,
+      "M3": 0.022913422628951706
+    },
+    "Aggregate HHI|import|validation_fixed|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.004993176688520529,
+      "B0": 0.004993176688520529,
+      "M3": 0.00756876603319853
+    },
+    "Product HHI|export|development_rolling|Equal entity": {
+      "best_models": [
+        "B4"
+      ],
+      "lowest_mae": 0.04248300772785924,
+      "B0": 0.04307434460376709,
+      "M3": 0.04288500321726313
+    },
+    "Product HHI|export|development_rolling|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.010233574935089923,
+      "B0": 0.010233574935089923,
+      "M3": 0.013269054772874036
+    },
+    "Product HHI|export|test_expanding|Equal entity": {
+      "best_models": [
+        "B4"
+      ],
+      "lowest_mae": 0.04514807330554886,
+      "B0": 0.04583975604706146,
+      "M3": 0.045317344505217586
+    },
+    "Product HHI|export|test_expanding|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.011549383420828646,
+      "B0": 0.011549383420828646,
+      "M3": 0.01465656461118316
+    },
+    "Product HHI|export|test_fixed|Equal entity": {
+      "best_models": [
+        "B4"
+      ],
+      "lowest_mae": 0.04502241684899939,
+      "B0": 0.04583975604706146,
+      "M3": 0.04526824018836308
+    },
+    "Product HHI|export|test_fixed|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.011549383420828646,
+      "B0": 0.011549383420828646,
+      "M3": 0.01477907924387343
+    },
+    "Product HHI|export|validation_fixed|Equal entity": {
+      "best_models": [
+        "B4"
+      ],
+      "lowest_mae": 0.03822645235476846,
+      "B0": 0.038466616772886736,
+      "M3": 0.03824677511151569
+    },
+    "Product HHI|export|validation_fixed|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.00927431285535783,
+      "B0": 0.00927431285535783,
+      "M3": 0.011770034856142433
+    },
+    "Product HHI|import|development_rolling|Equal entity": {
+      "best_models": [
+        "B4"
+      ],
+      "lowest_mae": 0.03288827048742516,
+      "B0": 0.03411963233797635,
+      "M3": 0.03301837732006073
+    },
+    "Product HHI|import|development_rolling|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.010185345144297963,
+      "B0": 0.010185345144297963,
+      "M3": 0.01159065250375817
+    },
+    "Product HHI|import|test_expanding|Equal entity": {
+      "best_models": [
+        "B4"
+      ],
+      "lowest_mae": 0.029461153545400187,
+      "B0": 0.02957358770149373,
+      "M3": 0.0296644570255043
+    },
+    "Product HHI|import|test_expanding|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.011278094987725829,
+      "B0": 0.011278094987725829,
+      "M3": 0.012744614022034372
+    },
+    "Product HHI|import|test_fixed|Equal entity": {
+      "best_models": [
+        "B4"
+      ],
+      "lowest_mae": 0.02955898793089125,
+      "B0": 0.02957358770149373,
+      "M3": 0.02989405866878852
+    },
+    "Product HHI|import|test_fixed|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.011278094987725829,
+      "B0": 0.011278094987725829,
+      "M3": 0.012786201476109047
+    },
+    "Product HHI|import|validation_fixed|Equal entity": {
+      "best_models": [
+        "M3"
+      ],
+      "lowest_mae": 0.028156748708048733,
+      "B0": 0.029190064670301698,
+      "M3": 0.028156748708048733
+    },
+    "Product HHI|import|validation_fixed|Origin value": {
+      "best_models": [
+        "B0"
+      ],
+      "lowest_mae": 0.009777052480953993,
+      "B0": 0.009777052480953993,
+      "M3": 0.010751528162397939
+    }
+  },
+  "featured_profiles": {
+    "1995|export|full": {
+      "entity_share": 0.1502347417840375,
+      "monetary_share": 0.770284374557852
+    },
+    "1995|export|persistent_code": {
+      "entity_share": 0.144927536231884,
+      "monetary_share": 0.7622084966274654
+    },
+    "1995|export|omit_largest_five": {
+      "entity_share": 0.1298076923076923,
+      "monetary_share": 0.6092974488996429
+    },
+    "1995|import|full": {
+      "entity_share": 0.1314553990610328,
+      "monetary_share": 0.7193971170940985
+    },
+    "1995|import|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "monetary_share": 0.7155056980513474
+    },
+    "1995|import|omit_largest_five": {
+      "entity_share": 0.110576923076923,
+      "monetary_share": 0.5258731963360777
+    },
+    "1996|export|full": {
+      "entity_share": 0.1549295774647887,
+      "monetary_share": 0.7577111447620756
+    },
+    "1996|export|persistent_code": {
+      "entity_share": 0.1497584541062801,
+      "monetary_share": 0.7498124791028886
+    },
+    "1996|export|omit_largest_five": {
+      "entity_share": 0.1346153846153846,
+      "monetary_share": 0.5979971312305133
+    },
+    "1996|import|full": {
+      "entity_share": 0.1261682242990654,
+      "monetary_share": 0.7249180550517464
+    },
+    "1996|import|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "monetary_share": 0.7206902119045564
+    },
+    "1996|import|omit_largest_five": {
+      "entity_share": 0.1052631578947368,
+      "monetary_share": 0.5404380094197913
+    },
+    "1997|export|full": {
+      "entity_share": 0.1408450704225352,
+      "monetary_share": 0.723847036399798
+    },
+    "1997|export|persistent_code": {
+      "entity_share": 0.1352657004830917,
+      "monetary_share": 0.7150545737958568
+    },
+    "1997|export|omit_largest_five": {
+      "entity_share": 0.1201923076923077,
+      "monetary_share": 0.5406199205835928
+    },
+    "1997|import|full": {
+      "entity_share": 0.107981220657277,
+      "monetary_share": 0.6292006534467984
+    },
+    "1997|import|persistent_code": {
+      "entity_share": 0.1014492753623188,
+      "monetary_share": 0.6211384602090418
+    },
+    "1997|import|omit_largest_five": {
+      "entity_share": 0.0865384615384615,
+      "monetary_share": 0.3875923960912247
+    },
+    "1998|export|full": {
+      "entity_share": 0.1314553990610328,
+      "monetary_share": 0.7046141026056775
+    },
+    "1998|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "monetary_share": 0.7236866919116169
+    },
+    "1998|export|omit_largest_five": {
+      "entity_share": 0.110576923076923,
+      "monetary_share": 0.5045797999059592
+    },
+    "1998|import|full": {
+      "entity_share": 0.1074766355140186,
+      "monetary_share": 0.6500959865498579
+    },
+    "1998|import|persistent_code": {
+      "entity_share": 0.1014492753623188,
+      "monetary_share": 0.6424714736850865
+    },
+    "1998|import|omit_largest_five": {
+      "entity_share": 0.0861244019138756,
+      "monetary_share": 0.4106095582485666
+    },
+    "1999|export|full": {
+      "entity_share": 0.1355140186915887,
+      "monetary_share": 0.7200437487154434
+    },
+    "1999|export|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "monetary_share": 0.7122306799223067
+    },
+    "1999|export|omit_largest_five": {
+      "entity_share": 0.1148325358851674,
+      "monetary_share": 0.5310842875932542
+    },
+    "1999|import|full": {
+      "entity_share": 0.1074766355140186,
+      "monetary_share": 0.6228360729847037
+    },
+    "1999|import|persistent_code": {
+      "entity_share": 0.1014492753623188,
+      "monetary_share": 0.6156710296549202
+    },
+    "1999|import|omit_largest_five": {
+      "entity_share": 0.0861244019138756,
+      "monetary_share": 0.3539207050983753
+    },
+    "2000|export|full": {
+      "entity_share": 0.1255605381165919,
+      "monetary_share": 0.6838006305171455
+    },
+    "2000|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "monetary_share": 0.676313360978711
+    },
+    "2000|export|omit_largest_five": {
+      "entity_share": 0.1055045871559633,
+      "monetary_share": 0.4807022136888304
+    },
+    "2000|import|full": {
+      "entity_share": 0.1171171171171171,
+      "monetary_share": 0.6454332546898601
+    },
+    "2000|import|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "monetary_share": 0.6397334482212808
+    },
+    "2000|import|omit_largest_five": {
+      "entity_share": 0.096774193548387,
+      "monetary_share": 0.3952549150077363
+    },
+    "2001|export|full": {
+      "entity_share": 0.1210762331838565,
+      "monetary_share": 0.6230941695847309
+    },
+    "2001|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "monetary_share": 0.6131129935507921
+    },
+    "2001|export|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "monetary_share": 0.3820330306730067
+    },
+    "2001|import|full": {
+      "entity_share": 0.1261261261261261,
+      "monetary_share": 0.6618209728698538
+    },
+    "2001|import|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "monetary_share": 0.6576212305829909
+    },
+    "2001|import|omit_largest_five": {
+      "entity_share": 0.1059907834101382,
+      "monetary_share": 0.428807217389055
+    },
+    "2002|export|full": {
+      "entity_share": 0.1210762331838565,
+      "monetary_share": 0.6496253697688134
+    },
+    "2002|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "monetary_share": 0.6404325339159259
+    },
+    "2002|export|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "monetary_share": 0.4261582620220382
+    },
+    "2002|import|full": {
+      "entity_share": 0.1171171171171171,
+      "monetary_share": 0.6431375091691832
+    },
+    "2002|import|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "monetary_share": 0.6366736058691751
+    },
+    "2002|import|omit_largest_five": {
+      "entity_share": 0.096774193548387,
+      "monetary_share": 0.4040319435541462
+    },
+    "2003|export|full": {
+      "entity_share": 0.1261261261261261,
+      "monetary_share": 0.6243128211209533
+    },
+    "2003|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "monetary_share": 0.6142740527735481
+    },
+    "2003|export|omit_largest_five": {
+      "entity_share": 0.1059907834101382,
+      "monetary_share": 0.3882468542532435
+    },
+    "2003|import|full": {
+      "entity_share": 0.1081081081081081,
+      "monetary_share": 0.6167911541871253
+    },
+    "2003|import|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "monetary_share": 0.6100390526165402
+    },
+    "2003|import|omit_largest_five": {
+      "entity_share": 0.0875576036866359,
+      "monetary_share": 0.3726096220457197
+    },
+    "2004|export|full": {
+      "entity_share": 0.1171171171171171,
+      "monetary_share": 0.6315529233130792
+    },
+    "2004|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "monetary_share": 0.6218168071862479
+    },
+    "2004|export|omit_largest_five": {
+      "entity_share": 0.096774193548387,
+      "monetary_share": 0.4046945326120699
+    },
+    "2004|import|full": {
+      "entity_share": 0.1261261261261261,
+      "monetary_share": 0.6895461270548849
+    },
+    "2004|import|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "monetary_share": 0.6855807781115937
+    },
+    "2004|import|omit_largest_five": {
+      "entity_share": 0.1059907834101382,
+      "monetary_share": 0.4975609615518982
+    },
+    "2005|export|full": {
+      "entity_share": 0.1036036036036036,
+      "monetary_share": 0.5991060334748017
+    },
+    "2005|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "monetary_share": 0.6141611678053734
+    },
+    "2005|export|omit_largest_five": {
+      "entity_share": 0.0829493087557603,
+      "monetary_share": 0.3605574365113445
+    },
+    "2005|import|full": {
+      "entity_share": 0.1216216216216216,
+      "monetary_share": 0.6576332529016352
+    },
+    "2005|import|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "monetary_share": 0.6519229851643398
+    },
+    "2005|import|omit_largest_five": {
+      "entity_share": 0.1013824884792626,
+      "monetary_share": 0.4474616526925198
+    },
+    "2006|export|full": {
+      "entity_share": 0.1076233183856502,
+      "monetary_share": 0.592045868228469
+    },
+    "2006|export|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "monetary_share": 0.606590860470605
+    },
+    "2006|export|omit_largest_five": {
+      "entity_share": 0.0871559633027522,
+      "monetary_share": 0.3511745280382835
+    },
+    "2006|import|full": {
+      "entity_share": 0.1031390134529148,
+      "monetary_share": 0.6338126836730928
+    },
+    "2006|import|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "monetary_share": 0.6298263183405912
+    },
+    "2006|import|omit_largest_five": {
+      "entity_share": 0.0825688073394495,
+      "monetary_share": 0.4150032929524897
+    },
+    "2007|export|full": {
+      "entity_share": 0.1076233183856502,
+      "monetary_share": 0.5815929372522011
+    },
+    "2007|export|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "monetary_share": 0.5956266524665907
+    },
+    "2007|export|omit_largest_five": {
+      "entity_share": 0.0871559633027522,
+      "monetary_share": 0.3349656195799702
+    },
+    "2007|import|full": {
+      "entity_share": 0.1210762331838565,
+      "monetary_share": 0.6684507357272168
+    },
+    "2007|import|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "monetary_share": 0.66606116151996
+    },
+    "2007|import|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "monetary_share": 0.4833515261372791
+    },
+    "2008|export|full": {
+      "entity_share": 0.1031390134529148,
+      "monetary_share": 0.5648189220046556
+    },
+    "2008|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "monetary_share": 0.5774561146206554
+    },
+    "2008|export|omit_largest_five": {
+      "entity_share": 0.0825688073394495,
+      "monetary_share": 0.3202771273328423
+    },
+    "2008|import|full": {
+      "entity_share": 0.1255605381165919,
+      "monetary_share": 0.6331600363736306
+    },
+    "2008|import|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "monetary_share": 0.6302539413703792
+    },
+    "2008|import|omit_largest_five": {
+      "entity_share": 0.1055045871559633,
+      "monetary_share": 0.4392468622596836
+    },
+    "2009|export|full": {
+      "entity_share": 0.1210762331838565,
+      "monetary_share": 0.6562025688852454
+    },
+    "2009|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "monetary_share": 0.6718321176185253
+    },
+    "2009|export|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "monetary_share": 0.4518301220514624
+    },
+    "2009|import|full": {
+      "entity_share": 0.1345291479820627,
+      "monetary_share": 0.6780088739484282
+    },
+    "2009|import|persistent_code": {
+      "entity_share": 0.1400966183574879,
+      "monetary_share": 0.6763907314754651
+    },
+    "2009|import|omit_largest_five": {
+      "entity_share": 0.1146788990825688,
+      "monetary_share": 0.5050887889940857
+    },
+    "2010|export|full": {
+      "entity_share": 0.1210762331838565,
+      "monetary_share": 0.6138264684019294
+    },
+    "2010|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "monetary_share": 0.6259783003079916
+    },
+    "2010|export|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "monetary_share": 0.3853828042042988
+    },
+    "2010|import|full": {
+      "entity_share": 0.1300448430493273,
+      "monetary_share": 0.6504213103823854
+    },
+    "2010|import|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "monetary_share": 0.644549764510095
+    },
+    "2010|import|omit_largest_five": {
+      "entity_share": 0.110091743119266,
+      "monetary_share": 0.4577059085975704
+    },
+    "2011|export|full": {
+      "entity_share": 0.1111111111111111,
+      "monetary_share": 0.5957337804778788
+    },
+    "2011|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "monetary_share": 0.60753335436959
+    },
+    "2011|export|omit_largest_five": {
+      "entity_share": 0.0909090909090909,
+      "monetary_share": 0.3703412268144554
+    },
+    "2011|import|full": {
+      "entity_share": 0.12,
+      "monetary_share": 0.6439089092011021
+    },
+    "2011|import|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "monetary_share": 0.6365163188470537
+    },
+    "2011|import|omit_largest_five": {
+      "entity_share": 0.1,
+      "monetary_share": 0.4482301576869715
+    },
+    "2012|export|full": {
+      "entity_share": 0.1106194690265486,
+      "monetary_share": 0.6222477861996799
+    },
+    "2012|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "monetary_share": 0.6335489597716144
+    },
+    "2012|export|omit_largest_five": {
+      "entity_share": 0.090497737556561,
+      "monetary_share": 0.4100512471781355
+    },
+    "2012|import|full": {
+      "entity_share": 0.1327433628318584,
+      "monetary_share": 0.7068005663502782
+    },
+    "2012|import|persistent_code": {
+      "entity_share": 0.1352657004830917,
+      "monetary_share": 0.7028137098563874
+    },
+    "2012|import|omit_largest_five": {
+      "entity_share": 0.1131221719457013,
+      "monetary_share": 0.548694888714158
+    },
+    "2013|export|full": {
+      "entity_share": 0.105726872246696,
+      "monetary_share": 0.59535078039089
+    },
+    "2013|export|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "monetary_share": 0.606459917843075
+    },
+    "2013|export|omit_largest_five": {
+      "entity_share": 0.0855855855855855,
+      "monetary_share": 0.3699247009940304
+    },
+    "2013|import|full": {
+      "entity_share": 0.13215859030837,
+      "monetary_share": 0.6828196317231678
+    },
+    "2013|import|persistent_code": {
+      "entity_share": 0.1352657004830917,
+      "monetary_share": 0.6781053506302301
+    },
+    "2013|import|omit_largest_five": {
+      "entity_share": 0.1126126126126126,
+      "monetary_share": 0.5112720449651594
+    },
+    "2014|export|full": {
+      "entity_share": 0.1150442477876106,
+      "monetary_share": 0.5827956951629524
+    },
+    "2014|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "monetary_share": 0.5936128758354349
+    },
+    "2014|export|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "monetary_share": 0.3428789986932767
+    },
+    "2014|import|full": {
+      "entity_share": 0.1327433628318584,
+      "monetary_share": 0.6646210478188953
+    },
+    "2014|import|persistent_code": {
+      "entity_share": 0.1400966183574879,
+      "monetary_share": 0.6654162496322764
+    },
+    "2014|import|omit_largest_five": {
+      "entity_share": 0.1131221719457013,
+      "monetary_share": 0.479570342799565
+    },
+    "2015|export|full": {
+      "entity_share": 0.1238938053097345,
+      "monetary_share": 0.5909987971453887
+    },
+    "2015|export|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "monetary_share": 0.6083954426010018
+    },
+    "2015|export|omit_largest_five": {
+      "entity_share": 0.1085972850678733,
+      "monetary_share": 0.3848825423380071
+    },
+    "2015|import|full": {
+      "entity_share": 0.1150442477876106,
+      "monetary_share": 0.626557782183912
+    },
+    "2015|import|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "monetary_share": 0.6264950454969491
+    },
+    "2015|import|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "monetary_share": 0.4174584059417717
+    },
+    "2016|export|full": {
+      "entity_share": 0.1150442477876106,
+      "monetary_share": 0.5767331747066866
+    },
+    "2016|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "monetary_share": 0.5866902532156363
+    },
+    "2016|export|omit_largest_five": {
+      "entity_share": 0.0995475113122171,
+      "monetary_share": 0.3599025226187182
+    },
+    "2016|import|full": {
+      "entity_share": 0.1194690265486725,
+      "monetary_share": 0.5949311854196133
+    },
+    "2016|import|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "monetary_share": 0.5931312093032743
+    },
+    "2016|import|omit_largest_five": {
+      "entity_share": 0.1040723981900452,
+      "monetary_share": 0.4260239825845016
+    },
+    "2017|export|full": {
+      "entity_share": 0.1017699115044247,
+      "monetary_share": 0.5474102260977964
+    },
+    "2017|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "monetary_share": 0.5566237461518103
+    },
+    "2017|export|omit_largest_five": {
+      "entity_share": 0.085972850678733,
+      "monetary_share": 0.3242460161877307
+    },
+    "2017|import|full": {
+      "entity_share": 0.1106194690265486,
+      "monetary_share": 0.5770034201309316
+    },
+    "2017|import|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "monetary_share": 0.5697202264454175
+    },
+    "2017|import|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "monetary_share": 0.3979803103572046
+    },
+    "2018|export|full": {
+      "entity_share": 0.1017699115044247,
+      "monetary_share": 0.5362361841571246
+    },
+    "2018|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "monetary_share": 0.5452165445932585
+    },
+    "2018|export|omit_largest_five": {
+      "entity_share": 0.085972850678733,
+      "monetary_share": 0.31003553559349
+    },
+    "2018|import|full": {
+      "entity_share": 0.1061946902654867,
+      "monetary_share": 0.5491142662346455
+    },
+    "2018|import|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "monetary_share": 0.5459555962229051
+    },
+    "2018|import|omit_largest_five": {
+      "entity_share": 0.085972850678733,
+      "monetary_share": 0.2972663493678405
+    },
+    "2019|export|full": {
+      "entity_share": 0.1017699115044247,
+      "monetary_share": 0.5405922663993838
+    },
+    "2019|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "monetary_share": 0.5496061013200472
+    },
+    "2019|export|omit_largest_five": {
+      "entity_share": 0.085972850678733,
+      "monetary_share": 0.3167054652343399
+    },
+    "2019|import|full": {
+      "entity_share": 0.0929203539823008,
+      "monetary_share": 0.5837893461143334
+    },
+    "2019|import|persistent_code": {
+      "entity_share": 0.0966183574879227,
+      "monetary_share": 0.5816920435048359
+    },
+    "2019|import|omit_largest_five": {
+      "entity_share": 0.0723981900452488,
+      "monetary_share": 0.3498412266095072
+    },
+    "2020|export|full": {
+      "entity_share": 0.1194690265486725,
+      "monetary_share": 0.5508188290387395
+    },
+    "2020|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "monetary_share": 0.5602975969979784
+    },
+    "2020|export|omit_largest_five": {
+      "entity_share": 0.1040723981900452,
+      "monetary_share": 0.325638916145223
+    },
+    "2020|import|full": {
+      "entity_share": 0.1017699115044247,
+      "monetary_share": 0.603339820940868
+    },
+    "2020|import|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "monetary_share": 0.6014751382439547
+    },
+    "2020|import|omit_largest_five": {
+      "entity_share": 0.0814479638009049,
+      "monetary_share": 0.3718215947906197
+    },
+    "2021|export|full": {
+      "entity_share": 0.1150442477876106,
+      "monetary_share": 0.5818560677048674
+    },
+    "2021|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "monetary_share": 0.5721680375909975
+    },
+    "2021|export|omit_largest_five": {
+      "entity_share": 0.0995475113122171,
+      "monetary_share": 0.3857960338640735
+    },
+    "2021|import|full": {
+      "entity_share": 0.0929203539823008,
+      "monetary_share": 0.542251634703834
+    },
+    "2021|import|persistent_code": {
+      "entity_share": 0.0966183574879227,
+      "monetary_share": 0.5385335661981053
+    },
+    "2021|import|omit_largest_five": {
+      "entity_share": 0.0769230769230769,
+      "monetary_share": 0.3348867935562876
+    },
+    "2022|export|full": {
+      "entity_share": 0.1194690265486725,
+      "monetary_share": 0.5690659119287974
+    },
+    "2022|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "monetary_share": 0.5591920186646756
+    },
+    "2022|export|omit_largest_five": {
+      "entity_share": 0.1040723981900452,
+      "monetary_share": 0.3763906666626689
+    },
+    "2022|import|full": {
+      "entity_share": 0.1061946902654867,
+      "monetary_share": 0.5718463939133231
+    },
+    "2022|import|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "monetary_share": 0.5689232540519658
+    },
+    "2022|import|omit_largest_five": {
+      "entity_share": 0.090497737556561,
+      "monetary_share": 0.3879868155945241
+    },
+    "2023|export|full": {
+      "entity_share": 0.1106194690265486,
+      "monetary_share": 0.5410519979885897
+    },
+    "2023|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "monetary_share": 0.5497818338151756
+    },
+    "2023|export|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "monetary_share": 0.3252705514728457
+    },
+    "2023|import|full": {
+      "entity_share": 0.1061946902654867,
+      "monetary_share": 0.5975293861222623
+    },
+    "2023|import|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "monetary_share": 0.5906596983377612
+    },
+    "2023|import|omit_largest_five": {
+      "entity_share": 0.090497737556561,
+      "monetary_share": 0.4277681031484243
+    },
+    "2024|export|full": {
+      "entity_share": 0.1106194690265486,
+      "monetary_share": 0.6043020563132411
+    },
+    "2024|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "monetary_share": 0.6210560634218729
+    },
+    "2024|export|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "monetary_share": 0.4236707149138779
+    },
+    "2024|import|full": {
+      "entity_share": 0.0929203539823008,
+      "monetary_share": 0.5673402598660302
+    },
+    "2024|import|persistent_code": {
+      "entity_share": 0.1014492753623188,
+      "monetary_share": 0.5823981600438134
+    },
+    "2024|import|omit_largest_five": {
+      "entity_share": 0.0723981900452488,
+      "monetary_share": 0.3283086499236848
+    }
+  },
+  "drillthrough": {
+    "entity|2024|export|full|156": {
+      "Native": 3590798467.941,
+      "Aggregate": 0.0389549419939319,
+      "Product": 0.1022750847258648,
+      "Gap": 0.0633201427319329,
+      "Partners": 208.0,
+      "Effective": 25.67068384175164
+    },
+    "entity|2019|import|full|276": {
+      "Native": 1145122292.589,
+      "Aggregate": 0.0435354068049543,
+      "Product": 0.1961324849772734,
+      "Gap": 0.1525970781723191,
+      "Partners": 222.0,
+      "Effective": 22.969809481284106
+    },
+    "entity|2024|export|full|842": {
+      "Native": 1862230918.775,
+      "Aggregate": 0.0560387493618068,
+      "Product": 0.1660967840242651,
+      "Gap": 0.1100580346624582,
+      "Partners": 220.0,
+      "Effective": 17.844795099612803
+    },
+    "product|2024|270900": {
+      "Native": 1308313206.838,
+      "Majority": 316255302.645,
+      "Share": 0.2417275167689718,
+      "Relationships": 1267.0
+    },
+    "product|2019|270900": {
+      "Native": 1075848293.844,
+      "Majority": 223484801.515,
+      "Share": 0.2077289175377041,
+      "Relationships": 1540.0
+    },
+    "product|2024|852520": {
+      "Native": 627787343.481,
+      "Majority": 239565441.927,
+      "Share": 0.3816028539196736,
+      "Relationships": 12069.0
+    },
+    "bilateral|2024|export|156|842": {
+      "value_USD_B": 448.760922777,
+      "full_focal_share": 0.12497524625332816,
+      "pairs": 1,
+      "observed_years": 30,
+      "peak_year": 2022,
+      "peak_USD_B": 563.2578840590002
+    },
+    "bilateral|2019|import|276|156": {
+      "value_USD_B": 116.862218318,
+      "full_focal_share": 0.10205217300746712,
+      "pairs": 1,
+      "observed_years": 30,
+      "peak_year": 2022,
+      "peak_USD_B": 181.96945915
+    }
+  },
+  "prediction_dispositions": {
+    "NOT_SUPPORTED": 109,
+    "TEMPORALLY_SENSITIVE": 29,
+    "LIMITED_IMPROVEMENT": 27,
+    "INCONCLUSIVE": 27
+  },
+  "decomposition": {
+    "1996|export": {
+      "full_change": -0.0032732097150915,
+      "component_sum": -0.0032732097150915004,
+      "components": {
+        "Within-outcome change": -0.0062301690011455,
+        "Monetary reweighting": 0.002956959286054,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "1996|import": {
+      "full_change": -0.0045213530255751,
+      "component_sum": -0.004521353025574996,
+      "components": {
+        "Within-outcome change": -0.0070936777243802,
+        "Monetary reweighting": 0.0025722969623564,
+        "Earlier bridge": 0.0,
+        "Later bridge": 2.7736448804382974e-08
+      }
+    },
+    "1997|export": {
+      "full_change": 0.0003094466891542,
+      "component_sum": 0.00030944668915419997,
+      "components": {
+        "Within-outcome change": -0.0027038712634722,
+        "Monetary reweighting": 0.0030133179526264,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "1997|import": {
+      "full_change": -0.0010599871393844,
+      "component_sum": -0.0010599871393845049,
+      "components": {
+        "Within-outcome change": -0.004687466320465,
+        "Monetary reweighting": 0.0036275069175293,
+        "Earlier bridge": -2.7736448804382974e-08,
+        "Later bridge": 0.0
+      }
+    },
+    "1998|export": {
+      "full_change": 0.0022208636499225,
+      "component_sum": 0.002220863649922466,
+      "components": {
+        "Within-outcome change": 0.0022900881049279,
+        "Monetary reweighting": -6.922445500543405e-05,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "1998|import": {
+      "full_change": -0.0032628309877029,
+      "component_sum": -0.0032628309877028804,
+      "components": {
+        "Within-outcome change": -0.0028725018362504,
+        "Monetary reweighting": -0.0003903324267806,
+        "Earlier bridge": 0.0,
+        "Later bridge": 3.275328119833886e-09
+      }
+    },
+    "1999|export": {
+      "full_change": 0.0061323823535223,
+      "component_sum": 0.0061323823535222,
+      "components": {
+        "Within-outcome change": 0.0030850817997636,
+        "Monetary reweighting": 0.0031521655243182,
+        "Earlier bridge": 0.0008900056578378,
+        "Later bridge": -0.0009948706283974
+      }
+    },
+    "1999|import": {
+      "full_change": -0.0031223186418862,
+      "component_sum": -0.0031223186418860996,
+      "components": {
+        "Within-outcome change": -0.0028654460798549,
+        "Monetary reweighting": -0.000462804311013,
+        "Earlier bridge": 0.000816785934923,
+        "Later bridge": -0.0006108541859412
+      }
+    },
+    "2000|export": {
+      "full_change": 0.0009998422881242,
+      "component_sum": 0.0009998422881242002,
+      "components": {
+        "Within-outcome change": -0.0043750284583506,
+        "Monetary reweighting": 0.0051611146313963,
+        "Earlier bridge": -0.0002486385778932,
+        "Later bridge": 0.0004623946929717
+      }
+    },
+    "2000|import": {
+      "full_change": -0.0048546393495573,
+      "component_sum": -0.004854639349557467,
+      "components": {
+        "Within-outcome change": -0.0075751541589885,
+        "Monetary reweighting": 0.0022434889066388,
+        "Earlier bridge": -2.710078606926736e-05,
+        "Later bridge": 0.0005041266888615
+      }
+    },
+    "2001|export": {
+      "full_change": -0.0024418367668576,
+      "component_sum": -0.0024418367668575,
+      "components": {
+        "Within-outcome change": -0.0014116026658856,
+        "Monetary reweighting": -0.0010302341009719,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2001|import": {
+      "full_change": -0.0014955047753805,
+      "component_sum": -0.0014955047753805002,
+      "components": {
+        "Within-outcome change": -0.0018075733002119,
+        "Monetary reweighting": 0.0003120685248314,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2002|export": {
+      "full_change": 0.0003378752066827,
+      "component_sum": 0.00033787520668260014,
+      "components": {
+        "Within-outcome change": 0.001455725906313,
+        "Monetary reweighting": -0.0011178506996304,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2002|import": {
+      "full_change": -0.0040540609925709,
+      "component_sum": -0.0040540609925708,
+      "components": {
+        "Within-outcome change": -0.0036325578802287,
+        "Monetary reweighting": -0.0004215031123421,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2003|export": {
+      "full_change": -0.0055726934257082,
+      "component_sum": -0.005572693425708091,
+      "components": {
+        "Within-outcome change": -0.0031848499604086,
+        "Monetary reweighting": -0.002387843013402,
+        "Earlier bridge": -4.5189749164897803e-10,
+        "Later bridge": 0.0
+      }
+    },
+    "2003|import": {
+      "full_change": -0.0040780194369382,
+      "component_sum": -0.0040780194369381,
+      "components": {
+        "Within-outcome change": -0.0024204994905714,
+        "Monetary reweighting": -0.0016575199463667,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2004|export": {
+      "full_change": -0.0060745523428965,
+      "component_sum": -0.0060745523428965,
+      "components": {
+        "Within-outcome change": -0.0053705880005982,
+        "Monetary reweighting": -0.0007039643422983,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2004|import": {
+      "full_change": -0.0035141369733899,
+      "component_sum": -0.0035141369733899,
+      "components": {
+        "Within-outcome change": -0.0029887504941271,
+        "Monetary reweighting": -0.0005253864792628,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2005|export": {
+      "full_change": -0.0025811909607132,
+      "component_sum": -0.0025811909607133003,
+      "components": {
+        "Within-outcome change": -0.0038679457172668,
+        "Monetary reweighting": 0.0012867547565535,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2005|import": {
+      "full_change": -0.0005908045804312,
+      "component_sum": -0.0005908045804313001,
+      "components": {
+        "Within-outcome change": -0.00152546190462,
+        "Monetary reweighting": 0.0009346573241887,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2006|export": {
+      "full_change": -0.0053864139944657,
+      "component_sum": -0.0053864139944656145,
+      "components": {
+        "Within-outcome change": -0.0046836477668455,
+        "Monetary reweighting": -0.0007148396368073,
+        "Earlier bridge": -6.698680345385011e-05,
+        "Later bridge": 7.906021264103556e-05
+      }
+    },
+    "2006|import": {
+      "full_change": -0.0026571428000025,
+      "component_sum": -0.0026571428000025372,
+      "components": {
+        "Within-outcome change": -0.0028128859903436,
+        "Monetary reweighting": 6.74218443507521e-05,
+        "Earlier bridge": -2.6643946185289646e-05,
+        "Later bridge": 0.0001149652921756
+      }
+    },
+    "2007|export": {
+      "full_change": -0.0048240128701282,
+      "component_sum": -0.0048240128701282,
+      "components": {
+        "Within-outcome change": -0.0031199522657348,
+        "Monetary reweighting": -0.0017040606043934,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2007|import": {
+      "full_change": 0.0019171708800941,
+      "component_sum": 0.0019171708800941,
+      "components": {
+        "Within-outcome change": 0.0016571484594683,
+        "Monetary reweighting": 0.0002600224206258,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2008|export": {
+      "full_change": -0.0077563936478921,
+      "component_sum": -0.007756393647892041,
+      "components": {
+        "Within-outcome change": -0.0078268171644112,
+        "Monetary reweighting": 7.042351651915949e-05,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2008|import": {
+      "full_change": 0.0011652156162194,
+      "component_sum": 0.0011652156162194,
+      "components": {
+        "Within-outcome change": -0.0003412231151235,
+        "Monetary reweighting": 0.0015064387313429,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2009|export": {
+      "full_change": 0.0027160331664607,
+      "component_sum": 0.0027160331664607003,
+      "components": {
+        "Within-outcome change": 0.0042093169733495,
+        "Monetary reweighting": -0.0014932838068888,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2009|import": {
+      "full_change": 0.006151236405512,
+      "component_sum": 0.0061512364055119,
+      "components": {
+        "Within-outcome change": 0.0054566862571509,
+        "Monetary reweighting": 0.000694550148361,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2010|export": {
+      "full_change": 0.0021815363502585,
+      "component_sum": 0.0021815363502584954,
+      "components": {
+        "Within-outcome change": 6.701497448159536e-05,
+        "Monetary reweighting": 0.0021145213757769,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2010|import": {
+      "full_change": 0.002925409333519,
+      "component_sum": 0.002925409333519,
+      "components": {
+        "Within-outcome change": 0.0022970146147664,
+        "Monetary reweighting": 0.0006283947187526,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2011|export": {
+      "full_change": 0.0006110960344881,
+      "component_sum": 0.0006110960344881548,
+      "components": {
+        "Within-outcome change": -0.0003983822625961,
+        "Monetary reweighting": 0.0009904881442942,
+        "Earlier bridge": -1.14107884275072e-05,
+        "Later bridge": 3.040094121756209e-05
+      }
+    },
+    "2011|import": {
+      "full_change": 0.0002717001241556,
+      "component_sum": 0.00027170012415556706,
+      "components": {
+        "Within-outcome change": 0.0001435241789661,
+        "Monetary reweighting": 0.0001043367594166,
+        "Earlier bridge": -2.9775533508469287e-05,
+        "Later bridge": 5.361471928133632e-05
+      }
+    },
+    "2012|export": {
+      "full_change": 0.0009812644241675,
+      "component_sum": 0.0009812644241674001,
+      "components": {
+        "Within-outcome change": 0.0003966042625816,
+        "Monetary reweighting": 0.0006470529426481,
+        "Earlier bridge": -0.0002755657532421,
+        "Later bridge": 0.0002131729721798
+      }
+    },
+    "2012|import": {
+      "full_change": 0.0012456202799471,
+      "component_sum": 0.0012456202799471614,
+      "components": {
+        "Within-outcome change": -0.0003375114585341,
+        "Monetary reweighting": 0.0016086520380488,
+        "Earlier bridge": -9.002450247819203e-05,
+        "Later bridge": 6.450420291065351e-05
+      }
+    },
+    "2013|export": {
+      "full_change": 0.0008959560120835,
+      "component_sum": 0.0008959560120833924,
+      "components": {
+        "Within-outcome change": 0.0002986284342963,
+        "Monetary reweighting": 0.0005971703692622,
+        "Earlier bridge": 0.0,
+        "Later bridge": 1.572085248924271e-07
+      }
+    },
+    "2013|import": {
+      "full_change": -0.0009913514223922,
+      "component_sum": -0.0009913514223922524,
+      "components": {
+        "Within-outcome change": -0.0017083042635167,
+        "Monetary reweighting": 0.0007142060980957,
+        "Earlier bridge": 0.0,
+        "Later bridge": 2.746743028747556e-06
+      }
+    },
+    "2014|export": {
+      "full_change": -0.0003294603954243,
+      "component_sum": -0.0003294603954242982,
+      "components": {
+        "Within-outcome change": -0.0001563669691819,
+        "Monetary reweighting": -0.0001724333455136,
+        "Earlier bridge": -6.600807287981958e-07,
+        "Later bridge": 0.0
+      }
+    },
+    "2014|import": {
+      "full_change": 0.0008895113249823,
+      "component_sum": 0.0008895113249824357,
+      "components": {
+        "Within-outcome change": 0.0013187612378303,
+        "Monetary reweighting": -0.0004167844354827,
+        "Earlier bridge": -1.2465477365164457e-05,
+        "Later bridge": 0.0
+      }
+    },
+    "2015|export": {
+      "full_change": -0.0024737271882784,
+      "component_sum": -0.0024737271882783003,
+      "components": {
+        "Within-outcome change": -0.0011535936020625,
+        "Monetary reweighting": -0.0013201335862158,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2015|import": {
+      "full_change": 0.0017975413443024,
+      "component_sum": 0.001797541344302421,
+      "components": {
+        "Within-outcome change": 9.504662287232088e-05,
+        "Monetary reweighting": 0.0017024947214301,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2016|export": {
+      "full_change": -0.0014064700081984,
+      "component_sum": -0.0014064700081984,
+      "components": {
+        "Within-outcome change": -0.0008657780802476,
+        "Monetary reweighting": -0.0005406919279508,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2016|import": {
+      "full_change": -0.0056677749330935,
+      "component_sum": -0.0056677749330935,
+      "components": {
+        "Within-outcome change": -0.0039616879339857,
+        "Monetary reweighting": -0.0017060869991078,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2017|export": {
+      "full_change": 0.0004354001273967,
+      "component_sum": 0.0004354001273967,
+      "components": {
+        "Within-outcome change": -0.000555770115215,
+        "Monetary reweighting": 0.0009911702426117,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2017|import": {
+      "full_change": 0.0014692173107006,
+      "component_sum": 0.0014692173107007,
+      "components": {
+        "Within-outcome change": 0.0017894696277724,
+        "Monetary reweighting": -0.0003202523170717,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2018|export": {
+      "full_change": -0.0036756261484061,
+      "component_sum": -0.003675626148406,
+      "components": {
+        "Within-outcome change": -0.003551240883504,
+        "Monetary reweighting": -0.000124385264902,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2018|import": {
+      "full_change": -0.0046760502240243,
+      "component_sum": -0.0046760502240243,
+      "components": {
+        "Within-outcome change": -0.0043798018399568,
+        "Monetary reweighting": -0.0002962483840675,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2019|export": {
+      "full_change": 0.0014881544065427,
+      "component_sum": 0.0014881544065426,
+      "components": {
+        "Within-outcome change": 0.0002078380608154,
+        "Monetary reweighting": 0.0012803163457272,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2019|import": {
+      "full_change": -0.0026331095267274,
+      "component_sum": -0.002633109526727228,
+      "components": {
+        "Within-outcome change": -0.0025955470084983,
+        "Monetary reweighting": -3.756251822892829e-05,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2020|export": {
+      "full_change": 0.0057010421855177,
+      "component_sum": 0.0057010421855178,
+      "components": {
+        "Within-outcome change": 0.0074564469298505,
+        "Monetary reweighting": -0.0017554047443327,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2020|import": {
+      "full_change": 0.0029697031413841,
+      "component_sum": 0.0029697031413842,
+      "components": {
+        "Within-outcome change": 0.0045407802933314,
+        "Monetary reweighting": -0.0015710771519472,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2021|export": {
+      "full_change": -0.0009335256782184,
+      "component_sum": -0.0009335256782184,
+      "components": {
+        "Within-outcome change": -0.0018372358547237,
+        "Monetary reweighting": 0.0009037101765053,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2021|import": {
+      "full_change": 0.0027822979157165,
+      "component_sum": 0.002782297915716412,
+      "components": {
+        "Within-outcome change": 0.0027628324487488,
+        "Monetary reweighting": 1.9465466967612125e-05,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2022|export": {
+      "full_change": 0.0001852887596082,
+      "component_sum": 0.0001852887596082999,
+      "components": {
+        "Within-outcome change": -0.003121130687383,
+        "Monetary reweighting": 0.0033064194469913,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2022|import": {
+      "full_change": -0.0025446611141333,
+      "component_sum": -0.0025446611141332,
+      "components": {
+        "Within-outcome change": -0.0024433077706944,
+        "Monetary reweighting": -0.0001013533434388,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2023|export": {
+      "full_change": -0.0014989382284152,
+      "component_sum": -0.0014989382284151089,
+      "components": {
+        "Within-outcome change": -0.0014168070288856,
+        "Monetary reweighting": -8.213119952950883e-05,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2023|import": {
+      "full_change": -0.0014486692164554,
+      "component_sum": -0.0014486692164554,
+      "components": {
+        "Within-outcome change": -0.0016620301064376,
+        "Monetary reweighting": 0.0002133608899822,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2024|export": {
+      "full_change": 0.0014419309627081,
+      "component_sum": 0.0014419309627082002,
+      "components": {
+        "Within-outcome change": 0.0024814488133619,
+        "Monetary reweighting": -0.0010395178506537,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    },
+    "2024|import": {
+      "full_change": 0.001011551020383,
+      "component_sum": 0.0010115510203831,
+      "components": {
+        "Within-outcome change": 0.0011545010818866,
+        "Monetary reweighting": -0.0001429500615035,
+        "Earlier bridge": 0.0,
+        "Later bridge": 0.0
+      }
+    }
+  }
+}

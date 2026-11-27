@@ -1,0 +1,28 @@
+settings:
+  reserve_bytes: 1073741824
+  max_api_bytes: 16777216
+  max_pages: 100
+sources:
+  baci_hs92:
+    kind: zip
+    provider: CEPII
+    version: '202601'
+    url: https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_HS92_V202601.zip
+    documentation: https://www.international-economics.eu/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37
+    license: Etalab-2.0; verify applicable release terms before redistribution
+    filename: BACI_HS92_V202601.zip
+    members:
+      BACI_HS92_Y2024_V202601.csv: [t, i, j, k, v, q]
+      country_codes_V202601.csv: [country_code, country_name]
+      product_codes_HS92_V202601.csv: [code, description]
+  world_bank:
+    kind: wdi
+    provider: World Bank
+    version: live-snapshot
+    url: https://api.worldbank.org/v2
+    documentation: https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api
+    license: World Bank terms; indicator-specific exceptions may apply
+    years: [2010, 2024]
+    indicators: [NY.GDP.MKTP.CD, NY.GDP.MKTP.KD, NY.GDP.MKTP.KD.ZG, NY.GDP.PCAP.CD, SP.POP.TOTL, FP.CPI.TOTL.ZG, PA.NUS.FCRF, FI.RES.TOTL.CD, DT.DOD.DECT.CD, NV.IND.MANF.CD, NV.AGR.TOTL.CD, NE.EXP.GNFS.CD, NE.IMP.GNFS.CD, NE.GDI.TOTL.ZS, BN.CAB.XOKA.GD.ZS]
+profiles:
+  foundation: [world_bank, baci_hs92]

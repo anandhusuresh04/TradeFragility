@@ -1,0 +1,128 @@
+table Decomposition
+	lineageTag: a59e8e8e-08e4-557f-81e3-cb24368423e9
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Full HHI change' = VAR RoleSel = LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo]) && NOT ISBLANK(RoleSel),CALCULATE(SELECTEDVALUE(Decomposition[FullChange]),Decomposition[Role]=RoleSel))
+		displayFolder: Decomposition research
+		formatString: 0.0000
+		lineageTag: 90a480ae-3047-591c-a35a-aec3b2d41682
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Shared HHI change' = VAR RoleSel = LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo]) && NOT ISBLANK(RoleSel),CALCULATE(SELECTEDVALUE(Decomposition[SharedChange]),Decomposition[Role]=RoleSel))
+		displayFolder: Decomposition research
+		formatString: 0.0000
+		lineageTag: 8737f821-d337-587d-9ec7-d3aaab03af31
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Within outcome change' = VAR RoleSel = LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo]) && NOT ISBLANK(RoleSel),CALCULATE(SELECTEDVALUE(Decomposition[Within]),Decomposition[Role]=RoleSel))
+		displayFolder: Decomposition research
+		formatString: 0.0000
+		lineageTag: 01a9fc47-8214-5112-8c81-2505e75d4499
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Monetary reweighting' = VAR RoleSel = LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo]) && NOT ISBLANK(RoleSel),CALCULATE(SELECTEDVALUE(Decomposition[Reweight]),Decomposition[Role]=RoleSel))
+		displayFolder: Decomposition research
+		formatString: 0.0000
+		lineageTag: 3b00cd2a-aff5-5a17-8616-aadaa56a4f2f
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Earlier bridge change' = VAR dr=LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo])&&NOT ISBLANK(dr),CALCULATE(SELECTEDVALUE(Decomposition[EarlierBridge]),Decomposition[Role]=dr))
+		displayFolder: Decomposition research
+		formatString: 0.0000
+		lineageTag: 9f305b4f-8d1f-56d5-83c1-9ab0b4d7c386
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Later bridge change' = VAR dr=LOWER([Selected Direction]) RETURN IF(HASONEVALUE(Decomposition[YearTo])&&NOT ISBLANK(dr),CALCULATE(SELECTEDVALUE(Decomposition[LaterBridge]),Decomposition[Role]=dr))
+		displayFolder: Decomposition research
+		formatString: 0.0000
+		lineageTag: 5efc4b70-7eda-5b2b-ae8b-5b28e94fc07b
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Selected net HHI change' = VAR yr=[Selected Year] RETURN IF(NOT ISBLANK(yr),CALCULATE([Full HHI change],Decomposition[YearTo]=yr))
+		displayFolder: Decomposition research
+		formatString: +0.00000;-0.00000;0.00000
+		lineageTag: 460da13c-2763-53fd-83b3-7776968733d8
+
+	/// Presentation-only calculation on accepted saved evidence.
+	measure 'V5 full net precision' = [Selected net HHI change]
+		formatString: +0.00000;-0.00000;0.00000
+		displayFolder: V5 Presentation
+		lineageTag: bc69947d-7c17-5c9c-8c79-d2086ce77960
+
+	column YearFrom
+		dataType: int64
+		lineageTag: 2161457a-d262-5b26-8632-3cdabee23c7f
+		summarizeBy: none
+		sourceColumn: YearFrom
+
+	column YearTo
+		dataType: int64
+		lineageTag: ebbf22c6-82df-5ff2-9dff-894745a0d9b0
+		summarizeBy: none
+		sourceColumn: YearTo
+
+	column Role
+		dataType: string
+		lineageTag: 52d6f807-cb3e-5250-934d-b10ae7d2d128
+		summarizeBy: none
+		sourceColumn: Role
+
+	column FullChange
+		dataType: double
+		lineageTag: 31496ca1-c4dc-5062-8771-6b2240311096
+		summarizeBy: none
+		sourceColumn: FullChange
+
+	column SharedChange
+		dataType: double
+		lineageTag: de81f6e9-52db-5e2d-bba9-e98bfd2b1d49
+		summarizeBy: none
+		sourceColumn: SharedChange
+
+	column Within
+		dataType: double
+		lineageTag: 9f2f4ee3-b890-5a59-841d-3b3d23003103
+		summarizeBy: none
+		sourceColumn: Within
+
+	column Reweight
+		dataType: double
+		lineageTag: 5adcb49b-241f-5d3a-8338-c7de9354ab14
+		summarizeBy: none
+		sourceColumn: Reweight
+
+	column EarlierBridge
+		dataType: double
+		lineageTag: 7aaedae8-dc3c-58f0-8b63-e877cdff0f99
+		summarizeBy: none
+		sourceColumn: EarlierBridge
+
+	column LaterBridge
+		dataType: double
+		lineageTag: 5ce23175-28b2-5181-9eef-d2fd3397d33e
+		summarizeBy: none
+		sourceColumn: LaterBridge
+
+	column EarlierCoverage
+		dataType: double
+		lineageTag: ecd367b3-6da0-5e10-965b-fecd090dff10
+		summarizeBy: none
+		sourceColumn: EarlierCoverage
+
+	column LaterCoverage
+		dataType: double
+		lineageTag: 87f47e6c-d741-57cc-9e2f-68bef1c971c2
+		summarizeBy: none
+		sourceColumn: LaterCoverage
+
+	partition Decomposition = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Decomposition.csv"), [Delimiter=",", Columns=11, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"YearFrom", Int64.Type}, {"YearTo", Int64.Type}, {"Role", type text}, {"FullChange", type number}, {"SharedChange", type number}, {"Within", type number}, {"Reweight", type number}, {"EarlierBridge", type number}, {"LaterBridge", type number}, {"EarlierCoverage", type number}, {"LaterCoverage", type number}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

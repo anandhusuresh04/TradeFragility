@@ -1,0 +1,273 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "0a02980ccd3a2170d6e4",
+  "position": {
+    "x": 865,
+    "y": 697,
+    "width": 705,
+    "height": 300,
+    "z": 31000,
+    "tabOrder": 31000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastSensitivity"
+                    }
+                  },
+                  "Property": "Scenario"
+                }
+              },
+              "queryRef": "ForecastSensitivity.Scenario",
+              "nativeQueryRef": "Scenario",
+              "displayName": "Scenario"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastSensitivity"
+                    }
+                  },
+                  "Property": "Sensitivity M3 skill vs M2"
+                }
+              },
+              "queryRef": "ForecastSensitivity.Sensitivity M3 skill vs M2",
+              "nativeQueryRef": "Sensitivity M3 skill vs M2",
+              "displayName": "Sensitivity M3 skill vs M2"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastSensitivity"
+                    }
+                  },
+                  "Property": "Sensitivity retained value share"
+                }
+              },
+              "queryRef": "ForecastSensitivity.Sensitivity retained value share",
+              "nativeQueryRef": "Sensitivity retained value share",
+              "displayName": "Sensitivity retained value share"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"background\":\"#14283D\",\"width\":\"container\",\"height\":\"container\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"left\":8,\"right\":14,\"top\":7,\"bottom\":6},\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#30485D\",\"gridOpacity\":0.48,\"domainColor\":\"#30485D\",\"tickColor\":\"#30485D\",\"labelFontSize\":11,\"titleFontSize\":12,\"labelLimit\":210,\"titlePadding\":8,\"labelPadding\":4},\"legend\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"labelFontSize\":11,\"titleFontSize\":11,\"orient\":\"bottom\",\"labelLimit\":220},\"text\":{\"font\":\"Segoe UI\",\"color\":\"#F2F5F8\"}},\"transform\":[{\"filter\":\"isValid(datum[\\\"Sensitivity M3 skill vs M2\\\"])\"}],\"layer\":[{\"mark\":{\"type\":\"bar\",\"cornerRadiusEnd\":3},\"encoding\":{\"x\":{\"field\":\"Sensitivity M3 skill vs M2\",\"type\":\"quantitative\",\"title\":\"Skill relative to M2\",\"axis\":{\"format\":\"+.0%\"},\"scale\":{\"zero\":true}},\"y\":{\"field\":\"Scenario\",\"type\":\"nominal\",\"title\":null,\"sort\":\"ascending\",\"axis\":{\"labelLimit\":235}},\"color\":{\"condition\":{\"test\":\"datum[\\\"Sensitivity M3 skill vs M2\\\"] < 0\",\"value\":\"#C97B79\"},\"value\":\"#39C6B2\"},\"tooltip\":[{\"field\":\"Scenario\",\"type\":\"nominal\"},{\"field\":\"Sensitivity M3 skill vs M2\",\"type\":\"quantitative\",\"format\":\"+.2%\"},{\"field\":\"Sensitivity retained value share\",\"type\":\"quantitative\",\"format\":\".2%\",\"title\":\"Retained monetary share\"}]}},{\"data\":{\"values\":[{\"zero\":0}]},\"mark\":{\"type\":\"rule\",\"color\":\"#F2F5F8\",\"strokeWidth\":1},\"encoding\":{\"x\":{\"field\":\"zero\",\"type\":\"quantitative\",\"title\":\"Skill relative to M2\",\"axis\":{\"format\":\"+.0%\"}}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Robustness: signed skill vs M2'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Zero = no improvement · red = worse error · hover for retained value'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

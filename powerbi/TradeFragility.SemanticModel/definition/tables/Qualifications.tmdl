@@ -1,0 +1,82 @@
+table Qualifications
+	lineageTag: 39e19472-0ac6-5d5c-a419-01ba6f1fe189
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Restriction text' = IF(HASONEVALUE(Qualifications[ID]),SELECTEDVALUE(Qualifications[Restriction]),"Select a qualification ID to read the full restriction.")
+		displayFolder: Qualifications research
+		lineageTag: 0ff31610-dfd9-5860-94de-69fd1ad546e9
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Qualification count' = COUNTROWS(Qualifications)
+		displayFolder: Qualifications research
+		formatString: 0
+		lineageTag: 2d97cc61-6659-5f19-b82a-65fb714d06af
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Selected restriction full' = IF(HASONEVALUE(Qualifications[ID]),SELECTEDVALUE(Qualifications[Restriction]),"Select a qualification ID above to read its complete text.")
+		displayFolder: Qualifications research
+		lineageTag: 8ed61e99-2da1-5396-b2bb-6e242a9fcf38
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Reader selected only' = IF(COUNTROWS(ALLSELECTED(Qualifications[ID]))=1,[Selected restriction full])
+		displayFolder: Qualifications research
+		lineageTag: 124adfa0-3fdc-5e21-9756-54efaecb7a87
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Original qualification' = [Selected restriction full]
+		displayFolder: Qualifications research
+		lineageTag: a7e7d32a-0a2c-585f-aad4-1e281f1eb894
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Restriction family' = IF(HASONEVALUE(Qualifications[ID]),SUBSTITUTE(SELECTEDVALUE(Qualifications[Family]),"_"," "))
+		displayFolder: Qualifications research
+		lineageTag: 32a791e4-a67f-5b42-9f7e-0fb517e3f2ad
+
+	/// Fixed inventory of six accepted research notebooks; not affected by qualification filters.
+	measure 'V5 accepted notebooks' = 6
+		formatString: 0
+		displayFolder: V5 Presentation
+		lineageTag: dfff3d8e-a3a4-50a4-aaa5-e48abb5676fd
+
+	/// Original archived comparisons across all protocols, targets and evaluation perspectives.
+	measure 'V5 archived comparison inventory' = CALCULATE(COUNTROWS(ForecastDecisions),REMOVEFILTERS())
+		formatString: 0
+		displayFolder: V5 Presentation
+		lineageTag: 6fb2c474-0c72-5fc2-80ce-dee471ea79df
+
+	column ID
+		dataType: string
+		lineageTag: adaa0155-02ab-578f-baf8-950d51a28b27
+		summarizeBy: none
+		sourceColumn: ID
+
+	column Family
+		dataType: string
+		lineageTag: 926b24cf-24ca-5334-9e9f-6e84f0d0b523
+		summarizeBy: none
+		sourceColumn: Family
+
+	column Restriction
+		dataType: string
+		lineageTag: 41128a9e-1f4a-55e2-b577-62dffdc14f6e
+		summarizeBy: none
+		sourceColumn: Restriction
+
+	column ReaderKey
+		dataType: string
+		lineageTag: 664a4a69-31e2-5c94-9bf4-bdfe5208c13d
+		summarizeBy: none
+		sourceColumn: ReaderKey
+
+	partition Qualifications = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\Qualifications.csv"), [Delimiter=",", Columns=3, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"ID", type text}, {"Family", type text}, {"Restriction", type text}}, "en-US"),
+					Display = Table.AddColumn(Typed, "ReaderKey", each "Original restriction", type text)
+				in
+					Display
+
+	annotation PBI_ResultType = Table

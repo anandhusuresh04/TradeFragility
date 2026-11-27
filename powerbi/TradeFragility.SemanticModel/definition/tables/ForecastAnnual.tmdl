@@ -1,0 +1,74 @@
+table ForecastAnnual
+	lineageTag: 7b0d3301-0ea5-5596-8780-5073fed70163
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'B0 annual MAE' = VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAnnual[MAE]),ForecastAnnual[Role]=RoleSel,ForecastAnnual[Target]=TargetSel,ForecastAnnual[Weight]=WeightSel,ForecastAnnual[Protocol]=ProtocolOrPopulation,ForecastAnnual[Model]="B0"))
+		displayFolder: ForecastAnnual research
+		formatString: 0.0000
+		lineageTag: 17c8738b-06b5-5c14-a904-1324c99caa85
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'M3 annual MAE' = VAR RoleSel = LOWER([Selected Direction]) VAR TargetSel = IF(ISFILTERED(ForecastTarget[Target]),SELECTEDVALUE(ForecastTarget[Target]),"Product HHI") VAR WeightSel = IF(ISFILTERED(ForecastWeight[Weight]),SELECTEDVALUE(ForecastWeight[Weight]),"Equal entity") VAR ProtocolOrPopulation = IF(ISFILTERED(ForecastProtocol[Protocol]),SELECTEDVALUE(ForecastProtocol[Protocol]),"test_fixed") RETURN IF(NOT ISBLANK(RoleSel) && NOT ISBLANK(TargetSel) && NOT ISBLANK(WeightSel) && NOT ISBLANK(ProtocolOrPopulation),CALCULATE(SELECTEDVALUE(ForecastAnnual[MAE]),ForecastAnnual[Role]=RoleSel,ForecastAnnual[Target]=TargetSel,ForecastAnnual[Weight]=WeightSel,ForecastAnnual[Protocol]=ProtocolOrPopulation,ForecastAnnual[Model]="M3"))
+		displayFolder: ForecastAnnual research
+		formatString: 0.0000
+		lineageTag: a498030c-4ab2-51d5-a8f0-1474b467cad7
+
+	column Target
+		dataType: string
+		lineageTag: 30e19dd8-b79c-5bf8-9fb9-43b11c00852c
+		summarizeBy: none
+		sourceColumn: Target
+
+	column Role
+		dataType: string
+		lineageTag: 1ba56b3d-05aa-5295-b483-dbb8958d9040
+		summarizeBy: none
+		sourceColumn: Role
+
+	column Protocol
+		dataType: string
+		lineageTag: 60b27468-6260-5d47-abc2-ca4c7a466eac
+		summarizeBy: none
+		sourceColumn: Protocol
+
+	column Model
+		dataType: string
+		lineageTag: fc379457-e179-5183-b09e-2b8bcf2218c2
+		summarizeBy: none
+		sourceColumn: Model
+
+	column Weight
+		dataType: string
+		lineageTag: ad2328f6-887b-5627-9d50-d9f6c8699ebb
+		summarizeBy: none
+		sourceColumn: Weight
+
+	column MAE
+		dataType: double
+		lineageTag: b792a0ac-6049-50d4-968d-9f10ea39f031
+		summarizeBy: none
+		sourceColumn: MAE
+
+	column Year
+		dataType: int64
+		lineageTag: c31fb249-0200-5703-a481-0a7bc5551d39
+		summarizeBy: none
+		sourceColumn: Year
+
+	column Scored
+		dataType: int64
+		lineageTag: 5cadf58a-05a8-5d00-998a-1de433599a2d
+		summarizeBy: none
+		sourceColumn: Scored
+
+	partition ForecastAnnual = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ForecastAnnual.csv"), [Delimiter=",", Columns=8, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Target", type text}, {"Role", type text}, {"Protocol", type text}, {"Model", type text}, {"Weight", type text}, {"MAE", type number}, {"Year", Int64.Type}, {"Scored", Int64.Type}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

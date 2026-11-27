@@ -1,0 +1,2 @@
+expression DataRoot = "E:\DataAnalytics\Projects\TradeFragility\powerbi\dashboard_data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: ddb830db-48b4-5f98-a792-466486ec01e1

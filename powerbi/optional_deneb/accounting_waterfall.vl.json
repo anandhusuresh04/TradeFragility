@@ -1,0 +1,117 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": "container",
+  "background": "#14283D",
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#365367"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum.Change)"
+    },
+    {
+      "calculate": "datum.Component === \"Within-outcome change\" ? 1 : datum.Component === \"Monetary reweighting\" ? 2 : datum.Component === \"Earlier bridge\" ? 3 : 4",
+      "as": "Order"
+    },
+    {
+      "window": [
+        {
+          "op": "sum",
+          "field": "Change",
+          "as": "End"
+        }
+      ],
+      "sort": [
+        {
+          "field": "Order",
+          "order": "ascending"
+        }
+      ],
+      "frame": [
+        null,
+        0
+      ]
+    },
+    {
+      "calculate": "datum.End - datum.Change",
+      "as": "Start"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "size": 35
+      },
+      "encoding": {
+        "x": {
+          "field": "Component",
+          "type": "nominal",
+          "sort": {
+            "field": "Order",
+            "order": "ascending"
+          },
+          "axis": {
+            "labelAngle": -20,
+            "labelLimit": 120
+          }
+        },
+        "y": {
+          "field": "End",
+          "type": "quantitative",
+          "title": "Cumulative HHI change"
+        },
+        "y2": {
+          "field": "Start"
+        },
+        "color": {
+          "condition": {
+            "test": "datum.Change < 0",
+            "value": "#C97B79"
+          },
+          "value": "#39C6B2"
+        },
+        "tooltip": [
+          {
+            "field": "Component"
+          },
+          {
+            "field": "Change",
+            "format": "+.5f"
+          },
+          {
+            "field": "End",
+            "format": "+.5f"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "rule",
+        "strokeDash": [
+          4,
+          4
+        ],
+        "color": "#AEC2D2"
+      },
+      "encoding": {
+        "y": {
+          "datum": 0,
+          "type": "quantitative"
+        }
+      }
+    }
+  ]
+}

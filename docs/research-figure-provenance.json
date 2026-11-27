@@ -1,0 +1,43 @@
+[
+  {
+    "asset": "01-global-trade.png",
+    "source_notebook_sha256": "f4ad62a0f25075f01b0e0dbe5984741d47749cb1e4b7479d831a3669d716bc16",
+    "cell_zero_based": 5,
+    "image_sha256": "0347152452376a2b724b6e64c5b88b79c36f19afe838be7199806dc8d082b1b3"
+  },
+  {
+    "asset": "02-aggregation.png",
+    "source_notebook_sha256": "fbda154500749e4775c63aa0da817367a8e315c0345d6f5dcc96ecb041f845d7",
+    "cell_zero_based": 6,
+    "image_sha256": "68ef60e544ee152f2b2e1eeace484a4fb9167683386c5f258049ecaa6e5d45ca"
+  },
+  {
+    "asset": "03-endpoint.png",
+    "source_notebook_sha256": "9f06034506e165733adb92ea0eacb095ba109d3b9a7433e7ad240bf109208a9d",
+    "cell_zero_based": 11,
+    "image_sha256": "19437e4f08a81802716c848bcb2b02dca3c42e2c4910c32115738831dd4fdcf2"
+  },
+  {
+    "asset": "04-economic.png",
+    "source_notebook_sha256": "37fd90298d3435d1e10d3f2b736096c2e463a7cd7d45b7c327465798f9585edc",
+    "cell_zero_based": 7,
+    "image_sha256": "162070cc369869711b66f7d549f9e0f5bceb9f6e70e97adc9fd9ae5cf1fbd091"
+  },
+  {
+    "asset": "06-evaluation.png",
+    "source_notebook_sha256": "fe2222ff4b8d5ea3d65cd8c483258fc240798a74b2a8722debdf8abd01e2a039",
+    "cell_zero_based": 14,
+    "image_sha256": "130e4d90f215340053f728e5e2e5730cf29d01bea96dec7cf205d3a390012f82"
+  },
+  {
+    "asset": "06-temporal-design.png",
+    "source_notebook_sha256": "fe2222ff4b8d5ea3d65cd8c483258fc240798a74b2a8722debdf8abd01e2a039",
+    "cell_zero_based": 6,
+    "image_sha256": "1e9d07fd28be4415e3eb2fee8bf4d8d078fa62b78f1d1037240590a4bb428cf4"
+  },
+  {
+    "asset": "05-structural.png",
+    "source": "N05_E1_R1_20261127_011859_940_REVIEW.zip: publication/figures/F01.png",
+    "image_sha256": "9aa9c1ff768d8c584c7b196e2d0bba4c490de0f2aa8eea4770786b0625a4e81a"
+  }
+]

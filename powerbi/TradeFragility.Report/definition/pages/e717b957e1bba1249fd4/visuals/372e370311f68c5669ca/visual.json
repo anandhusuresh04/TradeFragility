@@ -1,0 +1,273 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "372e370311f68c5669ca",
+  "position": {
+    "x": 865,
+    "y": 442,
+    "width": 705,
+    "height": 245,
+    "z": 29000,
+    "tabOrder": 29000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAnnual"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "ForecastAnnual.Year",
+              "nativeQueryRef": "Year",
+              "displayName": "Year"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAnnual"
+                    }
+                  },
+                  "Property": "B0 annual MAE"
+                }
+              },
+              "queryRef": "ForecastAnnual.B0 annual MAE",
+              "nativeQueryRef": "B0 annual MAE",
+              "displayName": "B0 annual MAE"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ForecastAnnual"
+                    }
+                  },
+                  "Property": "M3 annual MAE"
+                }
+              },
+              "queryRef": "ForecastAnnual.M3 annual MAE",
+              "nativeQueryRef": "M3 annual MAE",
+              "displayName": "M3 annual MAE"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"background\":\"#14283D\",\"width\":\"container\",\"height\":\"container\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"left\":8,\"right\":14,\"top\":7,\"bottom\":6},\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#30485D\",\"gridOpacity\":0.48,\"domainColor\":\"#30485D\",\"tickColor\":\"#30485D\",\"labelFontSize\":11,\"titleFontSize\":12,\"labelLimit\":210,\"titlePadding\":8,\"labelPadding\":4},\"legend\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"labelFontSize\":11,\"titleFontSize\":11,\"orient\":\"bottom\",\"labelLimit\":220},\"text\":{\"font\":\"Segoe UI\",\"color\":\"#F2F5F8\"}},\"layer\":[{\"transform\":[{\"filter\":\"isValid(datum[\\\"B0 annual MAE\\\"]) && isValid(datum[\\\"M3 annual MAE\\\"])\"}],\"mark\":{\"type\":\"area\",\"color\":\"#E7BB73\",\"opacity\":0.24},\"encoding\":{\"x\":{\"field\":\"Year\",\"type\":\"quantitative\",\"scale\":{\"nice\":false,\"zero\":false},\"axis\":{\"format\":\"d\",\"tickMinStep\":1,\"tickCount\":6},\"title\":null},\"y\":{\"field\":\"B0 annual MAE\",\"type\":\"quantitative\",\"title\":\"Mean absolute error\",\"axis\":{\"format\":\".4f\"},\"scale\":{\"zero\":true}},\"y2\":{\"field\":\"M3 annual MAE\"},\"tooltip\":[{\"field\":\"Year\",\"type\":\"quantitative\",\"format\":\"d\"},{\"field\":\"B0 annual MAE\",\"type\":\"quantitative\",\"format\":\".4f\",\"title\":\"B0 persistence\"},{\"field\":\"M3 annual MAE\",\"type\":\"quantitative\",\"format\":\".4f\",\"title\":\"M3 integrated\"}]}},{\"transform\":[{\"fold\":[\"B0 annual MAE\",\"M3 annual MAE\"],\"as\":[\"Metric\",\"Metric value\"]},{\"calculate\":\"datum.Metric == \\\"B0 annual MAE\\\" ? \\\"B0 persistence\\\" : \\\"M3 integrated\\\"\",\"as\":\"Lens\"}],\"mark\":{\"type\":\"line\",\"point\":{\"filled\":true,\"size\":30},\"strokeWidth\":2.6},\"encoding\":{\"x\":{\"field\":\"Year\",\"type\":\"quantitative\",\"scale\":{\"nice\":false,\"zero\":false},\"axis\":{\"format\":\"d\",\"tickMinStep\":1,\"tickCount\":6},\"title\":null},\"y\":{\"field\":\"Metric value\",\"type\":\"quantitative\",\"title\":\"Mean absolute error\",\"axis\":{\"format\":\".4f\"},\"scale\":{\"zero\":true}},\"color\":{\"field\":\"Lens\",\"type\":\"nominal\",\"title\":null,\"scale\":{\"domain\":[\"B0 persistence\",\"M3 integrated\"],\"range\":[\"#39C6B2\",\"#91B5D1\"]}},\"tooltip\":[{\"field\":\"Year\",\"type\":\"quantitative\",\"format\":\"d\"},{\"field\":\"Lens\",\"type\":\"nominal\"},{\"field\":\"Metric value\",\"type\":\"quantitative\",\"format\":\".4f\",\"title\":\"Mean absolute error\"}]}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Persistence versus integrated model'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Archived evaluation years · shaded gap = MAE difference'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

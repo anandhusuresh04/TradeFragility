@@ -1,0 +1,20 @@
+table ProductChoice
+	lineageTag: 91cbd020-fb6c-561e-8b28-27368d57c190
+
+	column Label
+		dataType: string
+		lineageTag: b9cbda1c-bebc-56af-a3b3-d4a34b022dcf
+		summarizeBy: none
+		sourceColumn: Label
+
+	partition ProductChoice = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ProductChoice.csv"), [Delimiter=",", Columns=1, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Label", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

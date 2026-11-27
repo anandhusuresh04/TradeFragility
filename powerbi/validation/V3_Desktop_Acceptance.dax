@@ -1,0 +1,33 @@
+// Run ONE EVALUATE block at a time in Desktop DAX query view.
+// Compare full-precision values with validation/v3_desktop_reference.json.
+// Also run the inherited Full_Desktop_Acceptance.dax and V2_Desktop_Acceptance.dax regression blocks.
+
+// P02: counterpart selected; both directions are shown with their own complete focal denominators.
+EVALUATE CALCULATETABLE(ROW("Selected value B",[Explorer value],"Selected share",[Explorer share],"Both directions",[Two way relationship insight]),TREATAS({"USA [842]"},Partner[Label]))
+
+// P02: switching to import must change the current view but not the meaning of the two-way text.
+EVALUATE CALCULATETABLE(ROW("Selected value B",[Explorer value],"Selected share",[Explorer share],"Both directions",[Two way relationship insight]),TREATAS({"USA [842]"},Partner[Label]),TREATAS({"Import"},Direction[Direction]))
+
+// P03: only top-ranked rows should survive when value/partner tooltips are requested.
+EVALUATE SUMMARIZECOLUMNS(Concentration[Label],"Gap",[Largest HHI gaps],"Recorded value B",[Ranked portfolio value (USD B)],"Partners",[Ranked observed partners]) ORDER BY [Gap] DESC
+
+// P04: product default: 5 categories; disjoint native series; selected-leader neither and remainder are explicit.
+EVALUATE SUMMARIZECOLUMNS(ExposureMix[DisplayCategory],"Majority",[Majority class share],"Neither or coverage",[Coverage and neither share])
+
+// P04: aggregate: 4 categories, no outside-leaders remainder; neither covers all directed pairs.
+EVALUATE CALCULATETABLE(SUMMARIZECOLUMNS(ExposureMix[DisplayCategory],"Majority",[Majority class share],"Neither or coverage",[Coverage and neither share]),TREATAS({"aggregate"},GrainChoice[Grain]))
+
+// P06: default archived profile and net signed HHI change. Check 11.1%, 60.4% and +0.00144 at displayed precision.
+EVALUATE ROW("Dynamic research takeaway",[Structural research takeaway],"Full net change",[Selected net HHI change])
+
+// P06: population switch may change archived EQ01 shares, must not change the EQ03 net change.
+EVALUATE CALCULATETABLE(ROW("Dynamic research takeaway",[Structural research takeaway],"Full net change",[Selected net HHI change]),TREATAS({"persistent_code"},ProfileChoice[Population]))
+
+// P07: all five signed robustness scenarios; R01 must be negative in this exact context.
+EVALUATE CALCULATETABLE(SUMMARIZECOLUMNS(ForecastSensitivity[Scenario],"Skill",[Sensitivity M3 skill vs M2],"Retained value share",[Sensitivity retained value share]),TREATAS({"Import"},Direction[Direction]),TREATAS({"Origin value"},ForecastWeight[Weight]))
+
+// P08: default prompt must be meaningful, not blank.
+EVALUATE ROW("Original qualification",[Original qualification])
+
+// P08: selected original text matches the accepted qualification exactly.
+EVALUATE CALCULATETABLE(ROW("Original qualification",[Original qualification]),TREATAS({"inherited_historical-14"},Qualifications[ID]))

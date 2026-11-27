@@ -1,0 +1,365 @@
+{
+  "maximum_observed_endpoint_share": 0.18336983907451174,
+  "annual": {
+    "1995": {
+      "chapter_top5_share": 0.4693176022395684,
+      "exporter_top5_share": 0.4120447261088216,
+      "importer_top5_share": 0.40816912113482606,
+      "chapter_codes": [
+        "84",
+        "85",
+        "87",
+        "27",
+        "39"
+      ]
+    },
+    "1996": {
+      "chapter_top5_share": 0.482425966818319,
+      "exporter_top5_share": 0.39729570592429214,
+      "importer_top5_share": 0.4014258128676278,
+      "chapter_codes": [
+        "84",
+        "85",
+        "87",
+        "27",
+        "39"
+      ]
+    },
+    "1997": {
+      "chapter_top5_share": 0.4876956699584297,
+      "exporter_top5_share": 0.3988573384566872,
+      "importer_top5_share": 0.39452197492857827,
+      "chapter_codes": [
+        "84",
+        "85",
+        "87",
+        "27",
+        "39"
+      ]
+    },
+    "1998": {
+      "chapter_top5_share": 0.4800042622333081,
+      "exporter_top5_share": 0.40376694906971095,
+      "importer_top5_share": 0.40632899914247617,
+      "chapter_codes": [
+        "84",
+        "85",
+        "87",
+        "27",
+        "39"
+      ]
+    },
+    "1999": {
+      "chapter_top5_share": 0.4980722505293596,
+      "exporter_top5_share": 0.4029710588118627,
+      "importer_top5_share": 0.41622656848506306,
+      "chapter_codes": [
+        "84",
+        "85",
+        "87",
+        "27",
+        "39"
+      ]
+    },
+    "2000": {
+      "chapter_top5_share": 0.5272033171158934,
+      "exporter_top5_share": 0.3911020269718084,
+      "importer_top5_share": 0.413692224857471,
+      "chapter_codes": [
+        "85",
+        "84",
+        "27",
+        "87",
+        "39"
+      ]
+    },
+    "2001": {
+      "chapter_top5_share": 0.5126458526238123,
+      "exporter_top5_share": 0.3900874170901918,
+      "importer_top5_share": 0.4079424015404687,
+      "chapter_codes": [
+        "84",
+        "85",
+        "27",
+        "87",
+        "90"
+      ]
+    },
+    "2002": {
+      "chapter_top5_share": 0.5062764467027571,
+      "exporter_top5_share": 0.3894228895481799,
+      "importer_top5_share": 0.4012053381534044,
+      "chapter_codes": [
+        "84",
+        "85",
+        "87",
+        "27",
+        "39"
+      ]
+    },
+    "2003": {
+      "chapter_top5_share": 0.5097784981345086,
+      "exporter_top5_share": 0.38588435304190694,
+      "importer_top5_share": 0.38920190796954335,
+      "chapter_codes": [
+        "84",
+        "85",
+        "27",
+        "87",
+        "39"
+      ]
+    },
+    "2004": {
+      "chapter_top5_share": 0.5155707903895348,
+      "exporter_top5_share": 0.3810789638741872,
+      "importer_top5_share": 0.38210638666896973,
+      "chapter_codes": [
+        "84",
+        "85",
+        "27",
+        "87",
+        "39"
+      ]
+    },
+    "2005": {
+      "chapter_top5_share": 0.5295589918390249,
+      "exporter_top5_share": 0.37305711346733356,
+      "importer_top5_share": 0.38037468572648653,
+      "chapter_codes": [
+        "27",
+        "84",
+        "85",
+        "87",
+        "39"
+      ]
+    },
+    "2006": {
+      "chapter_top5_share": 0.5345124724894446,
+      "exporter_top5_share": 0.37124211455843453,
+      "importer_top5_share": 0.37403525196777787,
+      "chapter_codes": [
+        "27",
+        "85",
+        "84",
+        "87",
+        "39"
+      ]
+    },
+    "2007": {
+      "chapter_top5_share": 0.5265157440895026,
+      "exporter_top5_share": 0.37084897402825845,
+      "importer_top5_share": 0.3582691500201008,
+      "chapter_codes": [
+        "27",
+        "85",
+        "84",
+        "87",
+        "72"
+      ]
+    },
+    "2008": {
+      "chapter_top5_share": 0.5360041836069273,
+      "exporter_top5_share": 0.35976690575719084,
+      "importer_top5_share": 0.3458084512828511,
+      "chapter_codes": [
+        "27",
+        "84",
+        "85",
+        "87",
+        "72"
+      ]
+    },
+    "2009": {
+      "chapter_top5_share": 0.5057909723491103,
+      "exporter_top5_share": 0.3728268463028006,
+      "importer_top5_share": 0.3493961767462237,
+      "chapter_codes": [
+        "27",
+        "85",
+        "84",
+        "87",
+        "30"
+      ]
+    },
+    "2010": {
+      "chapter_top5_share": 0.5184977321734711,
+      "exporter_top5_share": 0.3716844659736669,
+      "importer_top5_share": 0.3553706463708117,
+      "chapter_codes": [
+        "27",
+        "85",
+        "84",
+        "87",
+        "39"
+      ]
+    },
+    "2011": {
+      "chapter_top5_share": 0.5230247974014189,
+      "exporter_top5_share": 0.35795983993552616,
+      "importer_top5_share": 0.35463835916422326,
+      "chapter_codes": [
+        "27",
+        "85",
+        "84",
+        "87",
+        "71"
+      ]
+    },
+    "2012": {
+      "chapter_top5_share": 0.5349578280778513,
+      "exporter_top5_share": 0.35968639310874473,
+      "importer_top5_share": 0.3503299069350602,
+      "chapter_codes": [
+        "27",
+        "85",
+        "84",
+        "87",
+        "71"
+      ]
+    },
+    "2013": {
+      "chapter_top5_share": 0.5294146923810172,
+      "exporter_top5_share": 0.35777641141080807,
+      "importer_top5_share": 0.35100833703250367,
+      "chapter_codes": [
+        "27",
+        "85",
+        "84",
+        "87",
+        "71"
+      ]
+    },
+    "2014": {
+      "chapter_top5_share": 0.5192455357712054,
+      "exporter_top5_share": 0.3651027679721208,
+      "importer_top5_share": 0.35557294335375794,
+      "chapter_codes": [
+        "27",
+        "85",
+        "84",
+        "87",
+        "71"
+      ]
+    },
+    "2015": {
+      "chapter_top5_share": 0.4959557966253243,
+      "exporter_top5_share": 0.3913231053716782,
+      "importer_top5_share": 0.35894325551154566,
+      "chapter_codes": [
+        "85",
+        "84",
+        "27",
+        "87",
+        "71"
+      ]
+    },
+    "2016": {
+      "chapter_top5_share": 0.4929460463507098,
+      "exporter_top5_share": 0.3911789415361538,
+      "importer_top5_share": 0.3600423609628155,
+      "chapter_codes": [
+        "85",
+        "84",
+        "27",
+        "87",
+        "71"
+      ]
+    },
+    "2017": {
+      "chapter_top5_share": 0.5077330857715288,
+      "exporter_top5_share": 0.38206083790031753,
+      "importer_top5_share": 0.3572596501353831,
+      "chapter_codes": [
+        "85",
+        "84",
+        "27",
+        "87",
+        "71"
+      ]
+    },
+    "2018": {
+      "chapter_top5_share": 0.5122604450592118,
+      "exporter_top5_share": 0.3766659565597358,
+      "importer_top5_share": 0.3583831749631532,
+      "chapter_codes": [
+        "85",
+        "27",
+        "84",
+        "87",
+        "39"
+      ]
+    },
+    "2019": {
+      "chapter_top5_share": 0.5079594226798881,
+      "exporter_top5_share": 0.37430118684492025,
+      "importer_top5_share": 0.35983228878815254,
+      "chapter_codes": [
+        "85",
+        "27",
+        "84",
+        "87",
+        "71"
+      ]
+    },
+    "2020": {
+      "chapter_top5_share": 0.48786306239649024,
+      "exporter_top5_share": 0.3827862822799074,
+      "importer_top5_share": 0.3685548949637824,
+      "chapter_codes": [
+        "85",
+        "84",
+        "27",
+        "87",
+        "71"
+      ]
+    },
+    "2021": {
+      "chapter_top5_share": 0.4956064450932919,
+      "exporter_top5_share": 0.37251486978919157,
+      "importer_top5_share": 0.3614215949361696,
+      "chapter_codes": [
+        "85",
+        "27",
+        "84",
+        "87",
+        "71"
+      ]
+    },
+    "2022": {
+      "chapter_top5_share": 0.5247628335230536,
+      "exporter_top5_share": 0.3601397714049779,
+      "importer_top5_share": 0.3593376385126753,
+      "chapter_codes": [
+        "27",
+        "85",
+        "84",
+        "87",
+        "71"
+      ]
+    },
+    "2023": {
+      "chapter_top5_share": 0.5282954182296351,
+      "exporter_top5_share": 0.36460791232437617,
+      "importer_top5_share": 0.3547881252849395,
+      "chapter_codes": [
+        "85",
+        "27",
+        "84",
+        "87",
+        "71"
+      ]
+    },
+    "2024": {
+      "chapter_top5_share": 0.5237140439442382,
+      "exporter_top5_share": 0.3714730696284401,
+      "importer_top5_share": 0.35586524959016214,
+      "chapter_codes": [
+        "85",
+        "27",
+        "84",
+        "87",
+        "30"
+      ]
+    }
+  }
+}

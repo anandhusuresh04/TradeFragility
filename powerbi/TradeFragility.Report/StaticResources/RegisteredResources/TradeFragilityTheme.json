@@ -1,0 +1,17 @@
+{
+  "name": "TradeFragility | Institutional Navy and Teal",
+  "dataColors": [
+    "#39C6B2",
+    "#7197B5",
+    "#E7BB73",
+    "#8BB6AD",
+    "#B4C7D7",
+    "#597D99"
+  ],
+  "foreground": "#F2F5F8",
+  "background": "#14283D",
+  "tableAccent": "#39C6B2",
+  "good": "#39C6B2",
+  "neutral": "#E7BB73",
+  "bad": "#C87570"
+}

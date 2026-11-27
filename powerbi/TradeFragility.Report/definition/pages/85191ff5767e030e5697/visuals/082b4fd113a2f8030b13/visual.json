@@ -1,0 +1,273 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "082b4fd113a2f8030b13",
+  "position": {
+    "x": 212,
+    "y": 600,
+    "width": 790,
+    "height": 355,
+    "z": 37000,
+    "tabOrder": 37000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Geo"
+                    }
+                  },
+                  "Property": "Year"
+                }
+              },
+              "queryRef": "Geo.Year",
+              "nativeQueryRef": "Year",
+              "displayName": "Year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Geo"
+                    }
+                  },
+                  "Property": "Label"
+                }
+              },
+              "queryRef": "Geo.Label",
+              "nativeQueryRef": "Label",
+              "displayName": "Label"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Geo"
+                    }
+                  },
+                  "Property": "V6 Export rank history"
+                }
+              },
+              "queryRef": "Geo.V6 Export rank history",
+              "nativeQueryRef": "V6 Export rank history",
+              "displayName": "V6 Export rank history"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"background\":\"#14283D\",\"width\":\"container\",\"height\":\"container\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"left\":8,\"right\":10,\"top\":7,\"bottom\":6},\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#30485D\",\"gridOpacity\":0.48,\"domainColor\":\"#30485D\",\"tickColor\":\"#30485D\",\"labelFontSize\":11,\"titleFontSize\":12,\"labelLimit\":210,\"titlePadding\":8,\"labelPadding\":4},\"legend\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"labelFontSize\":11,\"titleFontSize\":11,\"orient\":\"bottom\",\"labelLimit\":220},\"text\":{\"font\":\"Segoe UI\",\"color\":\"#F2F5F8\"}},\"transform\":[{\"filter\":\"isValid(datum[\\\"V6 Export rank history\\\"])\"},{\"calculate\":\"replace(datum.Label, / \\\\[[^\\\\]]+\\\\]$/, \\\"\\\")\",\"as\":\"Short label\"}],\"encoding\":{\"x\":{\"field\":\"Year\",\"type\":\"quantitative\",\"scale\":{\"domain\":[1995,2031],\"nice\":false},\"axis\":{\"values\":[1995,2000,2005,2010,2015,2020,2024],\"format\":\"d\"},\"title\":null},\"y\":{\"field\":\"V6 Export rank history\",\"type\":\"quantitative\",\"scale\":{\"reverse\":true,\"zero\":false,\"domainMin\":1,\"nice\":false},\"axis\":{\"tickMinStep\":1,\"tickCount\":6,\"format\":\"d\"},\"title\":\"Exporter rank (1 = largest)\"},\"color\":{\"field\":\"Label\",\"type\":\"nominal\",\"title\":null,\"scale\":{\"range\":[\"#39C6B2\",\"#E7BB73\",\"#91B5D1\",\"#BC9DE0\",\"#E19A9A\",\"#82C9A3\",\"#B2B5E7\",\"#D2D6A2\",\"#60A9B5\",\"#C3C8D2\"]},\"legend\":null},\"tooltip\":[{\"field\":\"Label\",\"type\":\"nominal\",\"title\":\"Reporting entity\"},{\"field\":\"Year\",\"type\":\"quantitative\",\"format\":\"d\"},{\"field\":\"V6 Export rank history\",\"type\":\"quantitative\",\"format\":\"d\",\"title\":\"Rank\"}]},\"layer\":[{\"mark\":{\"type\":\"line\",\"strokeWidth\":2.0},\"encoding\":{\"opacity\":{\"condition\":{\"test\":\"datum.Label == \\\"China [156]\\\"\",\"value\":1},\"value\":0.66}}},{\"mark\":{\"type\":\"point\",\"filled\":true,\"size\":18}},{\"transform\":[{\"filter\":\"datum.Year == 2024\"}],\"mark\":{\"type\":\"point\",\"filled\":true,\"size\":65,\"stroke\":\"#14283D\",\"strokeWidth\":1.2}},{\"transform\":[{\"filter\":\"datum.Year == 2024\"}],\"mark\":{\"type\":\"text\",\"align\":\"left\",\"baseline\":\"middle\",\"dx\":7,\"fontSize\":12,\"limit\":125},\"encoding\":{\"text\":{\"field\":\"Short label\",\"type\":\"nominal\"}}}]}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Exporter rank trajectories'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Fixed cohort: ten largest recorded exporters in 2024 · rank in each year'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

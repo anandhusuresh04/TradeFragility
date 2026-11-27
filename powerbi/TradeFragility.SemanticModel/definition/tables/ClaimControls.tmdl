@@ -1,0 +1,50 @@
+table ClaimControls
+	lineageTag: 512d93de-b964-5742-84fd-2b9a2e822108
+
+	/// Accepted research or governed presentation measure. See packaged metric and source registers for scope and denominator.
+	measure 'Control count' = COUNTROWS(ClaimControls)
+		displayFolder: ClaimControls research
+		formatString: 0
+		lineageTag: d9efb661-4eec-503e-8b2e-22098c824bd7
+
+	column Registry
+		dataType: string
+		lineageTag: ae84c3a6-ada6-5362-a297-82e8f44a9b68
+		summarizeBy: none
+		sourceColumn: Registry
+
+	column ID
+		dataType: string
+		lineageTag: 4cb55bee-7221-5652-8eb0-40d14bf83772
+		summarizeBy: none
+		sourceColumn: ID
+
+	column Decision
+		dataType: string
+		lineageTag: 2adacc43-6dba-58c3-9833-39efd3c08e3c
+		summarizeBy: none
+		sourceColumn: Decision
+
+	column Publication
+		dataType: string
+		lineageTag: 0fd389d2-6532-5b75-80bf-6c27fb9857c4
+		summarizeBy: none
+		sourceColumn: Publication
+
+	column Restrictions
+		dataType: string
+		lineageTag: 813d8c4e-3c24-5d9a-9792-605449010b9e
+		summarizeBy: none
+		sourceColumn: Restrictions
+
+	partition ClaimControls = m
+		mode: import
+		source =
+				let
+					Source = Csv.Document(File.Contents(DataRoot & "\ClaimControls.csv"), [Delimiter=",", Columns=5, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+					Headers = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+					Typed = Table.TransformColumnTypes(Headers, {{"Registry", type text}, {"ID", type text}, {"Decision", type text}, {"Publication", type text}, {"Restrictions", type text}}, "en-US")
+				in
+					Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,33 @@
+// Paste ONE EVALUATE block at a time into Power BI Desktop DAX query view.
+// Run the original Full_Desktop_Acceptance.dax regression blocks as well.
+// Expected full-precision references are in v2_desktop_reference.json and full_desktop_reference.json.
+
+// Page 03: default landscape at 2024 / export / full; all eligible reporting-code rows.
+EVALUATE SUMMARIZECOLUMNS(Concentration[Label],"Aggregate HHI",[Scatter aggregate HHI],"Weighted product HHI",[Scatter product HHI],"Trade USD B",[Scatter portfolio USD B],"Gap",[Scatter gap])
+
+// Page 04: default strict product majority shares, full annual denominators.
+EVALUATE ROW("Either",[Majority headline],"Mutual",[Mutual headline])
+
+// Page 04: aggregate scope, not product scope.
+EVALUATE CALCULATETABLE(ROW("Either",[Majority headline],"Mutual",[Mutual headline]),TREATAS({"aggregate"},GrainChoice[Grain]))
+
+// Page 04: five default HS product rows; exact original description in tooltip.
+EVALUATE SUMMARIZECOLUMNS(ProductNames[ShortLabel],"Majority value USD B",[Product majority value],"Share",[Product majority share],"Description",[Full product description])
+
+// Page 05: 195 matched entities, entity coverage and nominal value coverage.
+EVALUATE ROW("Matched",[Reference matched entities],"Entity coverage",[Reference entity coverage],"Value coverage",[Reference support])
+
+// Page 05: GDP common-support scatter should have 195 nonblank points by default.
+EVALUATE SUMMARIZECOLUMNS(EconProfiles[Label],"Log10 GDP",[Profile log GDP],"Outcome",[Profile selected outcome],"Trade B",[Profile portfolio B])
+
+// Page 06: four accounting components for selected end-year 2024/export, fixed shared-code design.
+EVALUATE SUMMARIZECOLUMNS(DecompositionComponents[Component],"Signed change",[Selected accounting component])
+
+// Page 07: all nine models, ordered by full-precision MAE (B4 lowest by default).
+EVALUATE SUMMARIZECOLUMNS(ForecastAggregate[Model],"MAE",[Archived MAE]) ORDER BY [MAE] ASC
+
+// Page 07: five sensitivity cases for fixed product import origin-value weighting.
+EVALUATE CALCULATETABLE(SUMMARIZECOLUMNS(ForecastSensitivity[Scenario],"Skill",[Sensitivity M3 skill vs M2],"Retained share",[Sensitivity retained value share]),TREATAS({"Import"},Direction[Direction]),TREATAS({"Origin value"},ForecastWeight[Weight]))
+
+// Page 08: complete original selected qualification (not a new interpretation).
+EVALUATE CALCULATETABLE(ROW("Restriction",[Selected restriction full]),TREATAS({"inherited_historical-14"},Qualifications[ID]))

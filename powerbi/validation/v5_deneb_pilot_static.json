@@ -1,0 +1,9 @@
+{
+  "status": "PASS_PILOT_COPY_STATIC_ONLY",
+  "pilot_choice": "concentration",
+  "pilot_manifest_members": 711,
+  "custom_visual_replacements_verified": 1,
+  "data_files_preserved": 34,
+  "desktop_tested": false,
+  "native_package_unmodified_by_pilot": true
+}

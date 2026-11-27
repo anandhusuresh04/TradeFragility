@@ -1,0 +1,122 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "data": {
+    "name": "dataset"
+  },
+  "width": "container",
+  "height": "container",
+  "background": "#14283D",
+  "config": {
+    "view": {
+      "stroke": null
+    },
+    "axis": {
+      "labelColor": "#AEC2D2",
+      "titleColor": "#F2F5F8",
+      "gridColor": "#365367"
+    }
+  },
+  "transform": [
+    {
+      "filter": "isValid(datum.MAE)"
+    },
+    {
+      "joinaggregate": [
+        {
+          "op": "min",
+          "field": "MAE",
+          "as": "best"
+        }
+      ]
+    },
+    {
+      "calculate": "datum.MAE === datum.best ? \"Lowest observed MAE\" : datum.Model === \"B0\" ? \"Persistence\" : datum.Model === \"M3\" ? \"Integrated candidate\" : \"Other model\"",
+      "as": "ModelRole"
+    }
+  ],
+  "layer": [
+    {
+      "mark": {
+        "type": "bar",
+        "cornerRadiusEnd": 3
+      },
+      "encoding": {
+        "y": {
+          "field": "Model",
+          "type": "nominal",
+          "sort": {
+            "field": "MAE",
+            "order": "ascending"
+          }
+        },
+        "x": {
+          "field": "MAE",
+          "type": "quantitative",
+          "title": "Mean absolute error",
+          "scale": {
+            "zero": true
+          }
+        },
+        "color": {
+          "field": "ModelRole",
+          "type": "nominal",
+          "scale": {
+            "domain": [
+              "Lowest observed MAE",
+              "Persistence",
+              "Integrated candidate",
+              "Other model"
+            ],
+            "range": [
+              "#E7BB73",
+              "#91B5D1",
+              "#39C6B2",
+              "#536C82"
+            ]
+          },
+          "legend": null
+        },
+        "tooltip": [
+          {
+            "field": "Model"
+          },
+          {
+            "field": "MAE",
+            "type": "quantitative",
+            "format": ".6f"
+          },
+          {
+            "field": "ModelRole"
+          }
+        ]
+      }
+    },
+    {
+      "mark": {
+        "type": "text",
+        "align": "left",
+        "dx": 5,
+        "color": "#F2F5F8"
+      },
+      "encoding": {
+        "y": {
+          "field": "Model",
+          "type": "nominal",
+          "sort": {
+            "field": "MAE",
+            "order": "ascending"
+          }
+        },
+        "x": {
+          "field": "MAE",
+          "type": "quantitative"
+        },
+        "text": {
+          "field": "MAE",
+          "type": "quantitative",
+          "format": ".5f"
+        }
+      }
+    }
+  ]
+}

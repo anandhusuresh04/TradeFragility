@@ -1,0 +1,1209 @@
+{
+  "exposure": {
+    "1995|aggregate": {
+      "Importer only": 0.0331375473431073,
+      "Exporter only": 0.0477886158227564,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9190738368341362
+    },
+    "1995|product": {
+      "Importer only": 0.1970843854642586,
+      "Exporter only": 0.101945544732708,
+      "Mutual majority": 0.0649557557923626,
+      "Neither — selected leaders": 0.26776389006634,
+      "Outside selected leaders": 0.3682504239443307
+    },
+    "1996|aggregate": {
+      "Importer only": 0.0359181546902082,
+      "Exporter only": 0.0487553328856674,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.915326512424124
+    },
+    "1996|product": {
+      "Importer only": 0.1972095658840083,
+      "Exporter only": 0.1043658676254314,
+      "Mutual majority": 0.0578774591449835,
+      "Neither — selected leaders": 0.2683718159554599,
+      "Outside selected leaders": 0.3721752913901168
+    },
+    "1997|aggregate": {
+      "Importer only": 0.0395893240106188,
+      "Exporter only": 0.0514306253042592,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9089800506851216
+    },
+    "1997|product": {
+      "Importer only": 0.194799352333429,
+      "Exporter only": 0.1051161981006381,
+      "Mutual majority": 0.0586494220459829,
+      "Neither — selected leaders": 0.2665775190732805,
+      "Outside selected leaders": 0.3748575084466695
+    },
+    "1998|aggregate": {
+      "Importer only": 0.043810367766168,
+      "Exporter only": 0.0511838995108978,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.905005732722934
+    },
+    "1998|product": {
+      "Importer only": 0.1888328968463409,
+      "Exporter only": 0.108947038828284,
+      "Mutual majority": 0.0624763470591552,
+      "Neither — selected leaders": 0.2653807336658748,
+      "Outside selected leaders": 0.374362983600345
+    },
+    "1999|aggregate": {
+      "Importer only": 0.0449237930872739,
+      "Exporter only": 0.0585582625761718,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.8965179443365543
+    },
+    "1999|product": {
+      "Importer only": 0.1848873546171445,
+      "Exporter only": 0.1122607691936355,
+      "Mutual majority": 0.0651054561053402,
+      "Neither — selected leaders": 0.263743161750493,
+      "Outside selected leaders": 0.3740032583333867
+    },
+    "2000|aggregate": {
+      "Importer only": 0.0457778672127817,
+      "Exporter only": 0.0617637775348724,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.8924583552523456
+    },
+    "2000|product": {
+      "Importer only": 0.1826504750270736,
+      "Exporter only": 0.1120650794802886,
+      "Mutual majority": 0.0648801901280095,
+      "Neither — selected leaders": 0.2635792996586195,
+      "Outside selected leaders": 0.3768249557060088
+    },
+    "2001|aggregate": {
+      "Importer only": 0.0429599975454019,
+      "Exporter only": 0.0601529403029171,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.8968870621516809
+    },
+    "2001|product": {
+      "Importer only": 0.1795590050982776,
+      "Exporter only": 0.1132083555626179,
+      "Mutual majority": 0.0631867783529402,
+      "Neither — selected leaders": 0.2647610717963024,
+      "Outside selected leaders": 0.3792847891898618
+    },
+    "2002|aggregate": {
+      "Importer only": 0.0395716775174061,
+      "Exporter only": 0.0572588906890634,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9031694317935304
+    },
+    "2002|product": {
+      "Importer only": 0.1723041582668788,
+      "Exporter only": 0.1164041723654589,
+      "Mutual majority": 0.060961796576751,
+      "Neither — selected leaders": 0.2704780963627864,
+      "Outside selected leaders": 0.3798517764281248
+    },
+    "2003|aggregate": {
+      "Importer only": 0.0363031511044674,
+      "Exporter only": 0.0535815948725529,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9101152540229795
+    },
+    "2003|product": {
+      "Importer only": 0.1697869343198786,
+      "Exporter only": 0.1087011505588587,
+      "Mutual majority": 0.058013969788561,
+      "Neither — selected leaders": 0.27644181354674,
+      "Outside selected leaders": 0.3870561317859616
+    },
+    "2004|aggregate": {
+      "Importer only": 0.0321596512044962,
+      "Exporter only": 0.0496272149234276,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.918213133872076
+    },
+    "2004|product": {
+      "Importer only": 0.1680949596081082,
+      "Exporter only": 0.1060180064204955,
+      "Mutual majority": 0.0533033926652169,
+      "Neither — selected leaders": 0.2816887811004036,
+      "Outside selected leaders": 0.3908948602057758
+    },
+    "2005|aggregate": {
+      "Importer only": 0.0307309225958114,
+      "Exporter only": 0.0535399865237947,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.915729090880394
+    },
+    "2005|product": {
+      "Importer only": 0.1703843488355089,
+      "Exporter only": 0.1033045916617963,
+      "Mutual majority": 0.0527588963979545,
+      "Neither — selected leaders": 0.2826291180578035,
+      "Outside selected leaders": 0.3909230450469367
+    },
+    "2006|aggregate": {
+      "Importer only": 0.0291907261821857,
+      "Exporter only": 0.0486014136614879,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9222078601563262
+    },
+    "2006|product": {
+      "Importer only": 0.1693966746173004,
+      "Exporter only": 0.096575756720391,
+      "Mutual majority": 0.0511812571146735,
+      "Neither — selected leaders": 0.2869363668282624,
+      "Outside selected leaders": 0.3959099447193727
+    },
+    "2007|aggregate": {
+      "Importer only": 0.0273560543804891,
+      "Exporter only": 0.0436157589562651,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9290281866632456
+    },
+    "2007|product": {
+      "Importer only": 0.1722575920248281,
+      "Exporter only": 0.0974178604039621,
+      "Mutual majority": 0.0483370781406917,
+      "Neither — selected leaders": 0.2875086650092141,
+      "Outside selected leaders": 0.3944788044213039
+    },
+    "2008|aggregate": {
+      "Importer only": 0.0267565489280167,
+      "Exporter only": 0.0359822187789513,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.937261232293032
+    },
+    "2008|product": {
+      "Importer only": 0.1788247839130403,
+      "Exporter only": 0.0927472007722218,
+      "Mutual majority": 0.0442723692966858,
+      "Neither — selected leaders": 0.2888277163028293,
+      "Outside selected leaders": 0.3953279297152228
+    },
+    "2009|aggregate": {
+      "Importer only": 0.0176240464533827,
+      "Exporter only": 0.0361805256485668,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9461954278980504
+    },
+    "2009|product": {
+      "Importer only": 0.1861943440245973,
+      "Exporter only": 0.0954717490588881,
+      "Mutual majority": 0.0475052177953152,
+      "Neither — selected leaders": 0.2779055049430822,
+      "Outside selected leaders": 0.3929231841781172
+    },
+    "2010|aggregate": {
+      "Importer only": 0.0257925925937454,
+      "Exporter only": 0.0357749182674177,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9384324891388368
+    },
+    "2010|product": {
+      "Importer only": 0.1904844228476424,
+      "Exporter only": 0.0970872887016682,
+      "Mutual majority": 0.047463440789372,
+      "Neither — selected leaders": 0.2754999942632966,
+      "Outside selected leaders": 0.3894648533980208
+    },
+    "2011|aggregate": {
+      "Importer only": 0.0141784604746155,
+      "Exporter only": 0.035333366275331,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9504881732500534
+    },
+    "2011|product": {
+      "Importer only": 0.1910748905734928,
+      "Exporter only": 0.0963407408686784,
+      "Mutual majority": 0.0488803153370933,
+      "Neither — selected leaders": 0.2781345477213725,
+      "Outside selected leaders": 0.385569505499363
+    },
+    "2012|aggregate": {
+      "Importer only": 0.0271025309297234,
+      "Exporter only": 0.035372051238647,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9375254178316292
+    },
+    "2012|product": {
+      "Importer only": 0.1952574540490646,
+      "Exporter only": 0.096105215683662,
+      "Mutual majority": 0.0473618999746614,
+      "Neither — selected leaders": 0.2755041628109334,
+      "Outside selected leaders": 0.3857712674816786
+    },
+    "2013|aggregate": {
+      "Importer only": 0.0267525778340255,
+      "Exporter only": 0.0402819151992438,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9329655069667306
+    },
+    "2013|product": {
+      "Importer only": 0.1871769136984453,
+      "Exporter only": 0.0933765287953245,
+      "Mutual majority": 0.0520049183443864,
+      "Neither — selected leaders": 0.2813887420592667,
+      "Outside selected leaders": 0.386052897102577
+    },
+    "2014|aggregate": {
+      "Importer only": 0.0280520273018332,
+      "Exporter only": 0.0381017827607961,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9338461899373706
+    },
+    "2014|product": {
+      "Importer only": 0.1902937447616531,
+      "Exporter only": 0.0948018837179858,
+      "Mutual majority": 0.0500139969773343,
+      "Neither — selected leaders": 0.2812761436766347,
+      "Outside selected leaders": 0.3836142308663921
+    },
+    "2015|aggregate": {
+      "Importer only": 0.0178406037307152,
+      "Exporter only": 0.0392128621853747,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9429465340839102
+    },
+    "2015|product": {
+      "Importer only": 0.1989925023469267,
+      "Exporter only": 0.0945926768000995,
+      "Mutual majority": 0.0466460860245053,
+      "Neither — selected leaders": 0.2778305586352696,
+      "Outside selected leaders": 0.3819381761931988
+    },
+    "2016|aggregate": {
+      "Importer only": 0.0163697808362467,
+      "Exporter only": 0.037464263650423,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.94616595551333
+    },
+    "2016|product": {
+      "Importer only": 0.1907832569821796,
+      "Exporter only": 0.0979585398751668,
+      "Mutual majority": 0.0442469446029884,
+      "Neither — selected leaders": 0.2803566477242962,
+      "Outside selected leaders": 0.386654610815369
+    },
+    "2017|aggregate": {
+      "Importer only": 0.0159835025180733,
+      "Exporter only": 0.0365378416261429,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9474786558557836
+    },
+    "2017|product": {
+      "Importer only": 0.1957809566729696,
+      "Exporter only": 0.0968940485550659,
+      "Mutual majority": 0.0459970156389478,
+      "Neither — selected leaders": 0.2737101499178603,
+      "Outside selected leaders": 0.3876178292151564
+    },
+    "2018|aggregate": {
+      "Importer only": 0.0150172966649326,
+      "Exporter only": 0.0375104000031165,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9474723033319508
+    },
+    "2018|product": {
+      "Importer only": 0.1851146941048178,
+      "Exporter only": 0.0944496144189318,
+      "Mutual majority": 0.0461452418897766,
+      "Neither — selected leaders": 0.2809982435828879,
+      "Outside selected leaders": 0.3932922060035859
+    },
+    "2019|aggregate": {
+      "Importer only": 0.0151622985475317,
+      "Exporter only": 0.0400984916570056,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9447392097954628
+    },
+    "2019|product": {
+      "Importer only": 0.1796192830012938,
+      "Exporter only": 0.090017463998033,
+      "Mutual majority": 0.0509501111242869,
+      "Neither — selected leaders": 0.2894670340260847,
+      "Outside selected leaders": 0.3899461078503017
+    },
+    "2020|aggregate": {
+      "Importer only": 0.001128271695388,
+      "Exporter only": 0.0380857645050832,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9607859637995286
+    },
+    "2020|product": {
+      "Importer only": 0.1841057306067159,
+      "Exporter only": 0.0947992819330912,
+      "Mutual majority": 0.0528214755673965,
+      "Neither — selected leaders": 0.2831685188280318,
+      "Outside selected leaders": 0.3851049930647645
+    },
+    "2021|aggregate": {
+      "Importer only": 0.0024811269125931,
+      "Exporter only": 0.0382081228304843,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9593107502569224
+    },
+    "2021|product": {
+      "Importer only": 0.1856508136981547,
+      "Exporter only": 0.0909537236908543,
+      "Mutual majority": 0.0533742179715969,
+      "Neither — selected leaders": 0.2855125647456848,
+      "Outside selected leaders": 0.3845086798937092
+    },
+    "2022|aggregate": {
+      "Importer only": 0.0015618416666515,
+      "Exporter only": 0.039670918094344,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9587672402390044
+    },
+    "2022|product": {
+      "Importer only": 0.1831943356463075,
+      "Exporter only": 0.0916874024484028,
+      "Mutual majority": 0.0523612599474159,
+      "Neither — selected leaders": 0.2880918620345237,
+      "Outside selected leaders": 0.38466513992335
+    },
+    "2023|aggregate": {
+      "Importer only": 0.0179625884752113,
+      "Exporter only": 0.0419309822900082,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9401064292347802
+    },
+    "2023|product": {
+      "Importer only": 0.177705470040513,
+      "Exporter only": 0.0910672759941325,
+      "Mutual majority": 0.0537386839071307,
+      "Neither — selected leaders": 0.2880254826966314,
+      "Outside selected leaders": 0.3894630873615923
+    },
+    "2024|aggregate": {
+      "Importer only": 0.0081300807389781,
+      "Exporter only": 0.0425338032011571,
+      "Mutual majority": 0.0,
+      "Neither — all directed pairs": 0.9493361160598648
+    },
+    "2024|product": {
+      "Importer only": 0.1793691975828129,
+      "Exporter only": 0.0992850756549733,
+      "Mutual majority": 0.0518702169565391,
+      "Neither — selected leaders": 0.2800075419276515,
+      "Outside selected leaders": 0.3894679678780233
+    }
+  },
+  "china_usa_2024": {
+    "Export": {
+      "value_usd_b": 448.760922777,
+      "complete_focal_value_usd_b": 3590.7984679410006,
+      "share": 0.12497524625332816,
+      "partner_count": 208
+    },
+    "Import": {
+      "value_usd_b": 155.069050278,
+      "complete_focal_value_usd_b": 2160.709873175,
+      "share": 0.07176764090504095,
+      "partner_count": 206
+    }
+  },
+  "structural": {
+    "1995|export|full": {
+      "entity_share": 0.1502347417840375,
+      "value_share": 0.770284374557852
+    },
+    "1995|export|persistent_code": {
+      "entity_share": 0.144927536231884,
+      "value_share": 0.7622084966274654
+    },
+    "1995|export|omit_largest_five": {
+      "entity_share": 0.1298076923076923,
+      "value_share": 0.6092974488996429
+    },
+    "1995|import|full": {
+      "entity_share": 0.1314553990610328,
+      "value_share": 0.7193971170940985
+    },
+    "1995|import|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "value_share": 0.7155056980513474
+    },
+    "1995|import|omit_largest_five": {
+      "entity_share": 0.110576923076923,
+      "value_share": 0.5258731963360777
+    },
+    "1996|export|full": {
+      "entity_share": 0.1549295774647887,
+      "value_share": 0.7577111447620756
+    },
+    "1996|export|persistent_code": {
+      "entity_share": 0.1497584541062801,
+      "value_share": 0.7498124791028886
+    },
+    "1996|export|omit_largest_five": {
+      "entity_share": 0.1346153846153846,
+      "value_share": 0.5979971312305133
+    },
+    "1996|import|full": {
+      "entity_share": 0.1261682242990654,
+      "value_share": 0.7249180550517464
+    },
+    "1996|import|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "value_share": 0.7206902119045564
+    },
+    "1996|import|omit_largest_five": {
+      "entity_share": 0.1052631578947368,
+      "value_share": 0.5404380094197913
+    },
+    "1997|export|full": {
+      "entity_share": 0.1408450704225352,
+      "value_share": 0.723847036399798
+    },
+    "1997|export|persistent_code": {
+      "entity_share": 0.1352657004830917,
+      "value_share": 0.7150545737958568
+    },
+    "1997|export|omit_largest_five": {
+      "entity_share": 0.1201923076923077,
+      "value_share": 0.5406199205835928
+    },
+    "1997|import|full": {
+      "entity_share": 0.107981220657277,
+      "value_share": 0.6292006534467984
+    },
+    "1997|import|persistent_code": {
+      "entity_share": 0.1014492753623188,
+      "value_share": 0.6211384602090418
+    },
+    "1997|import|omit_largest_five": {
+      "entity_share": 0.0865384615384615,
+      "value_share": 0.3875923960912247
+    },
+    "1998|export|full": {
+      "entity_share": 0.1314553990610328,
+      "value_share": 0.7046141026056775
+    },
+    "1998|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "value_share": 0.7236866919116169
+    },
+    "1998|export|omit_largest_five": {
+      "entity_share": 0.110576923076923,
+      "value_share": 0.5045797999059592
+    },
+    "1998|import|full": {
+      "entity_share": 0.1074766355140186,
+      "value_share": 0.6500959865498579
+    },
+    "1998|import|persistent_code": {
+      "entity_share": 0.1014492753623188,
+      "value_share": 0.6424714736850865
+    },
+    "1998|import|omit_largest_five": {
+      "entity_share": 0.0861244019138756,
+      "value_share": 0.4106095582485666
+    },
+    "1999|export|full": {
+      "entity_share": 0.1355140186915887,
+      "value_share": 0.7200437487154434
+    },
+    "1999|export|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "value_share": 0.7122306799223067
+    },
+    "1999|export|omit_largest_five": {
+      "entity_share": 0.1148325358851674,
+      "value_share": 0.5310842875932542
+    },
+    "1999|import|full": {
+      "entity_share": 0.1074766355140186,
+      "value_share": 0.6228360729847037
+    },
+    "1999|import|persistent_code": {
+      "entity_share": 0.1014492753623188,
+      "value_share": 0.6156710296549202
+    },
+    "1999|import|omit_largest_five": {
+      "entity_share": 0.0861244019138756,
+      "value_share": 0.3539207050983753
+    },
+    "2000|export|full": {
+      "entity_share": 0.1255605381165919,
+      "value_share": 0.6838006305171455
+    },
+    "2000|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "value_share": 0.676313360978711
+    },
+    "2000|export|omit_largest_five": {
+      "entity_share": 0.1055045871559633,
+      "value_share": 0.4807022136888304
+    },
+    "2000|import|full": {
+      "entity_share": 0.1171171171171171,
+      "value_share": 0.6454332546898601
+    },
+    "2000|import|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "value_share": 0.6397334482212808
+    },
+    "2000|import|omit_largest_five": {
+      "entity_share": 0.096774193548387,
+      "value_share": 0.3952549150077363
+    },
+    "2001|export|full": {
+      "entity_share": 0.1210762331838565,
+      "value_share": 0.6230941695847309
+    },
+    "2001|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "value_share": 0.6131129935507921
+    },
+    "2001|export|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "value_share": 0.3820330306730067
+    },
+    "2001|import|full": {
+      "entity_share": 0.1261261261261261,
+      "value_share": 0.6618209728698538
+    },
+    "2001|import|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "value_share": 0.6576212305829909
+    },
+    "2001|import|omit_largest_five": {
+      "entity_share": 0.1059907834101382,
+      "value_share": 0.428807217389055
+    },
+    "2002|export|full": {
+      "entity_share": 0.1210762331838565,
+      "value_share": 0.6496253697688134
+    },
+    "2002|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "value_share": 0.6404325339159259
+    },
+    "2002|export|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "value_share": 0.4261582620220382
+    },
+    "2002|import|full": {
+      "entity_share": 0.1171171171171171,
+      "value_share": 0.6431375091691832
+    },
+    "2002|import|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "value_share": 0.6366736058691751
+    },
+    "2002|import|omit_largest_five": {
+      "entity_share": 0.096774193548387,
+      "value_share": 0.4040319435541462
+    },
+    "2003|export|full": {
+      "entity_share": 0.1261261261261261,
+      "value_share": 0.6243128211209533
+    },
+    "2003|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "value_share": 0.6142740527735481
+    },
+    "2003|export|omit_largest_five": {
+      "entity_share": 0.1059907834101382,
+      "value_share": 0.3882468542532435
+    },
+    "2003|import|full": {
+      "entity_share": 0.1081081081081081,
+      "value_share": 0.6167911541871253
+    },
+    "2003|import|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "value_share": 0.6100390526165402
+    },
+    "2003|import|omit_largest_five": {
+      "entity_share": 0.0875576036866359,
+      "value_share": 0.3726096220457197
+    },
+    "2004|export|full": {
+      "entity_share": 0.1171171171171171,
+      "value_share": 0.6315529233130792
+    },
+    "2004|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "value_share": 0.6218168071862479
+    },
+    "2004|export|omit_largest_five": {
+      "entity_share": 0.096774193548387,
+      "value_share": 0.4046945326120699
+    },
+    "2004|import|full": {
+      "entity_share": 0.1261261261261261,
+      "value_share": 0.6895461270548849
+    },
+    "2004|import|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "value_share": 0.6855807781115937
+    },
+    "2004|import|omit_largest_five": {
+      "entity_share": 0.1059907834101382,
+      "value_share": 0.4975609615518982
+    },
+    "2005|export|full": {
+      "entity_share": 0.1036036036036036,
+      "value_share": 0.5991060334748017
+    },
+    "2005|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "value_share": 0.6141611678053734
+    },
+    "2005|export|omit_largest_five": {
+      "entity_share": 0.0829493087557603,
+      "value_share": 0.3605574365113445
+    },
+    "2005|import|full": {
+      "entity_share": 0.1216216216216216,
+      "value_share": 0.6576332529016352
+    },
+    "2005|import|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "value_share": 0.6519229851643398
+    },
+    "2005|import|omit_largest_five": {
+      "entity_share": 0.1013824884792626,
+      "value_share": 0.4474616526925198
+    },
+    "2006|export|full": {
+      "entity_share": 0.1076233183856502,
+      "value_share": 0.592045868228469
+    },
+    "2006|export|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "value_share": 0.606590860470605
+    },
+    "2006|export|omit_largest_five": {
+      "entity_share": 0.0871559633027522,
+      "value_share": 0.3511745280382835
+    },
+    "2006|import|full": {
+      "entity_share": 0.1031390134529148,
+      "value_share": 0.6338126836730928
+    },
+    "2006|import|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "value_share": 0.6298263183405912
+    },
+    "2006|import|omit_largest_five": {
+      "entity_share": 0.0825688073394495,
+      "value_share": 0.4150032929524897
+    },
+    "2007|export|full": {
+      "entity_share": 0.1076233183856502,
+      "value_share": 0.5815929372522011
+    },
+    "2007|export|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "value_share": 0.5956266524665907
+    },
+    "2007|export|omit_largest_five": {
+      "entity_share": 0.0871559633027522,
+      "value_share": 0.3349656195799702
+    },
+    "2007|import|full": {
+      "entity_share": 0.1210762331838565,
+      "value_share": 0.6684507357272168
+    },
+    "2007|import|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "value_share": 0.66606116151996
+    },
+    "2007|import|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "value_share": 0.4833515261372791
+    },
+    "2008|export|full": {
+      "entity_share": 0.1031390134529148,
+      "value_share": 0.5648189220046556
+    },
+    "2008|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "value_share": 0.5774561146206554
+    },
+    "2008|export|omit_largest_five": {
+      "entity_share": 0.0825688073394495,
+      "value_share": 0.3202771273328423
+    },
+    "2008|import|full": {
+      "entity_share": 0.1255605381165919,
+      "value_share": 0.6331600363736306
+    },
+    "2008|import|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "value_share": 0.6302539413703792
+    },
+    "2008|import|omit_largest_five": {
+      "entity_share": 0.1055045871559633,
+      "value_share": 0.4392468622596836
+    },
+    "2009|export|full": {
+      "entity_share": 0.1210762331838565,
+      "value_share": 0.6562025688852454
+    },
+    "2009|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "value_share": 0.6718321176185253
+    },
+    "2009|export|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "value_share": 0.4518301220514624
+    },
+    "2009|import|full": {
+      "entity_share": 0.1345291479820627,
+      "value_share": 0.6780088739484282
+    },
+    "2009|import|persistent_code": {
+      "entity_share": 0.1400966183574879,
+      "value_share": 0.6763907314754651
+    },
+    "2009|import|omit_largest_five": {
+      "entity_share": 0.1146788990825688,
+      "value_share": 0.5050887889940857
+    },
+    "2010|export|full": {
+      "entity_share": 0.1210762331838565,
+      "value_share": 0.6138264684019294
+    },
+    "2010|export|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "value_share": 0.6259783003079916
+    },
+    "2010|export|omit_largest_five": {
+      "entity_share": 0.1009174311926605,
+      "value_share": 0.3853828042042988
+    },
+    "2010|import|full": {
+      "entity_share": 0.1300448430493273,
+      "value_share": 0.6504213103823854
+    },
+    "2010|import|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "value_share": 0.644549764510095
+    },
+    "2010|import|omit_largest_five": {
+      "entity_share": 0.110091743119266,
+      "value_share": 0.4577059085975704
+    },
+    "2011|export|full": {
+      "entity_share": 0.1111111111111111,
+      "value_share": 0.5957337804778788
+    },
+    "2011|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "value_share": 0.60753335436959
+    },
+    "2011|export|omit_largest_five": {
+      "entity_share": 0.0909090909090909,
+      "value_share": 0.3703412268144554
+    },
+    "2011|import|full": {
+      "entity_share": 0.12,
+      "value_share": 0.6439089092011021
+    },
+    "2011|import|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "value_share": 0.6365163188470537
+    },
+    "2011|import|omit_largest_five": {
+      "entity_share": 0.1,
+      "value_share": 0.4482301576869715
+    },
+    "2012|export|full": {
+      "entity_share": 0.1106194690265486,
+      "value_share": 0.6222477861996799
+    },
+    "2012|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "value_share": 0.6335489597716144
+    },
+    "2012|export|omit_largest_five": {
+      "entity_share": 0.090497737556561,
+      "value_share": 0.4100512471781355
+    },
+    "2012|import|full": {
+      "entity_share": 0.1327433628318584,
+      "value_share": 0.7068005663502782
+    },
+    "2012|import|persistent_code": {
+      "entity_share": 0.1352657004830917,
+      "value_share": 0.7028137098563874
+    },
+    "2012|import|omit_largest_five": {
+      "entity_share": 0.1131221719457013,
+      "value_share": 0.548694888714158
+    },
+    "2013|export|full": {
+      "entity_share": 0.105726872246696,
+      "value_share": 0.59535078039089
+    },
+    "2013|export|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "value_share": 0.606459917843075
+    },
+    "2013|export|omit_largest_five": {
+      "entity_share": 0.0855855855855855,
+      "value_share": 0.3699247009940304
+    },
+    "2013|import|full": {
+      "entity_share": 0.13215859030837,
+      "value_share": 0.6828196317231678
+    },
+    "2013|import|persistent_code": {
+      "entity_share": 0.1352657004830917,
+      "value_share": 0.6781053506302301
+    },
+    "2013|import|omit_largest_five": {
+      "entity_share": 0.1126126126126126,
+      "value_share": 0.5112720449651594
+    },
+    "2014|export|full": {
+      "entity_share": 0.1150442477876106,
+      "value_share": 0.5827956951629524
+    },
+    "2014|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "value_share": 0.5936128758354349
+    },
+    "2014|export|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "value_share": 0.3428789986932767
+    },
+    "2014|import|full": {
+      "entity_share": 0.1327433628318584,
+      "value_share": 0.6646210478188953
+    },
+    "2014|import|persistent_code": {
+      "entity_share": 0.1400966183574879,
+      "value_share": 0.6654162496322764
+    },
+    "2014|import|omit_largest_five": {
+      "entity_share": 0.1131221719457013,
+      "value_share": 0.479570342799565
+    },
+    "2015|export|full": {
+      "entity_share": 0.1238938053097345,
+      "value_share": 0.5909987971453887
+    },
+    "2015|export|persistent_code": {
+      "entity_share": 0.1304347826086956,
+      "value_share": 0.6083954426010018
+    },
+    "2015|export|omit_largest_five": {
+      "entity_share": 0.1085972850678733,
+      "value_share": 0.3848825423380071
+    },
+    "2015|import|full": {
+      "entity_share": 0.1150442477876106,
+      "value_share": 0.626557782183912
+    },
+    "2015|import|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "value_share": 0.6264950454969491
+    },
+    "2015|import|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "value_share": 0.4174584059417717
+    },
+    "2016|export|full": {
+      "entity_share": 0.1150442477876106,
+      "value_share": 0.5767331747066866
+    },
+    "2016|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "value_share": 0.5866902532156363
+    },
+    "2016|export|omit_largest_five": {
+      "entity_share": 0.0995475113122171,
+      "value_share": 0.3599025226187182
+    },
+    "2016|import|full": {
+      "entity_share": 0.1194690265486725,
+      "value_share": 0.5949311854196133
+    },
+    "2016|import|persistent_code": {
+      "entity_share": 0.1256038647342995,
+      "value_share": 0.5931312093032743
+    },
+    "2016|import|omit_largest_five": {
+      "entity_share": 0.1040723981900452,
+      "value_share": 0.4260239825845016
+    },
+    "2017|export|full": {
+      "entity_share": 0.1017699115044247,
+      "value_share": 0.5474102260977964
+    },
+    "2017|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "value_share": 0.5566237461518103
+    },
+    "2017|export|omit_largest_five": {
+      "entity_share": 0.085972850678733,
+      "value_share": 0.3242460161877307
+    },
+    "2017|import|full": {
+      "entity_share": 0.1106194690265486,
+      "value_share": 0.5770034201309316
+    },
+    "2017|import|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "value_share": 0.5697202264454175
+    },
+    "2017|import|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "value_share": 0.3979803103572046
+    },
+    "2018|export|full": {
+      "entity_share": 0.1017699115044247,
+      "value_share": 0.5362361841571246
+    },
+    "2018|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "value_share": 0.5452165445932585
+    },
+    "2018|export|omit_largest_five": {
+      "entity_share": 0.085972850678733,
+      "value_share": 0.31003553559349
+    },
+    "2018|import|full": {
+      "entity_share": 0.1061946902654867,
+      "value_share": 0.5491142662346455
+    },
+    "2018|import|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "value_share": 0.5459555962229051
+    },
+    "2018|import|omit_largest_five": {
+      "entity_share": 0.085972850678733,
+      "value_share": 0.2972663493678405
+    },
+    "2019|export|full": {
+      "entity_share": 0.1017699115044247,
+      "value_share": 0.5405922663993838
+    },
+    "2019|export|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "value_share": 0.5496061013200472
+    },
+    "2019|export|omit_largest_five": {
+      "entity_share": 0.085972850678733,
+      "value_share": 0.3167054652343399
+    },
+    "2019|import|full": {
+      "entity_share": 0.0929203539823008,
+      "value_share": 0.5837893461143334
+    },
+    "2019|import|persistent_code": {
+      "entity_share": 0.0966183574879227,
+      "value_share": 0.5816920435048359
+    },
+    "2019|import|omit_largest_five": {
+      "entity_share": 0.0723981900452488,
+      "value_share": 0.3498412266095072
+    },
+    "2020|export|full": {
+      "entity_share": 0.1194690265486725,
+      "value_share": 0.5508188290387395
+    },
+    "2020|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "value_share": 0.5602975969979784
+    },
+    "2020|export|omit_largest_five": {
+      "entity_share": 0.1040723981900452,
+      "value_share": 0.325638916145223
+    },
+    "2020|import|full": {
+      "entity_share": 0.1017699115044247,
+      "value_share": 0.603339820940868
+    },
+    "2020|import|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "value_share": 0.6014751382439547
+    },
+    "2020|import|omit_largest_five": {
+      "entity_share": 0.0814479638009049,
+      "value_share": 0.3718215947906197
+    },
+    "2021|export|full": {
+      "entity_share": 0.1150442477876106,
+      "value_share": 0.5818560677048674
+    },
+    "2021|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "value_share": 0.5721680375909975
+    },
+    "2021|export|omit_largest_five": {
+      "entity_share": 0.0995475113122171,
+      "value_share": 0.3857960338640735
+    },
+    "2021|import|full": {
+      "entity_share": 0.0929203539823008,
+      "value_share": 0.542251634703834
+    },
+    "2021|import|persistent_code": {
+      "entity_share": 0.0966183574879227,
+      "value_share": 0.5385335661981053
+    },
+    "2021|import|omit_largest_five": {
+      "entity_share": 0.0769230769230769,
+      "value_share": 0.3348867935562876
+    },
+    "2022|export|full": {
+      "entity_share": 0.1194690265486725,
+      "value_share": 0.5690659119287974
+    },
+    "2022|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "value_share": 0.5591920186646756
+    },
+    "2022|export|omit_largest_five": {
+      "entity_share": 0.1040723981900452,
+      "value_share": 0.3763906666626689
+    },
+    "2022|import|full": {
+      "entity_share": 0.1061946902654867,
+      "value_share": 0.5718463939133231
+    },
+    "2022|import|persistent_code": {
+      "entity_share": 0.1111111111111111,
+      "value_share": 0.5689232540519658
+    },
+    "2022|import|omit_largest_five": {
+      "entity_share": 0.090497737556561,
+      "value_share": 0.3879868155945241
+    },
+    "2023|export|full": {
+      "entity_share": 0.1106194690265486,
+      "value_share": 0.5410519979885897
+    },
+    "2023|export|persistent_code": {
+      "entity_share": 0.1159420289855072,
+      "value_share": 0.5497818338151756
+    },
+    "2023|export|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "value_share": 0.3252705514728457
+    },
+    "2023|import|full": {
+      "entity_share": 0.1061946902654867,
+      "value_share": 0.5975293861222623
+    },
+    "2023|import|persistent_code": {
+      "entity_share": 0.1062801932367149,
+      "value_share": 0.5906596983377612
+    },
+    "2023|import|omit_largest_five": {
+      "entity_share": 0.090497737556561,
+      "value_share": 0.4277681031484243
+    },
+    "2024|export|full": {
+      "entity_share": 0.1106194690265486,
+      "value_share": 0.6043020563132411
+    },
+    "2024|export|persistent_code": {
+      "entity_share": 0.1207729468599033,
+      "value_share": 0.6210560634218729
+    },
+    "2024|export|omit_largest_five": {
+      "entity_share": 0.0950226244343891,
+      "value_share": 0.4236707149138779
+    },
+    "2024|import|full": {
+      "entity_share": 0.0929203539823008,
+      "value_share": 0.5673402598660302
+    },
+    "2024|import|persistent_code": {
+      "entity_share": 0.1014492753623188,
+      "value_share": 0.5823981600438134
+    },
+    "2024|import|omit_largest_five": {
+      "entity_share": 0.0723981900452488,
+      "value_share": 0.3283086499236848
+    }
+  },
+  "net_hhi_change": {
+    "1996|import": -0.0045213530255751,
+    "1996|export": -0.0032732097150915,
+    "1997|import": -0.0010599871393844,
+    "1997|export": 0.0003094466891542,
+    "1998|import": -0.0032628309877029,
+    "1998|export": 0.0022208636499225,
+    "1999|import": -0.0031223186418862,
+    "1999|export": 0.0061323823535223,
+    "2000|import": -0.0048546393495573,
+    "2000|export": 0.0009998422881242,
+    "2001|import": -0.0014955047753805,
+    "2001|export": -0.0024418367668576,
+    "2002|import": -0.0040540609925709,
+    "2002|export": 0.0003378752066827,
+    "2003|import": -0.0040780194369382,
+    "2003|export": -0.0055726934257082,
+    "2004|import": -0.0035141369733899,
+    "2004|export": -0.0060745523428965,
+    "2005|import": -0.0005908045804312,
+    "2005|export": -0.0025811909607132,
+    "2006|import": -0.0026571428000025,
+    "2006|export": -0.0053864139944657,
+    "2007|import": 0.0019171708800941,
+    "2007|export": -0.0048240128701282,
+    "2008|import": 0.0011652156162194,
+    "2008|export": -0.0077563936478921,
+    "2009|import": 0.006151236405512,
+    "2009|export": 0.0027160331664607,
+    "2010|import": 0.002925409333519,
+    "2010|export": 0.0021815363502585,
+    "2011|import": 0.0002717001241556,
+    "2011|export": 0.0006110960344881,
+    "2012|import": 0.0012456202799471,
+    "2012|export": 0.0009812644241675,
+    "2013|import": -0.0009913514223922,
+    "2013|export": 0.0008959560120835,
+    "2014|import": 0.0008895113249823,
+    "2014|export": -0.0003294603954243,
+    "2015|import": 0.0017975413443024,
+    "2015|export": -0.0024737271882784,
+    "2016|import": -0.0056677749330935,
+    "2016|export": -0.0014064700081984,
+    "2017|import": 0.0014692173107006,
+    "2017|export": 0.0004354001273967,
+    "2018|import": -0.0046760502240243,
+    "2018|export": -0.0036756261484061,
+    "2019|import": -0.0026331095267274,
+    "2019|export": 0.0014881544065427,
+    "2020|import": 0.0029697031413841,
+    "2020|export": 0.0057010421855177,
+    "2021|import": 0.0027822979157165,
+    "2021|export": -0.0009335256782184,
+    "2022|import": -0.0025446611141333,
+    "2022|export": 0.0001852887596082,
+    "2023|import": -0.0014486692164554,
+    "2023|export": -0.0014989382284152,
+    "2024|import": 0.001011551020383,
+    "2024|export": 0.0014419309627081
+  },
+  "import_origin_value_sensitivity": {
+    "R01": -0.014950606622248008,
+    "R02": 0.06535428764388995,
+    "R03": 0.05900823665028809,
+    "R04": 0.06735076681050023,
+    "R05": 0.06375178903609013
+  },
+  "qualification_reader_example": {
+    "ID": "inherited_historical-14",
+    "Family": "inherited_historical",
+    "Restriction": "Independent reduction order can change recorded residuals at floating-point precision; residual envelopes and both observed maxima are retained."
+  },
+  "max_qualification_chars": 144,
+  "archived_decision_counts": {
+    "NOT_SUPPORTED": 109,
+    "TEMPORALLY_SENSITIVE": 29,
+    "LIMITED_IMPROVEMENT": 27,
+    "INCONCLUSIVE": 27
+  }
+}

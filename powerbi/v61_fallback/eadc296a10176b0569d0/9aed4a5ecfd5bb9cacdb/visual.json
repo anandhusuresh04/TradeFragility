@@ -1,0 +1,318 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "9aed4a5ecfd5bb9cacdb",
+  "position": {
+    "x": 212,
+    "y": 574,
+    "width": 895,
+    "height": 288,
+    "z": 34000,
+    "tabOrder": 34000
+  },
+  "visual": {
+    "visualType": "deneb7E15AEF80B9E4D4F8E12924291ECE89A",
+    "query": {
+      "queryState": {
+        "dataset": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "EconProfiles"
+                    }
+                  },
+                  "Property": "Label"
+                }
+              },
+              "queryRef": "EconProfiles.Label",
+              "nativeQueryRef": "Label",
+              "displayName": "Label"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "EconProfiles"
+                    }
+                  },
+                  "Property": "Log10 nominal GDP (USD)"
+                }
+              },
+              "queryRef": "EconProfiles.Log10 nominal GDP (USD)",
+              "nativeQueryRef": "Log10 nominal GDP (USD)",
+              "displayName": "Log10 nominal GDP (USD)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "EconProfiles"
+                    }
+                  },
+                  "Property": "Selected structural outcome"
+                }
+              },
+              "queryRef": "EconProfiles.Selected structural outcome",
+              "nativeQueryRef": "Selected structural outcome",
+              "displayName": "Selected structural outcome"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "EconProfiles"
+                    }
+                  },
+                  "Property": "Profile portfolio B"
+                }
+              },
+              "queryRef": "EconProfiles.Profile portfolio B",
+              "nativeQueryRef": "Profile portfolio B",
+              "displayName": "Profile portfolio B"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "EconProfiles"
+                    }
+                  },
+                  "Property": "Nominal GDP (USD billions)"
+                }
+              },
+              "queryRef": "EconProfiles.Nominal GDP (USD billions)",
+              "nativeQueryRef": "Nominal GDP (USD billions)",
+              "displayName": "Nominal GDP (USD billions)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "EconProfiles"
+                    }
+                  },
+                  "Property": "Profile mapping"
+                }
+              },
+              "queryRef": "EconProfiles.Profile mapping",
+              "nativeQueryRef": "Mapping qualification",
+              "displayName": "Mapping qualification"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "vega": [
+        {
+          "properties": {
+            "jsonSpec": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{\"$schema\":\"https://vega.github.io/schema/vega-lite/v5.json\",\"data\":{\"name\":\"dataset\"},\"background\":\"#14283D\",\"width\":\"container\",\"height\":\"container\",\"autosize\":{\"type\":\"fit\",\"contains\":\"padding\"},\"padding\":{\"left\":8,\"right\":14,\"top\":7,\"bottom\":6},\"config\":{\"font\":\"Segoe UI\",\"view\":{\"stroke\":null},\"axis\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"gridColor\":\"#30485D\",\"gridOpacity\":0.48,\"domainColor\":\"#30485D\",\"tickColor\":\"#30485D\",\"labelFontSize\":11,\"titleFontSize\":12,\"labelLimit\":210,\"titlePadding\":8,\"labelPadding\":4},\"legend\":{\"labelColor\":\"#AEC2D2\",\"titleColor\":\"#F2F5F8\",\"labelFontSize\":11,\"titleFontSize\":11,\"orient\":\"bottom\",\"labelLimit\":220},\"text\":{\"font\":\"Segoe UI\",\"color\":\"#F2F5F8\"}},\"transform\":[{\"filter\":\"isValid(datum[\\\"Log10 nominal GDP (USD)\\\"]) && isValid(datum[\\\"Selected structural outcome\\\"])\"}],\"mark\":{\"type\":\"circle\",\"opacity\":0.65,\"color\":\"#39C6B2\",\"stroke\":\"#91B5D1\",\"strokeWidth\":0.25},\"encoding\":{\"x\":{\"field\":\"Log10 nominal GDP (USD)\",\"type\":\"quantitative\",\"title\":\"Log10 nominal GDP (USD)\",\"scale\":{\"zero\":false}},\"y\":{\"field\":\"Selected structural outcome\",\"type\":\"quantitative\",\"title\":\"Selected structural outcome\",\"scale\":{\"zero\":true}},\"size\":{\"field\":\"Profile portfolio B\",\"type\":\"quantitative\",\"title\":\"Portfolio value (USD B)\",\"scale\":{\"range\":[20,400]},\"legend\":null},\"tooltip\":[{\"field\":\"Label\",\"type\":\"nominal\",\"title\":\"Reporting entity\"},{\"field\":\"Nominal GDP (USD billions)\",\"type\":\"quantitative\",\"format\":\",.2f\"},{\"field\":\"Selected structural outcome\",\"type\":\"quantitative\",\"format\":\",.4f\"},{\"field\":\"Profile portfolio B\",\"type\":\"quantitative\",\"format\":\",.2f\",\"title\":\"Portfolio (USD B)\"},{\"field\":\"Mapping qualification\",\"type\":\"nominal\",\"title\":\"Mapping qualification\"}]}}'"
+                }
+              }
+            },
+            "jsonConfig": {
+              "expr": {
+                "Literal": {
+                  "Value": "'{}'"
+                }
+              }
+            },
+            "provider": {
+              "expr": {
+                "Literal": {
+                  "Value": "'vegaLite'"
+                }
+              }
+            },
+            "enableSelection": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "enableContextMenu": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "enableTooltips": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Economic scale and portfolio structure'"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#F2F5F8'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "17D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "fontFamily": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Georgia'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#14283D'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "100D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E2D8C9'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bubble area = recorded portfolio value · descriptive, not causal'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#AEC2D2'"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": false
+  }
+}

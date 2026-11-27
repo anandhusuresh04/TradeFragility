@@ -1,0 +1,47 @@
+// Paste ONE EVALUATE block at a time into Power BI Desktop DAX query view.
+// See full_desktop_reference.json and READ_ME_FIRST.md. No empirical retraining.
+
+// Page 01 original default
+EVALUATE ROW("Trade Tn",[Global Trade Tn],"Entities",[Reporting Entities],"Products",[Observed HS Products],"Pairs",[Directed Pairs],"Records M",[Underlying Records M])
+
+// Page 02 China default: $3590.798467941 B, 208 pairs, 1.0 share
+EVALUATE ROW("Value B",[Explorer value],"Pairs",[Explorer pairs],"Share",[Explorer share])
+
+// Page 02 selected China to USA (export)
+EVALUATE CALCULATETABLE(ROW("Value B",[Explorer value],"Share",[Explorer share]),TREATAS({2024},DimYear[Year]),TREATAS({"China [156]"},Focal[Label]),TREATAS({"USA [842]"},Partner[Label]),TREATAS({"Export"},Direction[Direction]))
+
+// Page 02 selected USA to China (China import)
+EVALUATE CALCULATETABLE(ROW("Value B",[Explorer value],"Share",[Explorer share]),TREATAS({2024},DimYear[Year]),TREATAS({"China [156]"},Focal[Label]),TREATAS({"USA [842]"},Partner[Label]),TREATAS({"Import"},Direction[Direction]))
+
+// Page 03 default exact portfolio
+EVALUATE ROW("Aggregate",[Portfolio aggregate HHI],"Product",[Portfolio product HHI],"Gap",[Portfolio HHI gap],"Observed",[Observed partners],"Effective",[Effective partners])
+
+// Page 04 default categories, explicit unobserved remainder
+EVALUATE SUMMARIZECOLUMNS(ExposureMix[Category],"Share",[Endpoint monetary share])
+
+// Page 04 aggregate categories, separate grain
+EVALUATE CALCULATETABLE(SUMMARIZECOLUMNS(ExposureMix[Category],"Share",[Endpoint monetary share]),TREATAS({"aggregate"},GrainChoice[Grain]))
+
+// Page 05 default archived statistics
+EVALUATE ROW("Equal rho",[Reference equal rho],"Monetary rho",[Reference monetary rho],"Coverage",[Reference support])
+
+// Page 05 unsupported reference year; cards should be blank
+EVALUATE CALCULATETABLE(ROW("Equal rho",[Reference equal rho],"Monetary rho",[Reference monetary rho],"Coverage",[Reference support]),TREATAS({2009},DimYear[Year]))
+
+// Page 06 archived selected profiles
+EVALUATE SUMMARIZECOLUMNS(Structural[ProfileLabel],"Entities",[Profile entity share],"Value",[Profile value share])
+
+// Page 07 fixed product export equal-entity
+EVALUATE ROW("B0 MAE",[Persistence MAE],"M3 MAE",[Integrated M3 MAE],"Skill",[M3 relative to persistence])
+
+// Page 07 fixed product import monetary
+EVALUATE CALCULATETABLE(ROW("B0 MAE",[Persistence MAE],"M3 MAE",[Integrated M3 MAE],"Skill",[M3 relative to persistence]),TREATAS({"Import"},Direction[Direction]),TREATAS({"Origin value"},ForecastWeight[Weight]))
+
+// Page 07 original dispositions by candidate/comparator
+EVALUATE SUMMARIZECOLUMNS(ForecastDecisions[Comparison],"Skill",[Archived pairwise skill],"Wins",[Recorded wins],"Decision",[Archived disposition])
+
+// Page 07 selected sensitivity evidence
+EVALUATE CALCULATETABLE(SUMMARIZECOLUMNS(ForecastSensitivity[Scenario],"Skill",[Sensitivity M3 skill vs M2],"Retained",[Sensitivity retained value share]),TREATAS({"Import"},Direction[Direction]),TREATAS({"Origin value"},ForecastWeight[Weight]))
+
+// Page 08 complete restriction and original decision counts
+EVALUATE ROW("Qualifications",[Qualification count],"Comparisons",[Disposition count])
